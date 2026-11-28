@@ -70,8 +70,8 @@ window.APP_CONFIG = {
       taxNote: "Precios finales · características verificadas desde cada ficha.",
       heroEyebrow: "Categoría seleccionada",
       heroTitle: "Computadoras para cada objetivo.",
-      heroSubtitle: "Laptops con características claras para estudiar, trabajar y avanzar.",
-      sources: ["pinsoft", "planeta-digital", "planeta-gamer"]
+      heroSubtitle: "Laptops sin tarjeta gráfica dedicada — ideales para estudio, trabajo y uso diario.",
+      sources: ["pinsoft", "planeta-digital"]
     },
     phones: {
       label: "Celulares",
