@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celulares | AGNEXUSUIO</title>
+  <meta name="description" content="Celulares seleccionados por AGNEXUSUIO.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-category="phones">
+  <div id="appAnnouncement"></div>
+  <header id="appHeader"></header>
+
+  <main>
+    <section id="appCategorySelector"></section>
+
+    <section class="category-page-hero">
+      <div class="eyebrow" id="heroEyebrow">Categoría seleccionada</div>
+      <h1 id="heroTitle"></h1>
+      <p id="heroSubtitle"></p>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="market-heading">
+        <div>
+          <div class="eyebrow">Compra con claridad</div>
+          <h2 id="catalogTitle"></h2>
+          <p class="tax-note" id="taxNote">Precios finales · características verificadas desde cada ficha.</p>
+        </div>
+      </div>
+
+      <div class="results results-full">
+        <div class="results-toolbar">
+          <span id="resultCount"></span>
+          <div class="toolbar-controls">
+            <label>Precio
+              <select id="priceFilter">
+                <option value="all">Todos los precios</option>
+                <option value="0-200">Hasta $200</option>
+                <option value="201-400">$201 – $400</option>
+                <option value="401-600">$401 – $600</option>
+                <option value="601-plus">Más de $600</option>
+              </select>
+            </label>
+            <label>Ordenar por
+              <select id="sortSelect">
+                <option value="price">Menor precio</option>
+                <option value="popular">Destacados</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="product-grid catalog-grid" id="productGrid"></div>
+      </div>
+
+      <p class="empty-state" id="emptyState">No encontramos equipos con esos criterios.</p>
+    </section>
+  </main>
+
+  <footer id="appFooter"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
