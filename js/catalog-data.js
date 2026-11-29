@@ -2290,17 +2290,6 @@ window.catalogProducts = [
   {
     "id": "t2",
     "source": "mundotek-tv",
-    "name": "Televisor RCA 32 HDRC",
-    "specs": "Televisor RCA 32 HDRC",
-    "price": 250,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/tvrca.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/tvrca.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-rca-32-hdrc/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t3",
-    "source": "mundotek-tv",
     "name": "Smart tv Innova IN-LED-32HD-GTV-MP 32 » hd led android google tv",
     "specs": "Smart tv Innova IN-LED-32HD-GTV-MP 32 » hd led android google tv",
     "price": 260,
@@ -2310,18 +2299,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t4",
-    "source": "mundotek-tv",
-    "name": "Smart tv SAMSUNG UN32H5000FP 32 » HD Led Tizen",
-    "specs": "Smart tv SAMSUNG UN32H5000FP 32 » HD Led Tizen",
-    "price": 270,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/10/un32h5000fp.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/10/un32h5000fp.jpg",
-    "url": "https://mundotek.com.ec/producto/smart-tv-samsung-un32h5000fp-32-hd-led-tizen/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t5",
+    "id": "t3",
     "source": "mundotek-tv",
     "name": "HouseTV Televisor HouseTV 40″ Android 14",
     "specs": "HouseTV Televisor HouseTV 40″ Android 14",
@@ -2332,29 +2310,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t6",
-    "source": "mundotek-tv",
-    "name": "Televisor Google LED HD Indurama 32″ 32TIKGF5HD",
-    "specs": "Televisor Google LED HD Indurama 32″ 32TIKGF5HD",
-    "price": 280,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/32tikgf5hd.jpeg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/32tikgf5hd.jpeg",
-    "url": "https://mundotek.com.ec/producto/televisor-google-led-hd-indurama-32-32tikgf5hd/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t7",
-    "source": "mundotek-tv",
-    "name": "Televisor Google QLED Riviera 32″ GLT32TPQ10",
-    "specs": "Televisor Google QLED Riviera 32″ GLT32TPQ10",
-    "price": 280,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/ri-rled-glt32tpq10.jpeg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/ri-rled-glt32tpq10.jpeg",
-    "url": "https://mundotek.com.ec/producto/televisor-google-qled-riviera-32-glt32tpq10/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t8",
+    "id": "t4",
     "source": "mundotek-tv",
     "name": "LG 32″(32LQ630BPS) MODELO",
     "specs": "LG 32″(32LQ630BPS) MODELO",
@@ -2365,18 +2321,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t9",
-    "source": "mundotek-tv",
-    "name": "Smart tv Tcl 32S5K 32 » fhd qled android 14 google tv",
-    "specs": "Smart tv Tcl 32S5K 32 » fhd qled android 14 google tv",
-    "price": 290,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k32.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k32.jpg",
-    "url": "https://mundotek.com.ec/producto/smart-tv-tcl-32s5k-32-fhd-qled-android-14-google-tv/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t10",
+    "id": "t5",
     "source": "mundotek-tv",
     "name": "Smart tv House Tv HT-43 43 » fhd led android 14 definición full hd",
     "specs": "Smart tv House Tv HT-43 43 » fhd led android 14 definición full hd",
@@ -2387,7 +2332,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t11",
+    "id": "t6",
     "source": "mundotek-tv",
     "name": "Smart tv Philips PH-40GFS-FISDB 40 » fhd led android 14 mando",
     "specs": "Smart tv Philips PH-40GFS-FISDB 40 » fhd led android 14 mando",
@@ -2398,7 +2343,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t12",
+    "id": "t7",
     "source": "mundotek-tv",
     "name": "Smart tv Philips PH-43GFS-FISDB 43 » fhd led android 14 mando",
     "specs": "Smart tv Philips PH-43GFS-FISDB 43 » fhd led android 14 mando",
@@ -2409,18 +2354,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t13",
-    "source": "mundotek-tv",
-    "name": "Televisor RCA 43 FHDRC",
-    "specs": "Televisor RCA 43 FHDRC",
-    "price": 360,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/43fhdrc.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/43fhdrc.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-rca-43-fhdrc/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t14",
+    "id": "t8",
     "source": "mundotek-tv",
     "name": "Smart tv Riviera RI-RLED-GLT43TPQ10 43 » QLED 43",
     "specs": "Smart tv Riviera RI-RLED-GLT43TPQ10 43 » QLED 43",
@@ -2431,51 +2365,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t15",
-    "source": "mundotek-tv",
-    "name": "Smart tv Tcl 50S5K 50 » fhd qled android 14 google tv panel hva QLED",
-    "specs": "Smart tv Tcl 50S5K 50 » fhd qled android 14 google tv panel hva QLED",
-    "price": 450,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k.jpg",
-    "url": "https://mundotek.com.ec/producto/smart-tv-tcl-50s5k-50-fhd-qled-android-14-google-tv-panel-hva-qled/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t16",
-    "source": "mundotek-tv",
-    "name": "Televisor PHILIPS PH-Q50GFU-FISDB 50 » 4k UHD Qled Android 14 Google TV",
-    "specs": "Televisor PHILIPS PH-Q50GFU-FISDB 50 » 4k UHD Qled Android 14 Google TV",
-    "price": 450,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/11/tv.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/11/tv.jpg",
-    "url": "https://mundotek.com.ec/producto/televisor-philips-ph-q50gfu-fisdb-50-4k-uhd-qled-android-14-google-tv/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t17",
-    "source": "mundotek-tv",
-    "name": "Televisor 43 Pulgadas LED directo TCL V6C-UK, televisor 4K HDR, Smart TV Google TV",
-    "specs": "Televisor 43 Pulgadas LED directo TCL V6C-UK, televisor 4K HDR, Smart TV Google TV",
-    "price": 460,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/04/01-tcl-43-v6c-mtk.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/04/01-tcl-43-v6c-mtk.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-43-pulgadas-led-directo-tcl-v6c-uk-televisor-4k-hdr-smart-tv-google-tv/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t18",
-    "source": "mundotek-tv",
-    "name": "Televisor LG 43pulgadas UHD AI 43UA75 4K Smart TV 2025",
-    "specs": "Televisor LG 43pulgadas UHD AI 43UA75 4K Smart TV 2025",
-    "price": 470,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/10/43ua75.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/10/43ua75.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-lg-43pulgadas-uhd-ai-43ua75-4k-smart-tv-2025/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t19",
+    "id": "t9",
     "source": "mundotek-tv",
     "name": "SMART TV INDURAMA TV 43TIKJ5UHD 43Pulgadas",
     "specs": "SMART TV INDURAMA TV 43TIKJ5UHD 43Pulgadas",
@@ -2486,7 +2376,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t20",
+    "id": "t10",
     "source": "mundotek-tv",
     "name": "Smart tv LG 43NU850BPSA 43 » 4k UHD NanoCell WebOS | Nano Detail Enhance",
     "specs": "Smart tv LG 43NU850BPSA 43 » 4k UHD NanoCell WebOS | Nano Detail Enhance",
@@ -2497,29 +2387,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t21",
-    "source": "mundotek-tv",
-    "name": "Televisor RCA 50 Pulgadas UHDRC",
-    "specs": "Televisor RCA 50 Pulgadas UHDRC",
-    "price": 480,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/50uhdrc.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/50uhdrc.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-rca-50-pulgadas-uhdrc/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t22",
-    "source": "mundotek-tv",
-    "name": "Televisor rca Google TV 4K 58UHDRC",
-    "specs": "Televisor rca Google TV 4K 58UHDRC",
-    "price": 480,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/11/televisor-google-tv-4k-58uhdrc.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/11/televisor-google-tv-4k-58uhdrc.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-rca-google-tv-4k-58uhdrc/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t23",
+    "id": "t11",
     "source": "mundotek-tv",
     "name": "Smart tv INNOVA IN-TVLED-58NUHD-MPS 58 » 4k UHD Led Android 14 Google TV",
     "specs": "Smart tv INNOVA IN-TVLED-58NUHD-MPS 58 » 4k UHD Led Android 14 Google TV",
@@ -2530,29 +2398,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t24",
-    "source": "mundotek-tv",
-    "name": "Televisor PHILIPS QLED 55″ Pulgadas UHD 4K – Google TV – Q55gfu",
-    "specs": "Televisor PHILIPS QLED 55″ Pulgadas UHD 4K – Google TV – Q55gfu",
-    "price": 530,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/55gfu.png",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/55gfu.png",
-    "url": "https://mundotek.com.ec/producto/televisor-philips-qled-55%e2%80%b3-pulgadas-uhd-4k-google-tv-q55gfu/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t25",
-    "source": "mundotek-tv",
-    "name": "Televisor LG UHD AI 50UA7500 4K Smart TV",
-    "specs": "Televisor LG UHD AI 50UA7500 4K Smart TV",
-    "price": 540,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/50ua7500.jpeg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/50ua7500.jpeg",
-    "url": "https://mundotek.com.ec/producto/televisor-lg-uhd-ai-50ua7500-4k-smart-tv/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t26",
+    "id": "t12",
     "source": "mundotek-tv",
     "name": "Smart tv Innova TVQLED-55GUHD 55 » 4k uhd qled android 14",
     "specs": "Smart tv Innova TVQLED-55GUHD 55 » 4k uhd qled android 14",
@@ -2563,7 +2409,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t27",
+    "id": "t13",
     "source": "mundotek-tv",
     "name": "Smart tv Riviera RLED-GLT55PX9 55 » 4k uhd led android google tv color negro 2025",
     "specs": "Smart tv Riviera RLED-GLT55PX9 55 » 4k uhd led android google tv color negro 2025",
@@ -2574,29 +2420,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t28",
-    "source": "mundotek-tv",
-    "name": "Televisor Qled TCL 55T6C 55 PULGADAS",
-    "specs": "Televisor Qled TCL 55T6C 55 PULGADAS",
-    "price": 560,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/05/qled-tcl-t6c.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/05/qled-tcl-t6c.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-qled-tcl-t6c-55-pulgadas/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t29",
-    "source": "mundotek-tv",
-    "name": "Televisor Riviera QLED 55″ RLED-GLT55TPQ10",
-    "specs": "Televisor Riviera QLED 55″ RLED-GLT55TPQ10",
-    "price": 560,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/rled-glt55tpq10.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/rled-glt55tpq10.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-riviera-qled-55-rled-glt55tpq10/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t30",
+    "id": "t14",
     "source": "mundotek-tv",
     "name": "Smart tv Innova IN-LED-55UHD-GTV-MP 55 » 4k uhd led",
     "specs": "Smart tv Innova IN-LED-55UHD-GTV-MP 55 » 4k uhd led",
@@ -2607,51 +2431,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t31",
-    "source": "mundotek-tv",
-    "name": "Televisor 55Pulgadas TCL 55P6K 4K UHD",
-    "specs": "Televisor 55Pulgadas TCL 55P6K 4K UHD",
-    "price": 580,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/04/tv-tcl-55-55p6k.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/04/tv-tcl-55-55p6k.jpg",
-    "url": "https://mundotek.com.ec/producto/televisor-55pulgadas-tcl-p6k-4k-uhd/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t32",
-    "source": "mundotek-tv",
-    "name": "Televisor Hisense 55Q6QV 55 » 4k uhd QLED Vidaa",
-    "specs": "Televisor Hisense 55Q6QV 55 » 4k uhd QLED Vidaa",
-    "price": 580,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/55q6qv.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/55q6qv.jpg",
-    "url": "https://mundotek.com.ec/producto/smart-tv-hisense-55q6qv-55-4k-uhd-qled-vidaa/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t33",
-    "source": "mundotek-tv",
-    "name": "Televisor Motorola 55MGFUHD Google 4K Tv 55″",
-    "specs": "Televisor Motorola 55MGFUHD Google 4K Tv 55″",
-    "price": 580,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2024/10/mtk-tmkuhd.png",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2024/10/mtk-tmkuhd.png",
-    "url": "https://mundotek.com.ec/producto/televisor-motorola-55tmkuhd-google-tv-55/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t34",
-    "source": "mundotek-tv",
-    "name": "Televisor inteligente Crystal UHD DU7000 4K de 50” con sistema operativo Tizen",
-    "specs": "Televisor inteligente Crystal UHD DU7000 4K de 50” con sistema operativo Tizen",
-    "price": 630,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/01/du7000-mtk.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/01/du7000-mtk.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-inteligente-crystal-uhd-du7000-4k-de-50-con-sistema-operativo-tizen-2024-copia/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t35",
+    "id": "t15",
     "source": "mundotek-tv",
     "name": "Samsung 50 pulgadas 50Q7FAA Series 4K Vision AI Smart TV",
     "specs": "Samsung 50 pulgadas 50Q7FAA Series 4K Vision AI Smart TV",
@@ -2662,7 +2442,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t36",
+    "id": "t16",
     "source": "mundotek-tv",
     "name": "55″ LG UHD AI 4K Smart TV 55ua7300 2025",
     "specs": "55″ LG UHD AI 4K Smart TV 55ua7300 2025",
@@ -2673,7 +2453,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t37",
+    "id": "t17",
     "source": "mundotek-tv",
     "name": "Pantalla LG NanoCell 55» NANO80TSA 4K SMART TV con ThinQ AI",
     "specs": "Pantalla LG NanoCell 55» NANO80TSA 4K SMART TV con ThinQ AI",
@@ -2684,7 +2464,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t38",
+    "id": "t18",
     "source": "mundotek-tv",
     "name": "Smart TV PHILIPS 4K Uhd QLED android 14 Google tv sin bordes 65 pulgadas 65PH-Q65GFU-FISDB",
     "specs": "Smart TV PHILIPS 4K Uhd QLED android 14 Google tv sin bordes 65 pulgadas 65PH-Q65GFU-FISDB",
@@ -2695,62 +2475,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t39",
-    "source": "mundotek-tv",
-    "name": "TELEVISOR INNOVA IN-TVLED-65GUHD-MP GOOGLE TV 65″",
-    "specs": "TELEVISOR INNOVA IN-TVLED-65GUHD-MP GOOGLE TV 65″",
-    "price": 680,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/tv65.avif",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/tv65.avif",
-    "url": "https://mundotek.com.ec/producto/televisor-innova-in-tvled-65guhd-mp-google-tv-65/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t40",
-    "source": "mundotek-tv",
-    "name": "Televisor LG 60″ LED 4K UHD 60UA8500PSA",
-    "specs": "Televisor LG 60″ LED 4K UHD 60UA8500PSA",
-    "price": 680,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/60ua85.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/60ua85.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-lg-60-led-4k-uhd-60ua8500psa/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t41",
-    "source": "mundotek-tv",
-    "name": "Televisor Motorola 65″ LED 4K UHD 65MNUHD",
-    "specs": "Televisor Motorola 65″ LED 4K UHD 65MNUHD",
-    "price": 680,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/65mnuhd.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/65mnuhd.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-motorola-65-led-4k-uhd-65mnuhd/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t42",
-    "source": "mundotek-tv",
-    "name": "Televisor Philips Led 65GFS-FISDB Google Tv 65″",
-    "specs": "Televisor Philips Led 65GFS-FISDB Google Tv 65″",
-    "price": 680,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/philips-65-gfs-fisdb.png",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/philips-65-gfs-fisdb.png",
-    "url": "https://mundotek.com.ec/producto/televisor-philips-led-65gfs-fisdb-google-tv-65/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t43",
-    "source": "mundotek-tv",
-    "name": "Televisor Samsung 55″ Mini LED UHD UN55M70HAGXPE",
-    "specs": "Televisor Samsung 55″ Mini LED UHD UN55M70HAGXPE",
-    "price": 680,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/nini-led-sam.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/nini-led-sam.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-samsung-55-mini-led-uhd-un55m70hagxpe/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t44",
+    "id": "t19",
     "source": "mundotek-tv",
     "name": "Smart tv Riviera GLT65PX9 65 » 4k uhd led android google tv sin borde mando de voz 2025",
     "specs": "Smart tv Riviera GLT65PX9 65 » 4k uhd led android google tv sin borde mando de voz 2025",
@@ -2758,28 +2483,6 @@ window.catalogProducts = [
     "image": "https://mundotek.com.ec/wp-content/uploads/2025/05/tv-glt65px9.jpg",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/05/tv-glt65px9.jpg",
     "url": "https://mundotek.com.ec/producto/smart-tv-riviera-glt65px9-65-4k-uhd-led-android-google-tv-sin-borde-mando-de-voz-2025/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t45",
-    "source": "mundotek-tv",
-    "name": "Televisor Qled TCL 65T6C 65 PULGADAS",
-    "specs": "Televisor Qled TCL 65T6C 65 PULGADAS",
-    "price": 780,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/06/t6c.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/06/t6c.webp",
-    "url": "https://mundotek.com.ec/producto/televisor-qled-tcl-t6c-65-pulgadas/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t46",
-    "source": "mundotek-tv",
-    "name": "Televisor Samsung 70″ 4K LED 70U8000F",
-    "specs": "Televisor Samsung 70″ 4K LED 70U8000F",
-    "price": 780,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/u8000f70.png",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/u8000f70.png",
-    "url": "https://mundotek.com.ec/producto/televisor-samsung-70-4k-led-70u8000f/",
     "badge": "Precio bajo"
   }
 ];
