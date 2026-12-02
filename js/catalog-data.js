@@ -134,23 +134,23 @@ window.catalogProducts = [
   {
     "id": "pd2",
     "source": "planeta-digital",
+    "name": "HP 15 INTEL 200 4GB RAM 128GB SSD 15,6\"",
+    "specs": "Modelo: · HP 15-FD0084WM / HP 15-FD008WM · ESPECIFICACIONES TECNICAS · Procesador: · Intel Processor N200 · Núcleos / Hilos:",
+    "price": 380,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/f0050123-0f6d-426d-adbf-795802bc5f74.ce05477936a0350f585f3b1bedcf1bba.avif?v=1790019631",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/f0050123-0f6d-426d-adbf-795802bc5f74.ce05477936a0350f585f3b1bedcf1bba.avif?v=1790019631",
+    "url": "https://planetadigitalec.com/products/hp-15-intel-200-4gb-ram-128gb-ssd-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd3",
+    "source": "planeta-digital",
     "name": "ASUS VIVOBOOK FLIP I3-12VA 8GB RAM 256GB SSD WINDOWS 11 - 14\" LEER",
     "specs": "ASUS VIVOBOOK FLIP TP3402Z · PANTALLA TRIZADA PERO FUNCIONA CORRECTAMENTE TODO GARANTIA 1 MES · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles TOUCH · Máxima resolución de pantalla ‎1920x1200 Píxeles",
     "price": 400,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_f669cd40-930a-4ee2-aad8-b68ed0b76bf0.png?v=1725919531",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_f669cd40-930a-4ee2-aad8-b68ed0b76bf0.png?v=1725919531",
     "url": "https://planetadigitalec.com/products/asus-vivobook-flip-i3-12va-8gb-ram-256gb-ssd-windows-11-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd3",
-    "source": "planeta-digital",
-    "name": "HP 15 INTEL 200 4GB RAM 128GB SSD 15,6\"",
-    "specs": "Modelo: · HP 15-FD0084WM / HP 15-FD008WM · ESPECIFICACIONES TECNICAS · Procesador: · Intel Processor N200 · Núcleos / Hilos:",
-    "price": 400,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/f0050123-0f6d-426d-adbf-795802bc5f74.ce05477936a0350f585f3b1bedcf1bba.avif?v=1790019631",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/f0050123-0f6d-426d-adbf-795802bc5f74.ce05477936a0350f585f3b1bedcf1bba.avif?v=1790019631",
-    "url": "https://planetadigitalec.com/products/hp-15-intel-200-4gb-ram-128gb-ssd-15-6",
     "badge": "Precio bajo"
   },
   {
@@ -244,6 +244,17 @@ window.catalogProducts = [
   {
     "id": "pd12",
     "source": "planeta-digital",
+    "name": "HP CORE 3 100U 8GB RAM 256GB SSD 15,6\"",
+    "specs": "6 núcleos (2 de rendimiento + 4 de eficiencia). · 8 hilos de procesamiento. · Frecuencia máxima de hasta 4.7 GHz . · 10 MB de caché Intel Smart Cache. · Arquitectura híbrida para un buen equilibrio entre rendimiento y eficiencia energética. · 8 GB RAM",
+    "price": 580,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-15-6-Touchscreen-Laptop-Intel-Core-3-100U-1080p-Windows-11-Home-12GB-RAM_2b7c7c98-2f50-4980-bc50-bbad0a2a36e8.4c093e60e8f63c38fa4b8aa56d01d654.avif?v=1796161544",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-15-6-Touchscreen-Laptop-Intel-Core-3-100U-1080p-Windows-11-Home-12GB-RAM_2b7c7c98-2f50-4980-bc50-bbad0a2a36e8.4c093e60e8f63c38fa4b8aa56d01d654.avif?v=1796161544",
+    "url": "https://planetadigitalec.com/products/hp-core-3-100u-8gb-ram-256gb-ssd-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd13",
+    "source": "planeta-digital",
     "name": "LENOVO IDEAPAD SLIM 3 RYZEN 5 7520U 8GB RAM 512GB SSD 16\"",
     "specs": "Gráficos integrados basados en arquitectura RDNA 2 · Adecuada para multimedia, ofimática y diseño ligero · Compatible con reproducción de video en alta resolución · Soporte para múltiples monitores externos · 15.6 pulgadas · Pantalla táctil (Touchscreen)",
     "price": 610,
@@ -253,7 +264,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd13",
+    "id": "pd14",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK 5 RYZEN 5 8540 U - 8 GB RAM 512Gb SSD 16\"",
     "specs": "HP OMNIBOOK 5BC1052WM · ESPECIFICACIONES TECNICAS · sistema operativo · Idioma único de Windows 11 Home · Familia del procesador · Procesador AMD Ryzen™ 5",
@@ -264,7 +275,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd14",
+    "id": "pd15",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I5 - 13VA 8GB Ram 512GB, 15.6 \"",
     "specs": "ASUS VIVOBOOK · ESPECIFICACIONES TECNICAS · Marca ASUS · Modelo X1504VA-NJ2422 · N/P 90NB10J2-M030M0 · Procesador Intel® Core™ i5-1334U de 13va Generación a 1,3 GHz (caché de 12 MB, hasta 4,6 GHz, 10 núcleos, 12 subprocesos)",
@@ -275,7 +286,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd15",
+    "id": "pd16",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 15 3530, RYZEN 5-7520U, 8GB RAM, 512GB SSD, 15.6\" PULGADAS",
     "specs": "DELL INSPIRON 15 3530 · Procesador: · AMD Ryzen 5 7520U Hasta 4.3Ghz · Memoria RAM: 8GB RAM · DDR4 · Disco: 512GB SSD",
@@ -286,7 +297,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd16",
+    "id": "pd17",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I5-13VA 12GB 256B, 14\".",
     "specs": "Modelo: · ASUS VIVOBOOK 14 X1404VA · Procesador: · Intel Core i5-1334U (hasta 4.6 GHz, 12 MB caché) · Memoria RAM: · 12 GB DDR4",
@@ -297,7 +308,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd17",
+    "id": "pd18",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5-7520U 12GB RAM 512GB SSD 15.6''",
     "specs": "VIVOBOOK GO - E1504FA - 7520U · ESPECIFICACIONES TECNICAS · Asus VivoBook GO E1504FA-NJ921 · Procesador: Procesador móvil AMD Ryzen™ 5 7520U de 2,8 GHz (4 núcleos/8 subprocesos, 4 MB de caché, aumento máximo de hasta 4,3 GHz) · Tarjeta de vídeo: AMD Radeon™ Graphics Integrados · Pantalla: 15,6 pulgadas, FHD (1920 x 1080) 16:9",
@@ -308,7 +319,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd18",
+    "id": "pd19",
     "source": "planeta-digital",
     "name": "HP I5-13VA 8GB RAM 512GB SSD 11 15,6\"",
     "specs": "HP I5 FD000 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla ‎1920 x 1080 píxeles · Procesador ‎1,3 GHz core_i5_13VA",
@@ -319,7 +330,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd19",
+    "id": "pd20",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5 40 8GB RAM 512GB SSD 15,6\"",
     "specs": "4 núcleos / 8 hilos. · Frecuencia máxima de hasta 4.3 GHz. · Arquitectura AMD Zen 2. · 6 MB de caché total. · Gráficos integrados AMD Radeon 610M. · Excelente para ofimática, navegación, clases virtuales y multitarea diaria.",
@@ -330,7 +341,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd20",
+    "id": "pd21",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK FLIP RYZEN 5 AI 220W 8GB RAM 512GB SSD 16\"",
     "specs": "HP OMNIBOOK FLIP 16 be0003dx · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla 1920x1200 píxeles · procesador: AMD Ryzen™ 5 220 (hasta 4,9 GHz, 16 MB de caché L3, 6 núcleos)",
@@ -341,7 +352,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd21",
+    "id": "pd22",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK CORE 5 8 GB RAM 512GB SSD 14\"",
     "specs": "- Modelo: Intel Core 5 120U. · ESPECIFICACIONES TECNICAS · - Frecuencia base: hasta 1,4 GHz como frecuencia publicada de referencia. · - Frecuencia máxima turbo: hasta 5,0 GHz. · - Núcleos: 10. · -Hilos: 12.",
@@ -352,7 +363,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd22",
+    "id": "pd23",
     "source": "planeta-digital",
     "name": "MACBOOK AIR M1 8GB RAM 256GB SSD SPACE GRAY 13.3",
     "specs": "MACBOOK AIR M1 8GB 256GB · ESPECIFICACIONES TECNICAS: · Detalles técnicos · Apple MacBook Air de 13 pulgadas con pantalla Retina · Mostrar · Procesador",
@@ -363,7 +374,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd23",
+    "id": "pd24",
     "source": "planeta-digital",
     "name": "MACBOOK AIR M1 8GB RAM 256GB SSD 13.3 \"",
     "specs": "MACBOOK AIR M1 - A2337 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Resolución máxima de pantalla 2560 x 1600 · Procesador ‎3,1 GHz apple_m1",
@@ -374,7 +385,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd24",
+    "id": "pd25",
     "source": "planeta-digital",
     "name": "Lenovo ideapad Flex, Ultra 5 225U 8GB, 512GB, 2-1, Tactil 14Pulg",
     "specs": "Lenovo IdeaPad 5 14″ 14IAL10 · Procesador: · Intel Core Ultra 5 225U · Memoria RAM: · 8GB LPDDR5 8000MHZ · Almacenamiento:",
@@ -385,7 +396,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd25",
+    "id": "pd26",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD SLIM 3X SNAPDRAGON 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos · Frecuencia máxima: 3.0 GHz · Caché: 30 MB · Arquitectura ARM · NPU Qualcomm Hexagon de hasta 45 TOPS para funciones de Inteligencia Artificial · Plataforma Copilot+ PC",
@@ -396,7 +407,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd26",
+    "id": "pd27",
     "source": "planeta-digital",
     "name": "ACER ASPIRE I5 13VA 8GB RAM 512GB SSD X360 15,6\"",
     "specs": "Intel Core i5-1335U · 13ª generación · 10 núcleos / 12 hilos · 2 núcleos de rendimiento + 8 de eficiencia · Frecuencia base: 1.30 GHz · Hasta 4.60 GHz Turbo",
@@ -407,7 +418,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd27",
+    "id": "pd28",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I7-13VA 12GB RAM 512GB SSD 14\"",
     "specs": "ASUS VIVOBOOK X1404VA · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador ‎1,7 GHz core_i7_13va",
@@ -418,7 +429,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd28",
+    "id": "pd29",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3540, I5-13va, 16GB, 512GB, 15.6Pulg",
     "specs": "Especificaciones técnicas · Procesador: Intel Ci5-1355U 1.7Ghz hasta 5.0Ghz. · Memoria RAM: 16GB DDR5-4800 · Disco: 512B PCIe Gen 4.0 · Tarjeta de video: Tarjeta gráfica Intel® Iris® Xe o UHD integrada para procesador · Sistema operativo: WINDOWS 11 HOME",
@@ -429,7 +440,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd29",
+    "id": "pd30",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8GB RAM 512GB SSD TOUCH 14",
     "specs": "14AHP9-8640HS · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla 1920x1200 · Máxima resolución de pantalla 1920x1200 píxeles · Procesador ‎3,5 GHz ryzen_5",
@@ -440,7 +451,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd30",
+    "id": "pd31",
     "source": "planeta-digital",
     "name": "LENOVO IDEPAD SLIM 3 RYZEN 5 16GB RAM 512 GB SSD 15,6\"",
     "specs": "Wi-Fi 6 (802.11ax) · Bluetooth 5.1 o superior · 1 × USB-C 3.2 Gen 1 (datos, carga y DisplayPort según versión) · 2 × USB-A 3.2 Gen 1 · 1 × HDMI 1.4b · 1 × Entrada combinada para audífonos y micrófono (3.5 mm)",
@@ -451,7 +462,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd31",
+    "id": "pd32",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 15 3535, RYZEN 7-7730U, 16GB RAM, 512GB SSD, TACTIL 15.6\" PULGADAS",
     "specs": "DELL INSPIRON 15 3535 · Procesador: · AMD Ryzen 7 7730U · Memoria RAM: 16GB RAM · DDR4 · Disco: 512GB SSD",
@@ -462,7 +473,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd32",
+    "id": "pd33",
     "source": "planeta-digital",
     "name": "Asus Vivobook Core 5-14va (>i7-13va) 12GB, 512GB, 15.6Pulg",
     "specs": "Asus vivobook X1504VAP · Procesador: · Intel® Core™ 5 120U 1,4 GHz (caché de 12 MB, hasta 5,0 GHz, 10 núcleos, 12 subprocesos) · Pantalla: · RAM: · 12GB DDR4",
@@ -473,7 +484,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd33",
+    "id": "pd34",
     "source": "planeta-digital",
     "name": "LENOVO THINKBOOK CORE 5 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos / 12 hilos. · 4 núcleos de alto rendimiento (P-Cores). · 4 núcleos de eficiencia (E-Cores). · Frecuencia máxima de hasta 4.8 GHz en núcleos de rendimiento. · Frecuencia máxima de hasta 3.6 GHz en núcleos de eficiencia. · 12 MB de caché Intel® Smart Cache.",
@@ -484,7 +495,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd34",
+    "id": "pd35",
     "source": "planeta-digital",
     "name": "DELL PRO 16 RYZEN 5 220 16GB RAM 512GB SS 16\"",
     "specs": "2× USB-C Thunderbolt™ 4.0 con Power Delivery y DisplayPort™ · 2× USB-A 3.2 Gen 1 · 1× HDMI 2.1 · 1× RJ45 Ethernet Gigabit · 1× entrada combinada para audífonos/micrófono · 1× puerto de alimentación de 4.5 mm",
@@ -495,7 +506,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd35",
+    "id": "pd36",
     "source": "planeta-digital",
     "name": "HP PROBOOK 440 ULTRA 5 16GB RAM 512GB SSD WINDOWS 11 - 14 \"",
     "specs": "HP PROBOOK 440 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎ultra_5",
@@ -506,7 +517,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd36",
+    "id": "pd37",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK 5 FLIP 14, CORE 5-120U, 8GB, 512GB 14 \"",
     "specs": "Brand: HP · Model: OmniBook 5 Flip · Form Factor: 2-in-1 Convertible · Operating System: Windows 11 Pro · Display Size: 14 inch · Resolution: FHD+ (1920 x 1200p)",
@@ -517,7 +528,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd37",
+    "id": "pd38",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK S16 i5-13va 8 GB RAM 512GB SSD FLIP 16'' táctil WUXGA",
     "specs": "ASUS VIVOBOOK S16 FLIP X360 · ESPECIFICACIONES TECNICAS: · Procesador: · Intel® Core™ i5-1335U · Processor 1.3 GHz (12MB Cache, up to 4.6 GHz, 10 cores, 12 Threads) · Tarjeta de video: Intel® HD Graphics",
@@ -528,7 +539,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd38",
+    "id": "pd39",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 3530 I7-13VA 16GB RAM 512GB SSD 15.6\"",
     "specs": "DELL INSPIRON 3530 TACTIL · ESPECIFICACIONES TECNICAS: · Pantalla: con retroiluminación LED antirreflejante FHD (1920 x 1080) de 15.6 pulgadas, borde estrecho, pantalla WVA · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS",
@@ -539,7 +550,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd39",
+    "id": "pd40",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK RYZEN AI 5 330W 16GB RAM 512 GB SSD TOUCH 15.6\"",
     "specs": "Arquitectura Zen 5 · 6 núcleos / 12 hilos · Procesador con NPU para funciones de IA · Ideal para productividad, multitarea, programación y uso profesional · 16 GB RAM · Ideal para multitarea y aplicaciones de productividad",
@@ -550,7 +561,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd40",
+    "id": "pd41",
     "source": "planeta-digital",
     "name": "DELL 14 RYZEN Al5 330W 16GB RAM 512GB SSD 14\"",
     "specs": "CPU · AMD Ryzen AI 5 330 · GPU · AMD Radeon 820M · Pantalla · 14.0”, WQXGA (2560 x 1600), 120 Hz, IPS",
@@ -561,7 +572,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd41",
+    "id": "pd42",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK 16 SNAPDRAGON 16GB RAM 1TB SSD 16\"",
     "specs": "Procesador: Qualcomm Snapdragon X · Velocidad: Hasta 4 GHz · Núcleos: 8 · Modelo CPU: Purwa · Frecuencia máxima: 2.97 GHz · RAM instalada: 16 GB",
@@ -572,7 +583,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd42",
+    "id": "pd43",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
     "specs": "LENOVO YOGA 7 RYZEN 5 · ESPECIFICACIONES TECNICAS · Resolución de la pantalla ‎1920 x 1200 píxeles · RAM 8 GB · Disco duro 512 GB SSD · Coprocesador de gráficos AMD Radeon 760M",
@@ -583,7 +594,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd43",
+    "id": "pd44",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3340 I7-13VA 16GB RAM 512GB SSD WINDOWS 11- 13.3\"",
     "specs": "3340 - 1355U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920 x 1080 píxeles · Procesador ‎5 GHz core_i7 _ 13 va",
@@ -594,7 +605,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd44",
+    "id": "pd45",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK ULTRA 5 8GB RAM 512GB SSD OLED TOUCH 14\"",
     "specs": "UX3405MA-125H · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎3,6 GHz core_i5",
@@ -605,7 +616,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd45",
+    "id": "pd46",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5340 I7-13VA 16 GB RAM 512GB SSD 13,3''",
     "specs": "DELL LATITUDE 5340 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador ‎1,3 GHz core_i7_13va",
@@ -616,7 +627,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd46",
+    "id": "pd47",
     "source": "planeta-digital",
     "name": "HP ENVY RYZEN 5-8000HS 16GB RAM 512GB SSD X360 14",
     "specs": "HP ENVY X360 14 - FA0013DX · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎3,5 GHz",
@@ -624,17 +635,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/713rbdICSQL._AC_SY450.jpg?v=1749152357",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/713rbdICSQL._AC_SY450.jpg?v=1749152357",
     "url": "https://planetadigitalec.com/products/hp-envy-ryzen-5-8000hs-16gb-ram-512gb-ssd-x360-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd47",
-    "source": "planeta-digital",
-    "name": "ACER ASPIRE 14 ULTRA 5 226V 16GB RAM 1TB SSD TOUCH 14\"",
-    "specs": "Intel Core Ultra 5 226V · Serie 2 – Lunar Lake · 8 núcleos / 8 hilos · Frecuencia base: 2.10 GHz · Frecuencia máxima: 4.50 GHz · Caché: 8 MB",
-    "price": 810,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71_p3A4A-fL._AC.jpg?v=1788550136",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71_p3A4A-fL._AC.jpg?v=1788550136",
-    "url": "https://planetadigitalec.com/products/acer-aspire-14-ultra-5-226v-16gb-ram-1tb-ssd-touch-14",
     "badge": "Precio bajo"
   },
   {
@@ -860,17 +860,6 @@ window.catalogProducts = [
   {
     "id": "pg9",
     "source": "planeta-gamer",
-    "name": "ASUS TUF A16 RYZEN 7 - 7445HS 16GB RAM 512GB SSD RTX 4050 16\"",
-    "specs": "ASUS TUF A16 FA607N · ESPECIFICACIONES TECNICAS · - Pantalla: 16\"FHD 1920 x 1200 WUXGA. · - Procesador: AMD Ryzen 7 7445HS 3.5GHz hasta 4.7GHz. · - Gráficos dedicada: NVIDIA GeForce RTX 4050 6GB GDDR6 (194 AI Tops). · - Potencia Grafica: 2420MHz* at 140W (2370MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost).",
-    "price": 1350,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg10",
-    "source": "planeta-gamer",
     "name": "ACER NITRO V15 I7-13VA 16GB RAM 512GB SSD RTX 4060 GAMING - 15.6",
     "specs": "ACER NITRO V15 ANV15-51 · ESPECIFICACIONES TECNICAS · Procesador: · Intel® Core™ i7-13620H de 13ª generación, 10 núcleos, 16 hilos, 24 MB de caché, hasta 4.90 GHz · Memoria RAM: · 16GB DDR5",
     "price": 1350,
@@ -880,7 +869,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg11",
+    "id": "pg10",
     "source": "planeta-gamer",
     "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4060 8GB, 15,6pulg",
     "specs": "Modelo · : MSI CYBORG 15 A12VF / RG1512043 · Procesador · : Intel Core i7-13620H, 10 nucleos (6P+4E) hasta 4.9Ghz · : 16GB DDR5-4800 SO-DIMM / (Máxima capacidad: 64GB) · Almacenamiento",
@@ -891,7 +880,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg12",
+    "id": "pg11",
     "source": "planeta-gamer",
     "name": "ASUS VIVOBOOK PRO ULTRA 9 16GB RAM 512Gb SSD RTX 6GB OLED 15.6\"",
     "specs": "15N6506MJ - 185H · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución de pantalla 1920 x 1080 · Máxima resolución de pantalla ‎1920 x 1080 píxeles · Procesador ‎core_i9",
@@ -899,6 +888,17 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61e9lwZE90L._AC_SX466.jpg?v=1738263041",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61e9lwZE90L._AC_SX466.jpg?v=1738263041",
     "url": "https://planetadigitalec.com/products/asus-vivobook-pro-ultra-9-24gb-ram-2tb-ssd-rtx-6gb-oled-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg12",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF A16 RYZEN 7 - 7445HS 16GB RAM 512GB SSD RTX 4050 16\"",
+    "specs": "ASUS TUF A16 FA607N · ESPECIFICACIONES TECNICAS · - Pantalla: 16\"FHD 1920 x 1200 WUXGA. · - Procesador: AMD Ryzen 7 7445HS 3.5GHz hasta 4.7GHz. · - Gráficos dedicada: NVIDIA GeForce RTX 4050 6GB GDDR6 (194 AI Tops). · - Potencia Grafica: 2420MHz* at 140W (2370MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost).",
+    "price": 1380,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
+    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050-16",
     "badge": "Precio bajo"
   },
   {
