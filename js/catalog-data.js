@@ -541,17 +541,6 @@ window.catalogProducts = [
   {
     "id": "pd39",
     "source": "planeta-digital",
-    "name": "DELL INSPIRON 3530 I7-13VA 16GB RAM 512GB SSD 15.6\"",
-    "specs": "DELL INSPIRON 3530 TACTIL · ESPECIFICACIONES TECNICAS: · Pantalla: con retroiluminación LED antirreflejante FHD (1920 x 1080) de 15.6 pulgadas, borde estrecho, pantalla WVA · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS",
-    "price": 800,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71uNGA2Q34L._AC_SL1500.jpg?v=1711584746",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71uNGA2Q34L._AC_SL1500.jpg?v=1711584746",
-    "url": "https://planetadigitalec.com/products/dell-inspiron-3530-i7-13va-16gb-ram-512gb-ssd-touch-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd40",
-    "source": "planeta-digital",
     "name": "HP OMNIBOOK RYZEN AI 5 330W 16GB RAM 512 GB SSD TOUCH 15.6\"",
     "specs": "Arquitectura Zen 5 · 6 núcleos / 12 hilos · Procesador con NPU para funciones de IA · Ideal para productividad, multitarea, programación y uso profesional · 16 GB RAM · Ideal para multitarea y aplicaciones de productividad",
     "price": 800,
@@ -561,7 +550,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd41",
+    "id": "pd40",
     "source": "planeta-digital",
     "name": "DELL 14 RYZEN Al5 330W 16GB RAM 512GB SSD 14\"",
     "specs": "CPU · AMD Ryzen AI 5 330 · GPU · AMD Radeon 820M · Pantalla · 14.0”, WQXGA (2560 x 1600), 120 Hz, IPS",
@@ -572,7 +561,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd42",
+    "id": "pd41",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK 16 SNAPDRAGON 16GB RAM 1TB SSD 16\"",
     "specs": "Procesador: Qualcomm Snapdragon X · Velocidad: Hasta 4 GHz · Núcleos: 8 · Modelo CPU: Purwa · Frecuencia máxima: 2.97 GHz · RAM instalada: 16 GB",
@@ -583,7 +572,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd43",
+    "id": "pd42",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
     "specs": "LENOVO YOGA 7 RYZEN 5 · ESPECIFICACIONES TECNICAS · Resolución de la pantalla ‎1920 x 1200 píxeles · RAM 8 GB · Disco duro 512 GB SSD · Coprocesador de gráficos AMD Radeon 760M",
@@ -594,7 +583,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd44",
+    "id": "pd43",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3340 I7-13VA 16GB RAM 512GB SSD WINDOWS 11- 13.3\"",
     "specs": "3340 - 1355U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920 x 1080 píxeles · Procesador ‎5 GHz core_i7 _ 13 va",
@@ -605,7 +594,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd45",
+    "id": "pd44",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK ULTRA 5 8GB RAM 512GB SSD OLED TOUCH 14\"",
     "specs": "UX3405MA-125H · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎3,6 GHz core_i5",
@@ -616,7 +605,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd46",
+    "id": "pd45",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5340 I7-13VA 16 GB RAM 512GB SSD 13,3''",
     "specs": "DELL LATITUDE 5340 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador ‎1,3 GHz core_i7_13va",
@@ -627,7 +616,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd47",
+    "id": "pd46",
     "source": "planeta-digital",
     "name": "HP ENVY RYZEN 5-8000HS 16GB RAM 512GB SSD X360 14",
     "specs": "HP ENVY X360 14 - FA0013DX · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎3,5 GHz",
@@ -638,7 +627,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd48",
+    "id": "pd47",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5550 ULTRA 5-13U 16GB RAM 512GB SSD EMPRESARIAL 15.6",
     "specs": "DELL LATITUDE 5550 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución máxima de pantalla 1920x1080 MP · Procesador ‎4,4 GHz ULTRA 5 · RAM ‎16 GB SDRAM",
@@ -649,7 +638,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd49",
+    "id": "pd48",
     "source": "planeta-digital",
     "name": "HP CORE 7-150u, 16 GB RAM, 512GB SSD, WINDOWS 11, TOUCH 15.6PULG",
     "specs": "Procesador: Intel Core 7 150U (10 núcleos / 12 hilos / hasta 5.40 GHz / 12 MB caché). · RAM: 16 GB DDR5 5600 MHz. · Disco: 512 GB SSD NVMe M.2. · Tarjeta de video integrada: Intel Graphics. · Sistema operativo: Windows 11 Home. · Pantalla: 15.6\" Full HD (1920 × 1080) IPS Táctil, 60 Hz.",
@@ -660,7 +649,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd50",
+    "id": "pd49",
     "source": "planeta-digital",
     "name": "HP ENVY ULTRA 5 8GB RAM DDR5 512GB SSD TOUCH X360 16",
     "specs": "HP ENVY ULTRA 5 AC0013DX · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla 1920 x 1200 píxeles · Procesador ‎4,3 GHz Intel_Mobile_CPU",
@@ -671,7 +660,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd51",
+    "id": "pd50",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I7-13VA 16GB RAM 512GB SSD 15\"",
     "specs": "ASUS VIVOBOOK 15-X1504VA · ESPECIFICACIONES TECNICAS: · Descripción: · »Modelo: Asus Vivobook 15-X1504VA · »Procesador: I · ntel®",
@@ -682,7 +671,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd52",
+    "id": "pd51",
     "source": "planeta-digital",
     "name": "HP 15 FD ULTRA 5 225U 16GB RAM 512GB SSD 15,6\"",
     "specs": "Arquitectura gráfica moderna integrada en los procesadores Intel Core Ultra · Compatible con creación de contenido, edición multimedia y diseño ligero · Soporte para múltiples pantallas externas · Aceleración por IA para aplicaciones compatibles · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
@@ -693,7 +682,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd53",
+    "id": "pd52",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD 5 CORE 5 - 120U 16GB RAM 512 GB SSD TOUCH X360 16",
     "specs": "LENOVO IDEAPAD 5 CORE 5 - 120U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla 1920x1200 · Procesador ‎4GHz apple_core 5",
@@ -704,7 +693,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd54",
+    "id": "pd53",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD 5 2 EN 1 RYZEN 5 8645HS 16GB RAM 512GB SSD 16\"",
     "specs": "6 núcleos / 12 hilos. · Frecuencia base de 4.3 GHz. · Frecuencia máxima de hasta 5.0 GHz . · 22 MB de caché total. · Arquitectura Zen 4. · Tecnología de fabricación de 4 nm.",
@@ -715,7 +704,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd55",
+    "id": "pd54",
     "source": "planeta-digital",
     "name": "HP 15 FD ULTRA 5 125H 16GB RAM 512Gb SSD 15,6\"",
     "specs": "Arquitectura gráfica moderna integrada en los procesadores Intel Core Ultra · Compatible con creación de contenido, edición multimedia y diseño ligero · Soporte para múltiples pantallas externas · Aceleración por IA para aplicaciones compatibles · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
@@ -726,7 +715,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd56",
+    "id": "pd55",
     "source": "planeta-digital",
     "name": "LENOVO IDEPAD SLIM 5 CORE 7-15U 16GB RAM 512GBSSD 16",
     "specs": "LENOVO IDEPAD SLIM 5 -16IRU9 - 150U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla 1920 x 1200 píxeles · Procesador ‎2,7 GHz core_7_150U",
@@ -737,7 +726,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd57",
+    "id": "pd56",
     "source": "planeta-digital",
     "name": "HP CORE I7 - 13VA, 12 GB RAM, 512GB SSD, WINDOWS 11, TOUCH 15.6PULG",
     "specs": "Especificaciones técnicas · Procesador: · Procesador Intel Core i7-1355U de 3,70 GHz (hasta 5,0 GHz) · Memoria RAM: 12GB RAM · Disco: 512GB SSD · Tarjeta de video integrada:",
@@ -748,7 +737,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd58",
+    "id": "pd57",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK I5-13VA 8GB RAM 512GB SSD OLED 14\"",
     "specs": "ASUS ZENBOOK 14X OLED Q410V · ESPECIFICACIONES TECNICAS: · Microprocesador: · Memoria: · 8 GB de RAM · Almacenamiento:",
@@ -759,7 +748,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd59",
+    "id": "pd58",
     "source": "planeta-digital",
     "name": "DELL 16 CORE 5- 16GB RAM 512 GB SSD TOUCH 16 \"",
     "specs": "Intel Core 5-120U · Gráficos: Intel Iris Xe integrados · Memoria RAM: 16GB DDR5-5200 (2 slots, hasta 64GB) · Almacenamiento: 512GB SSD M.2 PCIe 4.0 · Pantalla: 16″ FHD+ IPS 300nits antirreflejo · Puertos: 1×USB-C 3.2 Gen2, 1×Thunderbolt 4, 2×USB-A 3.2 Gen1, HDMI 2.1, RJ-45, combo audio",
@@ -1168,17 +1157,6 @@ window.catalogProducts = [
   {
     "id": "pg37",
     "source": "planeta-gamer",
-    "name": "ASUS TUF A18 RYZEN 7 260 16GB RAM 1TB SSD RTX 5050 18\"",
-    "specs": "8 núcleos / 16 hilos. · Frecuencia base de 3.8 GHz. · Frecuencia máxima de hasta 5.1 GHz . · 24 MB de caché total. · Arquitectura AMD Ryzen 200 Series. · Tecnología AMD Ryzen AI integrada (hasta 16 TOPS).",
-    "price": 1730,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H64nWXxtL._AC_SX466__1_02a970fc-cfff-41b6-b5b4-dc843bee8fbf.jpg?v=1793999599",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H64nWXxtL._AC_SX466__1_02a970fc-cfff-41b6-b5b4-dc843bee8fbf.jpg?v=1793999599",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a18-ryzen-7-260-16gb-ram-512gb-ssd-rtx-5050-18",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg38",
-    "source": "planeta-gamer",
     "name": "DELL ALIENWARE 16 AURORA , CORE 7 240H , 16 GB RAM , 1TB SSD RTX 5060 16 \"",
     "specs": "Marca: Dell Alienware · Serie y modelo: 16 AURORA AC16250 · Color: Azul · Tipo: Laptop Gaming · Marca: Intel · Línea: Core 7",
     "price": 1730,
@@ -1188,7 +1166,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg39",
+    "id": "pg38",
     "source": "planeta-gamer",
     "name": "ACER NITRO V16 Core 7 240H, Nvidia 5060, 16GB, 1TB",
     "specs": "Modelo: Acer Gaming Nitro V16 AI ANV16-72 · Procesador: Intel® Core™ 7 240H (alto rendimiento, ideal para gaming moderno y multitarea exigente) · Núcleos / Hilos: 14 núcleos híbridos (6 de rendimiento + 8 de eficiencia) / 20 hilos · Memoria RAM: 32 GB DDR5 (altísima velocidad, perfecta para juegos AAA, streaming y edición profesional) · Almacenamiento: 1 TB SSD NVMe (arranque ultra rápido, carga instantánea de juegos y amplio espacio para archivos pesados) · Tarjeta de video: NVIDIA® GeForce RTX™ 5060 (8 GB GDDR dedicada)",
@@ -1199,7 +1177,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg40",
+    "id": "pg39",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 RYZEN 7- 260W 16GB RAM 512Gb SSD RTX 5060 15,6 \"",
     "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Resolución máxima de pantalla 2560x1600 píxeles · Procesador ‎5,1 GHz amd_ryzen_7_260W",
@@ -1210,7 +1188,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg41",
+    "id": "pg40",
     "source": "planeta-gamer",
     "name": "ACER NITRO V15 I9 13VA 32GB RAM, 1TB SSD RTX 5060 15,6\"",
     "specs": "Hasta 5.40 GHz con Intel® Turbo Boost · 24 MB de Intel® Smart Cache · Arquitectura NVIDIA Blackwell de última generación · Ray Tracing para iluminación y gráficos ultra realistas · DLSS 4 con generación de fotogramas mediante IA · NVIDIA Reflex para menor latencia en juegos competitivos",
@@ -1221,18 +1199,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg42",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF A18 RYZEN 7 260W 16GB RAM 1TB SSD RTX 5060 18\"",
-    "specs": "Arquitectura moderna para gaming de última generación · Ray Tracing para gráficos realistas · DLSS para mejorar FPS en juegos exigentes · 18” pulgadas · Resolución Full HD (1920 × 1080) o superior (según configuración) · Panel IPS (mejores colores y ángulos de visión)",
-    "price": 1840,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H64nWXxtL._AC_SX466.jpg?v=1779212311",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H64nWXxtL._AC_SX466.jpg?v=1779212311",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a18-ryzen-7-260w-16gb-ram-1tb-ssd-rtx-5060-18",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg43",
+    "id": "pg41",
     "source": "planeta-gamer",
     "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5060 15,6\"",
     "specs": "MSI CYBORG 15 · ESPECIFICACIONES TECNICAS · Procesador: · Intel® Core™ 7 240H (10 Núcleos / 16 Hilos, hasta 5.2 GHz) · Memoria RAM: · 32GB DDR5 5600 MHz (2×16GB, Expandible hasta 96GB)",
@@ -1243,7 +1210,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg44",
+    "id": "pg42",
     "source": "planeta-gamer",
     "name": "ASUS V16 CORE 7 16GB RAM 1TB SSD RTX 5070 16\"",
     "specs": "Wi-Fi 6 · Bluetooth 5.3 · 1 × USB-C 3.2 Gen 1 · 2 × USB-A 3.2 Gen 1 · 1 × USB 2.0 · 1 × HDMI",
@@ -1254,7 +1221,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg45",
+    "id": "pg43",
     "source": "planeta-gamer",
     "name": "ASUS TUF A17 RYZEN 9 7940 HS 32GB 1TB SSD RTX 4060 17\"",
     "specs": "ASUS TUF A17 FA707XV · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎17 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador 4 GHz ryzen_9",
@@ -1265,7 +1232,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg46",
+    "id": "pg44",
     "source": "planeta-gamer",
     "name": "ASUS ROG FLOW Z13 I9 13VA 16GB RAM 1TB SSD RTX 4060 13,3\"",
     "specs": "14 núcleos / 20 hilos (6 Performance + 8 Efficient) · Frecuencia máxima de hasta 5.4 GHz · 24 MB de caché Intel Smart Cache · Alto rendimiento para gaming, multitarea, edición y aplicaciones exigentes · 16 GB RAM · Memoria de alto rendimiento para multitarea, gaming y productividad",
@@ -1276,7 +1243,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg47",
+    "id": "pg45",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO 14 ULTRA 9 16GB RAM 1TB SSD RTX 4070 14\"",
     "specs": "16 núcleos / 22 hilos. · Frecuencia máxima de hasta 5.1 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura Intel Meteor Lake. · Tecnología de fabricación Intel 4. · Incorpora NPU Intel AI Boost para tareas de inteligencia artificial.",
@@ -1287,7 +1254,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg48",
+    "id": "pg46",
     "source": "planeta-gamer",
     "name": "HP OMEN SLIM ULTRA 9 1TB SSD 16GB RAM RTX 5070 15,6\"",
     "specs": "HP OMEN SLIM 16-AN0119NR · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ Ultra 9 285H (alto rendimiento de nueva generación con IA, ideal para gaming y multitarea pesada) · Núcleos / Hilos: 16 núcleos híbridos (alto rendimiento + eficiencia optimizada) · Memoria RAM: 16 GB DDR5 (alta velocidad, ideal para juegos modernos y trabajo profesional) · Almacenamiento: 1 TB SSD PCIe® Gen4 NVMe (arranque ultra rápido y gran capacidad para juegos y archivos)",
@@ -1298,7 +1265,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg49",
+    "id": "pg47",
     "source": "planeta-gamer",
     "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
     "specs": "ESPECIFICACIONES TECNICAS: · EQUIPO OPEN BOX - GARANTIA 1 AÑO · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla ‎2560 x 1600 · Máxima resolución de pantalla 2560 x 1600 píxeles · Procesador ‎2,5 GHz Ultra _i7_family",
@@ -1309,7 +1276,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg50",
+    "id": "pg48",
     "source": "planeta-gamer",
     "name": "MSI CYBORG ULTRA 7 155H 64GB RAM 1TB SSD RTX 4060 15,6\"",
     "specs": "6 núcleos de rendimiento (Performance) · 8 núcleos de eficiencia (Efficient) · 2 núcleos de ultra baja potencia (Low Power Efficient) · Frecuencia Turbo de hasta 4.8 GHz · 24 MB Intel Smart Cache · Intel AI Boost (NPU) para acelerar tareas de inteligencia artificial con menor consumo energético.",
@@ -1320,7 +1287,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg51",
+    "id": "pg49",
     "source": "planeta-gamer",
     "name": "HP OMEN RYZEN 9 8940HX 1TB SSD 32GB RAM RTX 5060 16 \"",
     "specs": "16.0\" 2K (1920 × 1200) · Panel IPS LED · Brillo de 300 nits · Frecuencia variable de 60 Hz a 144 Hz (VRR) · Relación de aspecto 16:10 · Amplios ángulos de visión",
@@ -1331,7 +1298,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg52",
+    "id": "pg50",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7-14VA(>Ultra 7 155h) 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎16 Pulgadas · Procesador ‎5,5 GHz core_i7_14va · Memoria RAM 16GB DDR5 · Disco duro 1TB ‎SSD",
@@ -1342,7 +1309,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg53",
+    "id": "pg51",
     "source": "planeta-gamer",
     "name": "ASUS ROG ZEPHYRUS G16 ULTRA 9-18H 16GB RAM 1TB SSD RTX 4070 - 16",
     "specs": "ASUS ROG ZEPHYRUS G16 GU605MI · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Procesador ‎intel_core_ultra_9 · RAM ‎16 GB SO-DIMM",
@@ -1353,7 +1320,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg54",
+    "id": "pg52",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7 14VA 32GB RAM 512GB SSD RTX 4070 16\"",
     "specs": "Base: 2.2 GHz · Turbo Máximo: Hasta 5.2 GHz · Tamaño: 16 pulgadas · Resolución: WQXGA (2560 × 1600) (en la mayoría de configuraciones del Legion 5 16IRX9 con RTX 4070) · Relación de aspecto: 16:10 · Tasa de refresco: 165 Hz",
@@ -1364,7 +1331,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg55",
+    "id": "pg53",
     "source": "planeta-gamer",
     "name": "ASUS TUF F16 I7-14VA 32 GB RAM 1 TB SSD VIDEO 8GB RTX 5060 16\"",
     "specs": "Marca: ASUS TUF · Color: Gris · Tipo: Laptop · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
@@ -1375,7 +1342,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg56",
+    "id": "pg54",
     "source": "planeta-gamer",
     "name": "HP OMEN SLIM ULTRA 7 - 255H 1TB SSD 16GB RAM RTX 5070 15,6\"",
     "specs": "16 pulgadas · Resolución hasta WQXGA (según configuración) · Panel IPS · Relación 16:10 · Alta tasa de refresco (hasta 240 Hz según versión) · Colores precisos y amplios ángulos de visión",
@@ -1386,7 +1353,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg57",
+    "id": "pg55",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION PRO 5 RYZEN 7 8745HX 1TB SSD 32GB RAM RTX 5060 15,6\"",
     "specs": "LENOVO LEGION PRO 5 16ADR10 · ESPECIFICACIONES TECNICAS · Procesador: AMD Ryzen™ 7 8745HX (alto rendimiento, ideal para gaming exigente y tareas profesionales pesadas) · Núcleos / Hilos: 8 núcleos / 16 hilos (excelente potencia en multitarea y procesos intensivos) · Memoria RAM: 32 GB DDR5 (máxima fluidez para juegos, edición avanzada y trabajo profesional) · Almacenamiento: 1 TB SSD NVMe (velocidad ultra rápida y amplio espacio para archivos y juegos)",
@@ -1397,7 +1364,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg58",
+    "id": "pg56",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 PRO RYZEN 9 8945HX 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "LENOVO LEGION 5 PRO 16ADR10 · Rendimiento · Procesador · Procesador AMD Ryzen™ 9 8940HX (2,40 GHz hasta 5,30 GHz) · Sistema operativo · Windows 11 Home 64",
@@ -1408,7 +1375,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg59",
+    "id": "pg57",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Marca: ASUS · Color: Gris · Tipo: Laptop Gaming · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
@@ -1419,7 +1386,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg60",
+    "id": "pg58",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "ACER PREDATOR HELIOS NEO ULTRA 9 PHN16S-71 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Resolución máxima de pantalla 2560x1600 píxeles · Procesador ‎2,7 GHz intel_core_ultra_9",
@@ -1427,6 +1394,28 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
     "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-16gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg59",
+    "source": "planeta-gamer",
+    "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
+    "specs": "Modelo: MSI Crosshair 16 HX AI 02XW · Procesador: Intel Core Ultra 7 255HX · Núcleos / hilos: 20 núcleos / 20 hilos · Memoria RAM: 16 GB DDR5 · Almacenamiento: 1 TB SSD NVMe · Tarjeta gráfica: NVIDIA GeForce RTX 5070 de 8 GB GDDR7",
+    "price": 2130,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
+    "url": "https://planetadigitalec.com/products/msi-crosshair-ultra-7-16gb-ram-1tb-ssd-rtx-5070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg60",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 RYZEN 9-9900HX 16GB RAM 1TB SSD RTX 5060 - GAMING 16\"",
+    "specs": "ASUS ROG STRIX G16 RYZEN 9 G614FM · ESPECIFICACIONES TECNICAS · Procesador AMD Ryzen 9-9955HX · (Frecuencia hasta 5.40 GHz, 80MB de caché, 16 núcleos, 32 subprocesos). · Memoria RAM 16 GB 5600 DDR5 · Almacenamiento 1TB SSD (Disco estado sólido PCIe NVME M.2).",
+    "price": 2180,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-9900hx-32gb-ram-1tb-ssd-rtx-5060-gaming-16",
     "badge": "Precio bajo"
   },
   {
@@ -1542,17 +1531,6 @@ window.catalogProducts = [
   {
     "id": "m11",
     "source": "mundotek",
-    "name": "Xiaomi Redmi A7 Pro Ram 4GB-128GB",
-    "specs": "Xiaomi Redmi A7 Pro Ram 4GB-128GB",
-    "price": 250,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/xiaomi-redmi-a7-pro.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/xiaomi-redmi-a7-pro.webp",
-    "url": "https://mundotek.com.ec/producto/xiaomi-redmi-a7-pro-ram-4gb-128gb/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "m12",
-    "source": "mundotek",
     "name": "Honor X5c Plus Ram 4GB- 256GB",
     "specs": "Honor X5c Plus Ram 4GB- 256GB",
     "price": 270,
@@ -1562,7 +1540,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m13",
+    "id": "m12",
     "source": "mundotek",
     "name": "SAMSUNG GALAXY A17 Ram 8GB-4gb /128GB-256GB",
     "specs": "SAMSUNG GALAXY A17 Ram 8GB-4gb /128GB-256GB",
@@ -1573,7 +1551,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m14",
+    "id": "m13",
     "source": "mundotek",
     "name": "ZTE Nubia V80 Max Ram 4+10 GB-256GB",
     "specs": "ZTE Nubia V80 Max Ram 4+10 GB-256GB",
@@ -1584,7 +1562,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m15",
+    "id": "m14",
     "source": "mundotek",
     "name": "Motorola G17 Ram 4GB- 256GB",
     "specs": "Motorola G17 Ram 4GB- 256GB",
@@ -1595,7 +1573,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m16",
+    "id": "m15",
     "source": "mundotek",
     "name": "Tecno Spark 9 Pro",
     "specs": "Tecno Spark 9 Pro",
@@ -1606,7 +1584,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m17",
+    "id": "m16",
     "source": "mundotek",
     "name": "Xiaomi Redmi 15c Ram 8gb / 256gb",
     "specs": "Xiaomi Redmi 15c Ram 8gb / 256gb",
@@ -1617,7 +1595,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m18",
+    "id": "m17",
     "source": "mundotek",
     "name": "Realme Narzo 30 (5G)",
     "specs": "Realme Narzo 30 (5G)",
@@ -1628,7 +1606,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m19",
+    "id": "m18",
     "source": "mundotek",
     "name": "Infinix Hot 70 Ram 4+4 GB-256GB",
     "specs": "Infinix Hot 70 Ram 4+4 GB-256GB",
@@ -1639,7 +1617,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m20",
+    "id": "m19",
     "source": "mundotek",
     "name": "XIAOMI Redmi 17 Ram 6GB-256GB",
     "specs": "XIAOMI Redmi 17 Ram 6GB-256GB",
@@ -1650,7 +1628,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m21",
+    "id": "m20",
     "source": "mundotek",
     "name": "OPPO A5 5G Ram 8GB/ 256GB",
     "specs": "OPPO A5 5G Ram 8GB/ 256GB",
@@ -1661,7 +1639,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m22",
+    "id": "m21",
     "source": "mundotek",
     "name": "Samsung Galaxy A37 5G Ram 6GB- 8GB/128GB-256GB",
     "specs": "Samsung Galaxy A37 5G Ram 6GB- 8GB/128GB-256GB",
@@ -1672,7 +1650,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m23",
+    "id": "m22",
     "source": "mundotek",
     "name": "Celular Honor X7E 256GB Ram8GB-256GB",
     "specs": "Celular Honor X7E 256GB Ram8GB-256GB",
@@ -1683,7 +1661,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m24",
+    "id": "m23",
     "source": "mundotek",
     "name": "Realme P3 5G RAM 8GB/12GB- 256GB/512GB +control",
     "specs": "Realme P3 5G RAM 8GB/12GB- 256GB/512GB +control",
@@ -1694,7 +1672,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m25",
+    "id": "m24",
     "source": "mundotek",
     "name": "Xiaomi Mi 10 lite 128gb 6gb Ram 5G",
     "specs": "Xiaomi Mi 10 lite 128gb 6gb Ram 5G",
@@ -1705,7 +1683,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m26",
+    "id": "m25",
     "source": "mundotek",
     "name": "Infinix HOT 70 Pro 5G+ RAM 8+8GB -256GB",
     "specs": "Infinix HOT 70 Pro 5G+ RAM 8+8GB -256GB",
@@ -1716,7 +1694,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m27",
+    "id": "m26",
     "source": "mundotek",
     "name": "Samsung Galaxy A36 5G Ram 8GB / 256GB",
     "specs": "Samsung Galaxy A36 5G Ram 8GB / 256GB",
@@ -1727,7 +1705,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m28",
+    "id": "m27",
     "source": "mundotek",
     "name": "Honor 600 Elite 5G Ram 8GB-256GB",
     "specs": "Honor 600 Elite 5G Ram 8GB-256GB",
@@ -1738,7 +1716,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m29",
+    "id": "m28",
     "source": "mundotek",
     "name": "Honor 600E Ram 8GB-256GB",
     "specs": "Honor 600E Ram 8GB-256GB",
@@ -1749,7 +1727,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m30",
+    "id": "m29",
     "source": "mundotek",
     "name": "Infinix Note 60 Pro 5G RAM 8+8 GB/256GB",
     "specs": "Infinix Note 60 Pro 5G RAM 8+8 GB/256GB",
@@ -1760,7 +1738,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m31",
+    "id": "m30",
     "source": "mundotek",
     "name": "Motorola Edge 70 Fusion Ram 8GB-256GB +Buds motorola",
     "specs": "Motorola Edge 70 Fusion Ram 8GB-256GB +Buds motorola",
@@ -1771,7 +1749,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m32",
+    "id": "m31",
     "source": "mundotek",
     "name": "XIAOMI POCO F4 Ram 8GB/ 256GB",
     "specs": "XIAOMI POCO F4 Ram 8GB/ 256GB",
@@ -1782,7 +1760,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m33",
+    "id": "m32",
     "source": "mundotek",
     "name": "ZTE NUBIA NEO 05 GT RAM 12+12GB -256GB",
     "specs": "ZTE NUBIA NEO 05 GT RAM 12+12GB -256GB",
@@ -1793,7 +1771,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m34",
+    "id": "m33",
     "source": "mundotek",
     "name": "Redmi Note 15 Pro Plus 5G Ram12GB/ 256GB",
     "specs": "Redmi Note 15 Pro Plus 5G Ram12GB/ 256GB",
@@ -1804,7 +1782,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m35",
+    "id": "m34",
     "source": "mundotek",
     "name": "Samsung Galaxy A57 Ram 8GB-256GB IA",
     "specs": "Samsung Galaxy A57 Ram 8GB-256GB IA",
@@ -1815,7 +1793,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m36",
+    "id": "m35",
     "source": "mundotek",
     "name": "IPHONE 11 PRO MAX OPEN BOX A 256GB",
     "specs": "IPHONE 11 PRO MAX OPEN BOX A 256GB",
@@ -1826,7 +1804,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m37",
+    "id": "m36",
     "source": "mundotek",
     "name": "Poco X8 Pro 5G Ram 12Gb-512GB",
     "specs": "Poco X8 Pro 5G Ram 12Gb-512GB",
@@ -1837,7 +1815,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m38",
+    "id": "m37",
     "source": "mundotek",
     "name": "Infinix GT 50 Pro HydroFlow y gatillos laterales Ram 12+12 GB-256GB",
     "specs": "Infinix GT 50 Pro HydroFlow y gatillos laterales Ram 12+12 GB-256GB",
@@ -1848,7 +1826,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m39",
+    "id": "m38",
     "source": "mundotek",
     "name": "Oppo Reno13F 5G Ram 12GB/ 512GB IP69",
     "specs": "Oppo Reno13F 5G Ram 12GB/ 512GB IP69",
@@ -1905,6 +1883,17 @@ window.catalogProducts = [
   {
     "id": "ag5",
     "source": "alta-gama",
+    "name": "Galaxy S23 FE 5G – Open Box",
+    "specs": "Pantalla: DYNAMIC AMOLED 2X 6,4″ Full HD+ 1.080 x 2340 · Procesador: Snapdragon 8 Gen 1 · RAM: 8GB · Almacenamiento: 128GB · Cámara frontal:10MP · Cámara trasera: 50MP + 12MP + 8MP",
+    "price": 360,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/05/S23FE-MORADO.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/05/S23FE-MORADO.png",
+    "url": "https://altagamastore.ec/producto/galaxy-s23fe-5g-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag6",
+    "source": "alta-gama",
     "name": "iPhone 12 – Open Box",
     "specs": "Pantalla: Super Retina XDR OLED 6,1″ FullHD 2532 x 1170 · Procesador: Apple A14 Bionic · RAM: 4GB · Almacenamiento: 64GB – 128GB – 256GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
     "price": 360,
@@ -1914,7 +1903,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag6",
+    "id": "ag7",
+    "source": "alta-gama",
+    "name": "Galaxy S22 5G – Open Box",
+    "specs": "Pantalla: AMOLED 6,1″ Full HD+ 2.340 x 1.080 · Procesador: Snapdragon 8 Gen 1 · RAM: 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal:10MP · Cámara trasera: 50MP + 12MP + 10MP",
+    "price": 360,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-52-1.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-52-1.png",
+    "url": "https://altagamastore.ec/producto/samsung-galaxy-s22-5g/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag8",
     "source": "alta-gama",
     "name": "C85 – NFC",
     "specs": "Pantalla: IP LCD 6.8 HD +720 * 1570, 144HZ · Procesador: Snapdragon 685 · RAM: 6GB – 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 8MP · Cámaras traseras: 50MP",
@@ -1925,7 +1925,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag7",
+    "id": "ag9",
     "source": "alta-gama",
     "name": "A6X",
     "specs": "Pantalla: 6,75″ HD+ LCD, 120Hz · Procesador: Qualcomm Snapdragon 685 Octa – Core · RAM: 4GB · Almacenamiento:128GB/256GB · Cámara frontal: 5 MP · Cámara trasera: 13 MP",
@@ -1936,7 +1936,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag8",
+    "id": "ag10",
     "source": "alta-gama",
     "name": "P3 – 5G",
     "specs": "Pantalla: AMOLED 6.67 Full HD + 1080 x 2400 · Procesador: Snapdragon 6 Gen 4 5G · RAM: 6GB – 8GB – 12GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 16MP · Cámaras traseras: 50MP – 2MP",
@@ -1947,7 +1947,40 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag9",
+    "id": "ag11",
+    "source": "alta-gama",
+    "name": "Pixel 8A – Open Box",
+    "specs": "Pantalla: Super Actua Display OLED 6,1″ 2400 x 1080 px, 430 ppi), 60-120 Hz, Corning Gorilla Glass 3. · Procesador: Google Tensor G3 (4nm)Chip de seguridad Titan M2 · RAM: 8 GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 13MP (f/2.2, ultra gran angular) · Cámara trasera: 50MP + 48MP + 48MP",
+    "price": 390,
+    "image": "https://altagamastore.ec/wp-content/uploads/2026/05/Pixel-8-Gris.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/05/Pixel-8-Gris.png",
+    "url": "https://altagamastore.ec/producto/pixel-8-a-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag12",
+    "source": "alta-gama",
+    "name": "Galaxy S22+ 5G – Open Box",
+    "specs": "Pantalla: AMOLED 6,6″ Full HD+ 1080 x 2340 · Procesador: Snapdragon 8 Gen 1 · RAM: 8GB · Almacenamiento: 128GB- 256GB · Cámara frontal: 10MP · Cámara trasera: 50MP + 12MP + 12MP",
+    "price": 390,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-55-1.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-55-1.png",
+    "url": "https://altagamastore.ec/producto/samsung-galaxy-s22/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag13",
+    "source": "alta-gama",
+    "name": "Galaxy S23 5G – Open Box",
+    "specs": "Pantalla: AMOLED 6,1″ Full HD+ 2.340 x 1.080 · Procesador: Snapdragon 8 Gen 2 · RAM: 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal:12MP · Cámara trasera: 50MP + 12MP + 10MP",
+    "price": 410,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/05/GALAXY-S23.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/05/GALAXY-S23.png",
+    "url": "https://altagamastore.ec/producto/galaxy-s23-5g-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag14",
     "source": "alta-gama",
     "name": "iPhone 12 Pro – Open Box",
     "specs": "Pantalla: Super Retina XDR OLED de 6,1″ FullHD 2532 x 1170 · Procesador: Apple A14 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512 GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP + 12MP",
@@ -1958,7 +1991,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag10",
+    "id": "ag15",
+    "source": "alta-gama",
+    "name": "iPhone 13 – Open Box",
+    "specs": "Pantalla: Super Retina XDR OLED 6,1″ Full HD+ 2532 x 1170 · Procesador: Apple A15 Bionic · RAM: 4GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
+    "price": 420,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-5-2.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-5-2.png",
+    "url": "https://altagamastore.ec/producto/iphone-13-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag16",
     "source": "alta-gama",
     "name": "A6",
     "specs": "Pantalla: 6,75″ HD+ LCD, 120Hz · Procesador: Snapdragon 685 (Version 4G) · RAM: 6GB · Almacenamiento: 256GB · Cámara frontal: 8 MP · Cámara trasera: 50MP + 2MP",
@@ -1969,7 +2013,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag11",
+    "id": "ag17",
+    "source": "alta-gama",
+    "name": "Galaxy S23+ 5G – Open Box",
+    "specs": "Pantalla: AMOLED 6,6″ Full HD+ 2.340 x 1.080 · Procesador: Snapdragon 8 Gen 2 · RAM: 8GB · Almacenamiento: 256GB · Cámara frontal: 12MP · Cámara trasera: 50MP + 12MP + 10MP",
+    "price": 460,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/09/Galaxy-S23-Plus-Negro.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/09/Galaxy-S23-Plus-Negro.png",
+    "url": "https://altagamastore.ec/producto/galaxy-s23-plus-5g-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag18",
     "source": "alta-gama",
     "name": "Galaxy A36 5G",
     "specs": "Pantalla: SUPER AMOLED 6,7″ Full HD+ · Procesador: Snapdragon 6 GEN 3 · RAM: 8GB · Almacenamiento: 256GB · Cámara frontal: 12MP · Cámara trasera: 50MP + 8MP + 5MP",
@@ -1980,7 +2035,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag12",
+    "id": "ag19",
+    "source": "alta-gama",
+    "name": "iPhone 14 – Open Box",
+    "specs": "Pantalla: OLED Retina 6.1″ 2532 x 1170 Super Retina XDR · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
+    "price": 460,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-6-1.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-6-1.png",
+    "url": "https://altagamastore.ec/producto/iphone-14-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag20",
     "source": "alta-gama",
     "name": "Redmi Note 15 Pro 5G",
     "specs": "Pantalla: AMOLED CrystalRes 1.5K de 6.83 pulgadas a 120 Hz · Procesador: Mediatek Dimensity 7400-Ultra · RAM: 8GB · Almacenamiento: 256GB · Cámara frontal: 20MP · Cámaras traseras: 200MP + 8MP",
@@ -1991,7 +2057,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag13",
+    "id": "ag21",
+    "source": "alta-gama",
+    "name": "Pixel 9A – Open Box",
+    "specs": "Pantalla: pOLED 6,3″ 2424 x 1080 · Procesador: Google Tensor G4 + chip de seguridad Titan M2 · RAM: 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 13MP · Cámara trasera: 48MP + 13MP (Ultra Gran Angular)",
+    "price": 480,
+    "image": "https://altagamastore.ec/wp-content/uploads/2026/06/Pixel-9A-Negro.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/06/Pixel-9A-Negro.png",
+    "url": "https://altagamastore.ec/producto/pixel-9a-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag22",
     "source": "alta-gama",
     "name": "iPhone 12 Pro Max – Open Box",
     "specs": "Pantalla: Super Retina XDR OLED de 6,7″ FullHD+ 2778 x 1184 · Procesador: Apple A14 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512 GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP + 12MP",
@@ -2002,18 +2079,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag14",
+    "id": "ag23",
     "source": "alta-gama",
-    "name": "iPhone 14 – Open Box",
-    "specs": "Pantalla: OLED Retina 6.1″ 2532 x 1170 Super Retina XDR · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
+    "name": "Pixel 8 Pro – Open Box",
+    "specs": "Pantalla: Super Actua Display OLED 6,7″ 2992 x 1344 · Procesador: Google Tensor G3 Chip de seguridad Titan M2 · RAM: 12GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 10,5MP · Cámara trasera: 50MP + 48MP + 48MP",
     "price": 490,
-    "image": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-6-1.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-6-1.png",
-    "url": "https://altagamastore.ec/producto/iphone-14-open-box/",
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-11-2.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/01/Mesa-de-trabajo-1-copia-11-2.png",
+    "url": "https://altagamastore.ec/producto/pixel-8-pro-open-box/",
     "badge": "Precio bajo"
   },
   {
-    "id": "ag15",
+    "id": "ag24",
     "source": "alta-gama",
     "name": "Galaxy A37 5G",
     "specs": "Pantalla: SUPER AMOLED 6,7″ Full HD+ (2340 X 1080), 120Hz. · Procesador: Exynos 140 (4nm) · RAM: 6GB – 8GB · Almacenamiento: 128 GB – 256GB · Cámara frontal: 12MP · Cámara trasera: 50MP + 8MP + 5MP",
@@ -2024,7 +2101,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag16",
+    "id": "ag25",
     "source": "alta-gama",
     "name": "Moto Edge 70 Fusion",
     "specs": "Pantalla: AMOLED 6.78¨ 1.5K 2712X1220p HDR+ · Procesador: Snapdragon 7s Gen 3 · RAM: 8GB – 12gb · Almacenamiento: 256GB – 512GB · Cámara frontal: 32MP · Cámara trasera: 50MP Sony LYTIA 710 + 13MP Ultra Gran Angular",
@@ -2035,7 +2112,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag17",
+    "id": "ag26",
     "source": "alta-gama",
     "name": "A6 PRO",
     "specs": "Pantalla: 6,57″ AMOLED, 120Hz · Procesador: Media Tek Dimensity 6300 5G Octa-Core · RAM: 8GB · Almacenamiento:128GB/256GB · Cámara frontal: 16 MP · Cámara trasera: 50 MP + 2 MP",
@@ -2046,7 +2123,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag18",
+    "id": "ag27",
     "source": "alta-gama",
     "name": "Poco X8 Pro 5G",
     "specs": "Pantalla: AMOLED de 6.59 pulgadas con resolución 1.5K (2756 x 1268 píxeles). · Procesador: MediaTek Dimensity 8500 Ultra (4 nm) · RAM: 8GB – 12GB · Almacenamiento: 256GB – 512GB · Cámara frontal: 20MP · Cámaras traseras: 50MP + 8MP",
@@ -2057,7 +2134,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag19",
+    "id": "ag28",
     "source": "alta-gama",
     "name": "Galaxy S22 Ultra – Open Box",
     "specs": "Pantalla: AMOLED 6,8″ QHD+ 3.080 x 1.440 · Procesador: Snapdragon 8 Gen 1 · RAM: 8GB – 12GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara Frontal: 40MP · Cámara Trasera: 108MP + 12MP + 10MP + 10MP",
@@ -2068,7 +2145,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag20",
+    "id": "ag29",
+    "source": "alta-gama",
+    "name": "Galaxy S25 FE – Open box",
+    "specs": "Pantalla: 6,7″ Dynamic AMOLED 2X, resolución 2340 × 1080, tasa de refresco hasta 120 Hz. · Procesador: Exynos 2400 (4 nm) · RAM: 8 GB · Almacenamiento: 256 GB · Cámara frontal: 12 MP · Cámara trasera: 50 MP (principal) + 12 MP (ultra-gran angular) + 8 MP (teleobjetivo 3×)",
+    "price": 550,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/10/Galaxy-S25-Fe-negro-azabache.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/10/Galaxy-S25-Fe-negro-azabache.png",
+    "url": "https://altagamastore.ec/producto/galaxy-s25-fe-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag30",
     "source": "alta-gama",
     "name": "iPhone 13",
     "specs": "Pantalla: Super Retina XDR OLED 6,1″ Full HD+ 2532 x 1170 · Procesador: Apple A15 Bionic · RAM: 4GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
@@ -2079,7 +2167,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag21",
+    "id": "ag31",
     "source": "alta-gama",
     "name": "Redmi Note 15 Pro Plus 5G",
     "specs": "Pantalla: AMOLED curva 6,83″ 1.5K+ 3200 x 1440 · Procesador: Snapdragon 7s Gen 4 · RAM: 12GB – 16GB · Almacenamiento: 256GB – 512GB – 1TB · Cámara frontal: 32MP · Cámaras traseras: 200MP + 12MP + 8MP",
@@ -2090,7 +2178,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag22",
+    "id": "ag32",
     "source": "alta-gama",
     "name": "Galaxy A57 5G",
     "specs": "Pantalla: 6,7″ FHD+ Super AMOLED (2340 X 1080), 120 Hz. · Procesador: Samsung Exynos 1580 (4 nm) · RAM: 8GB -12GB · Almacenamiento: 128 GB – 256GB · Cámara frontal: 32MP · Cámara trasera: 50MP + 12MP + 5MP",
@@ -2101,7 +2189,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag23",
+    "id": "ag33",
     "source": "alta-gama",
     "name": "iPhone 13 Pro – Open Box",
     "specs": "Pantalla: OLED Super Retina XDR 6,1″ 2532 x 1170 120Hz · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámaras traseras: 12MP + 12MP + 12MP",
@@ -2112,7 +2200,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag24",
+    "id": "ag34",
+    "source": "alta-gama",
+    "name": "iPhone 14 Pro – Open Box",
+    "specs": "Pantalla: 6,1″ OLED Super Retina XDR 2556 × 1179 · Procesador: Apple A16 Bionic · RAM: 6 GB · Almacenamiento: 128 GB – 256 GB – 512 GB – 1 TB · Cámara frontal: 12 MP · Cámara trasera: 48 MP + 12 MP + 12 MP",
+    "price": 600,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/IPHONE-14-PRO-NEGRO.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/IPHONE-14-PRO-NEGRO.png",
+    "url": "https://altagamastore.ec/producto/iphone-14-pro-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag35",
     "source": "alta-gama",
     "name": "iPhone 13 Pro Max – Open Box",
     "specs": "Pantalla: Super Retina XDR 6,7″ ProMotion 120 Hz 2778 x 1284 · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP + 12MP",
@@ -2123,7 +2222,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag25",
+    "id": "ag36",
     "source": "alta-gama",
     "name": "iPhone 15 – Open Box",
     "specs": "Pantalla: OLED Super Retina XDR 6,1″ 2556 x 1179 · Procesador: Apple A16 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámaras traseras: 48MP + 12MP",
@@ -2134,7 +2233,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag26",
+    "id": "ag37",
+    "source": "alta-gama",
+    "name": "Galaxy S23 Ultra – Open Box",
+    "specs": "Pantalla: AMOLED 6,8″ QHD+ 3.080 x 1.440 · Procesador: Snapdragon 8 Gen 2 · RAM: 12GB · Almacenamiento: 256GB · Cámara Frontal: 12MP · Cámara Trasera: 200MP + 12MP + 10MP + 10MP",
+    "price": 620,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/09/Galaxy-S23-Ultra-Negro.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/09/Galaxy-S23-Ultra-Negro.png",
+    "url": "https://altagamastore.ec/producto/galaxy-s23-ultra-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag38",
     "source": "alta-gama",
     "name": "RENO 16F 5G",
     "specs": "Pantalla: 6,57″ AMOLED, FullHD + 1080 X 2372, 120Hz · Procesador: Media Tek Dimensity 7300 – Energy · RAM: 8GB – 12GB · Almacenamiento: 128GB/256GB (Ampliable via microSD) · Cámara frontal: 50 MP · Cámara trasera: 50 MP + 50 MP + 8MP",
@@ -2145,7 +2255,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag27",
+    "id": "ag39",
     "source": "alta-gama",
     "name": "Poco X8 Pro Max 5G",
     "specs": "Pantalla: · 6,83″ 1,5K 120 Hz pantalla AMOLED ultra-brillante ( · 2772 x 1280) · Procesador: MediaTek Dimensity 9500s (3nm) · RAM: 12GB · Almacenamiento: 256GB – 512GB",
@@ -2156,7 +2266,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag28",
+    "id": "ag40",
     "source": "alta-gama",
     "name": "Honor 600",
     "specs": "Características Principales: · Pantalla: AMOLED 6,57″ con resolucion 1.5K (2728 x 1264 pixeles), tasa de refresco de 120Hz. · Procesador: Snapdragon 7 Gen 4 (Octa Core) con GPU Adreno 722. · RAM: 8GB – 12GB · Almacenamiento: 256GB – 512GB · Cámara frontal: 50 MP (F2.0).",
@@ -2167,7 +2277,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag29",
+    "id": "ag41",
     "source": "alta-gama",
     "name": "Pixel 10 – Open box",
     "specs": "Pantalla: LTPO OLED 6,3″ 2424 x 1080 · Procesador: Google Tensor G5 (3nm) + chip de seguridad Titan M3 · RAM: 12GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 10.5 MP · Cámara trasera: 50MP + 48MP",
@@ -2178,7 +2288,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag30",
+    "id": "ag42",
+    "source": "alta-gama",
+    "name": "Pixel 9 Pro – Open Box",
+    "specs": "Pantalla: LTPO OLED 6,3″ 2856 x 1280 · Procesador: Google Tensor G4 4nm · RAM: 16GB · Almacenamiento: 256GB · Cámara frontal: 42MP · Cámara trasera: 50MP + 48MP + 48MP",
+    "price": 710,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/Pixel-9-pro-cuarzo-rosa.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/Pixel-9-pro-cuarzo-rosa.png",
+    "url": "https://altagamastore.ec/producto/pixel-9-pro-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag43",
+    "source": "alta-gama",
+    "name": "iPhone 14 Pro Max – Open Box",
+    "specs": "Pantalla: 6,7″ OLED Super Retina XDR 2796 x 1290 · Procesador: Apple A16 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámara trasera: 48MP + 12MP + 12MP",
+    "price": 710,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/Iphone-14-pro-max-morado.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/Iphone-14-pro-max-morado.png",
+    "url": "https://altagamastore.ec/producto/iphone-14-pro-max-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag44",
     "source": "alta-gama",
     "name": "Pixel 9 Pro XL – Open Box",
     "specs": "Pantalla: LTPO OLED 6,8″ 2992 x 1344 · Procesador: Google Tensor G4 4nm · RAM: 16GB · Almacenamiento: 128GB-256GB-512GB · Cámara frontal: 42MP · Cámara trasera: 50MP + 48MP + 48MP",
@@ -2189,7 +2321,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag31",
+    "id": "ag45",
     "source": "alta-gama",
     "name": "Xiaomi 17T",
     "specs": "Pantalla: AMOLED de 6.59 pulgadas con resolución 1.5K (2756 x 1268 píxeles) tasa de refrezo de 120Hz. · Procesador: MediaTek Dimensity 8500 Ultra (4 nm) · RAM: 12GB LPDDR5X. · Almacenamiento: 512GB UFS 4.1. · Cámara frontal: 32MP · Cámaras traseras: 50MP (Leica) + 12MP Ultra Gran Angular 50MP Telefoto 5x.",
@@ -2197,17 +2329,6 @@ window.catalogProducts = [
     "image": "https://altagamastore.ec/wp-content/uploads/2026/06/XIAOMI-17T-PRO-NEGRO.png",
     "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/06/XIAOMI-17T-PRO-NEGRO.png",
     "url": "https://altagamastore.ec/producto/xiaomi-17t/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag32",
-    "source": "alta-gama",
-    "name": "iPhone 14 Pro Max – Open Box",
-    "specs": "Pantalla: 6,7″ OLED Super Retina XDR 2796 x 1290 · Procesador: Apple A16 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámara trasera: 48MP + 12MP + 12MP",
-    "price": 780,
-    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/Iphone-14-pro-max-morado.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/Iphone-14-pro-max-morado.png",
-    "url": "https://altagamastore.ec/producto/iphone-14-pro-max-open-box/",
     "badge": "Precio bajo"
   },
   {
