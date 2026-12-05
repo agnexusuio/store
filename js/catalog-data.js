@@ -398,6 +398,17 @@ window.catalogProducts = [
   {
     "id": "pd26",
     "source": "planeta-digital",
+    "name": "ASUS VIVOBOOK GO RYZEN 5 40 16 GB RAM 512GB SSD 15,6\"",
+    "specs": "4 núcleos / 8 hilos. · Frecuencia máxima de hasta 4.3 GHz. · Arquitectura AMD Zen 2. · 6 MB de caché total. · Gráficos integrados AMD Radeon 610M. · Excelente para ofimática, navegación, clases virtuales y multitarea diaria.",
+    "price": 740,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
+    "url": "https://planetadigitalec.com/products/asus-vivobook-go-ryzen-5-40-8gb-ram-512gb-ssd-15-6-copia",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd27",
+    "source": "planeta-digital",
     "name": "LENOVO IDEAPAD SLIM 3X SNAPDRAGON 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos · Frecuencia máxima: 3.0 GHz · Caché: 30 MB · Arquitectura ARM · NPU Qualcomm Hexagon de hasta 45 TOPS para funciones de Inteligencia Artificial · Plataforma Copilot+ PC",
     "price": 740,
@@ -407,7 +418,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd27",
+    "id": "pd28",
     "source": "planeta-digital",
     "name": "ACER ASPIRE I5 13VA 8GB RAM 512GB SSD X360 15,6\"",
     "specs": "Intel Core i5-1335U · 13ª generación · 10 núcleos / 12 hilos · 2 núcleos de rendimiento + 8 de eficiencia · Frecuencia base: 1.30 GHz · Hasta 4.60 GHz Turbo",
@@ -418,7 +429,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd28",
+    "id": "pd29",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I7-13VA 12GB RAM 512GB SSD 14\"",
     "specs": "ASUS VIVOBOOK X1404VA · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador ‎1,7 GHz core_i7_13va",
@@ -429,7 +440,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd29",
+    "id": "pd30",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3540, I5-13va, 16GB, 512GB, 15.6Pulg",
     "specs": "Especificaciones técnicas · Procesador: Intel Ci5-1355U 1.7Ghz hasta 5.0Ghz. · Memoria RAM: 16GB DDR5-4800 · Disco: 512B PCIe Gen 4.0 · Tarjeta de video: Tarjeta gráfica Intel® Iris® Xe o UHD integrada para procesador · Sistema operativo: WINDOWS 11 HOME",
@@ -440,7 +451,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd30",
+    "id": "pd31",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8GB RAM 512GB SSD TOUCH 14",
     "specs": "14AHP9-8640HS · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla 1920x1200 · Máxima resolución de pantalla 1920x1200 píxeles · Procesador ‎3,5 GHz ryzen_5",
@@ -451,7 +462,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd31",
+    "id": "pd32",
     "source": "planeta-digital",
     "name": "LENOVO IDEPAD SLIM 3 RYZEN 5 16GB RAM 512 GB SSD 15,6\"",
     "specs": "Wi-Fi 6 (802.11ax) · Bluetooth 5.1 o superior · 1 × USB-C 3.2 Gen 1 (datos, carga y DisplayPort según versión) · 2 × USB-A 3.2 Gen 1 · 1 × HDMI 1.4b · 1 × Entrada combinada para audífonos y micrófono (3.5 mm)",
@@ -462,7 +473,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd32",
+    "id": "pd33",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 15 3535, RYZEN 7-7730U, 16GB RAM, 512GB SSD, TACTIL 15.6\" PULGADAS",
     "specs": "DELL INSPIRON 15 3535 · Procesador: · AMD Ryzen 7 7730U · Memoria RAM: 16GB RAM · DDR4 · Disco: 512GB SSD",
@@ -473,7 +484,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd33",
+    "id": "pd34",
     "source": "planeta-digital",
     "name": "Asus Vivobook Core 5-14va (>i7-13va) 12GB, 512GB, 15.6Pulg",
     "specs": "Asus vivobook X1504VAP · Procesador: · Intel® Core™ 5 120U 1,4 GHz (caché de 12 MB, hasta 5,0 GHz, 10 núcleos, 12 subprocesos) · Pantalla: · RAM: · 12GB DDR4",
@@ -484,7 +495,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd34",
+    "id": "pd35",
     "source": "planeta-digital",
     "name": "LENOVO THINKBOOK CORE 5 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos / 12 hilos. · 4 núcleos de alto rendimiento (P-Cores). · 4 núcleos de eficiencia (E-Cores). · Frecuencia máxima de hasta 4.8 GHz en núcleos de rendimiento. · Frecuencia máxima de hasta 3.6 GHz en núcleos de eficiencia. · 12 MB de caché Intel® Smart Cache.",
@@ -495,7 +506,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd35",
+    "id": "pd36",
     "source": "planeta-digital",
     "name": "DELL PRO 16 RYZEN 5 220 16GB RAM 512GB SS 16\"",
     "specs": "2× USB-C Thunderbolt™ 4.0 con Power Delivery y DisplayPort™ · 2× USB-A 3.2 Gen 1 · 1× HDMI 2.1 · 1× RJ45 Ethernet Gigabit · 1× entrada combinada para audífonos/micrófono · 1× puerto de alimentación de 4.5 mm",
@@ -506,7 +517,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd36",
+    "id": "pd37",
     "source": "planeta-digital",
     "name": "HP PROBOOK 440 ULTRA 5 16GB RAM 512GB SSD WINDOWS 11 - 14 \"",
     "specs": "HP PROBOOK 440 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎ultra_5",
@@ -517,7 +528,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd37",
+    "id": "pd38",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK 5 FLIP 14, CORE 5-120U, 8GB, 512GB 14 \"",
     "specs": "Brand: HP · Model: OmniBook 5 Flip · Form Factor: 2-in-1 Convertible · Operating System: Windows 11 Pro · Display Size: 14 inch · Resolution: FHD+ (1920 x 1200p)",
@@ -528,7 +539,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd38",
+    "id": "pd39",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK S16 i5-13va 8 GB RAM 512GB SSD FLIP 16'' táctil WUXGA",
     "specs": "ASUS VIVOBOOK S16 FLIP X360 · ESPECIFICACIONES TECNICAS: · Procesador: · Intel® Core™ i5-1335U · Processor 1.3 GHz (12MB Cache, up to 4.6 GHz, 10 cores, 12 Threads) · Tarjeta de video: Intel® HD Graphics",
@@ -539,7 +550,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd39",
+    "id": "pd40",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK RYZEN AI 5 330W 16GB RAM 512 GB SSD TOUCH 15.6\"",
     "specs": "Arquitectura Zen 5 · 6 núcleos / 12 hilos · Procesador con NPU para funciones de IA · Ideal para productividad, multitarea, programación y uso profesional · 16 GB RAM · Ideal para multitarea y aplicaciones de productividad",
@@ -550,7 +561,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd40",
+    "id": "pd41",
     "source": "planeta-digital",
     "name": "DELL 14 RYZEN Al5 330W 16GB RAM 512GB SSD 14\"",
     "specs": "CPU · AMD Ryzen AI 5 330 · GPU · AMD Radeon 820M · Pantalla · 14.0”, WQXGA (2560 x 1600), 120 Hz, IPS",
@@ -561,7 +572,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd41",
+    "id": "pd42",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK 16 SNAPDRAGON 16GB RAM 1TB SSD 16\"",
     "specs": "Procesador: Qualcomm Snapdragon X · Velocidad: Hasta 4 GHz · Núcleos: 8 · Modelo CPU: Purwa · Frecuencia máxima: 2.97 GHz · RAM instalada: 16 GB",
@@ -572,7 +583,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd42",
+    "id": "pd43",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
     "specs": "LENOVO YOGA 7 RYZEN 5 · ESPECIFICACIONES TECNICAS · Resolución de la pantalla ‎1920 x 1200 píxeles · RAM 8 GB · Disco duro 512 GB SSD · Coprocesador de gráficos AMD Radeon 760M",
@@ -583,7 +594,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd43",
+    "id": "pd44",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3340 I7-13VA 16GB RAM 512GB SSD WINDOWS 11- 13.3\"",
     "specs": "3340 - 1355U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920 x 1080 píxeles · Procesador ‎5 GHz core_i7 _ 13 va",
@@ -594,7 +605,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd44",
+    "id": "pd45",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK ULTRA 5 8GB RAM 512GB SSD OLED TOUCH 14\"",
     "specs": "UX3405MA-125H · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎3,6 GHz core_i5",
@@ -605,7 +616,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd45",
+    "id": "pd46",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5340 I7-13VA 16 GB RAM 512GB SSD 13,3''",
     "specs": "DELL LATITUDE 5340 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎13,3 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador ‎1,3 GHz core_i7_13va",
@@ -616,7 +627,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd46",
+    "id": "pd47",
     "source": "planeta-digital",
     "name": "HP ENVY RYZEN 5-8000HS 16GB RAM 512GB SSD X360 14",
     "specs": "HP ENVY X360 14 - FA0013DX · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla ‎1920 x 1200 píxeles · Procesador ‎3,5 GHz",
@@ -627,7 +638,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd47",
+    "id": "pd48",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5550 ULTRA 5-13U 16GB RAM 512GB SSD EMPRESARIAL 15.6",
     "specs": "DELL LATITUDE 5550 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución máxima de pantalla 1920x1080 MP · Procesador ‎4,4 GHz ULTRA 5 · RAM ‎16 GB SDRAM",
@@ -638,7 +649,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd48",
+    "id": "pd49",
     "source": "planeta-digital",
     "name": "HP CORE 7-150u, 16 GB RAM, 512GB SSD, WINDOWS 11, TOUCH 15.6PULG",
     "specs": "Procesador: Intel Core 7 150U (10 núcleos / 12 hilos / hasta 5.40 GHz / 12 MB caché). · RAM: 16 GB DDR5 5600 MHz. · Disco: 512 GB SSD NVMe M.2. · Tarjeta de video integrada: Intel Graphics. · Sistema operativo: Windows 11 Home. · Pantalla: 15.6\" Full HD (1920 × 1080) IPS Táctil, 60 Hz.",
@@ -649,7 +660,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd49",
+    "id": "pd50",
     "source": "planeta-digital",
     "name": "HP ENVY ULTRA 5 8GB RAM DDR5 512GB SSD TOUCH X360 16",
     "specs": "HP ENVY ULTRA 5 AC0013DX · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla 1920 x 1200 píxeles · Procesador ‎4,3 GHz Intel_Mobile_CPU",
@@ -660,7 +671,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd50",
+    "id": "pd51",
     "source": "planeta-digital",
     "name": "HP 15 FD ULTRA 5 225U 16GB RAM 512GB SSD 15,6\"",
     "specs": "Arquitectura gráfica moderna integrada en los procesadores Intel Core Ultra · Compatible con creación de contenido, edición multimedia y diseño ligero · Soporte para múltiples pantallas externas · Aceleración por IA para aplicaciones compatibles · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
@@ -671,7 +682,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd51",
+    "id": "pd52",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD 5 CORE 5 - 120U 16GB RAM 512 GB SSD TOUCH X360 16",
     "specs": "LENOVO IDEAPAD 5 CORE 5 - 120U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎1920 x 1200 píxeles · Máxima resolución de pantalla 1920x1200 · Procesador ‎4GHz apple_core 5",
@@ -682,7 +693,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd52",
+    "id": "pd53",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD 5 2 EN 1 RYZEN 5 8645HS 16GB RAM 512GB SSD 16\"",
     "specs": "6 núcleos / 12 hilos. · Frecuencia base de 4.3 GHz. · Frecuencia máxima de hasta 5.0 GHz . · 22 MB de caché total. · Arquitectura Zen 4. · Tecnología de fabricación de 4 nm.",
@@ -693,7 +704,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd53",
+    "id": "pd54",
     "source": "planeta-digital",
     "name": "HP 15 FD ULTRA 5 125H 16GB RAM 512Gb SSD 15,6\"",
     "specs": "Arquitectura gráfica moderna integrada en los procesadores Intel Core Ultra · Compatible con creación de contenido, edición multimedia y diseño ligero · Soporte para múltiples pantallas externas · Aceleración por IA para aplicaciones compatibles · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
@@ -704,7 +715,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd54",
+    "id": "pd55",
     "source": "planeta-digital",
     "name": "LENOVO IDEPAD SLIM 5 CORE 7-15U 16GB RAM 512GBSSD 16",
     "specs": "LENOVO IDEPAD SLIM 5 -16IRU9 - 150U · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla 1920 x 1200 píxeles · Procesador ‎2,7 GHz core_7_150U",
@@ -715,7 +726,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd55",
+    "id": "pd56",
     "source": "planeta-digital",
     "name": "HP CORE I7 - 13VA, 12 GB RAM, 512GB SSD, WINDOWS 11, TOUCH 15.6PULG",
     "specs": "Especificaciones técnicas · Procesador: · Procesador Intel Core i7-1355U de 3,70 GHz (hasta 5,0 GHz) · Memoria RAM: 12GB RAM · Disco: 512GB SSD · Tarjeta de video integrada:",
@@ -726,7 +737,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd56",
+    "id": "pd57",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK I5-13VA 8GB RAM 512GB SSD OLED 14\"",
     "specs": "ASUS ZENBOOK 14X OLED Q410V · ESPECIFICACIONES TECNICAS: · Microprocesador: · Memoria: · 8 GB de RAM · Almacenamiento:",
@@ -737,7 +748,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd57",
+    "id": "pd58",
     "source": "planeta-digital",
     "name": "DELL 16 CORE 5- 16GB RAM 512 GB SSD TOUCH 16 \"",
     "specs": "Intel Core 5-120U · Gráficos: Intel Iris Xe integrados · Memoria RAM: 16GB DDR5-5200 (2 slots, hasta 64GB) · Almacenamiento: 512GB SSD M.2 PCIe 4.0 · Pantalla: 16″ FHD+ IPS 300nits antirreflejo · Puertos: 1×USB-C 3.2 Gen2, 1×Thunderbolt 4, 2×USB-A 3.2 Gen1, HDMI 2.1, RJ-45, combo audio",
@@ -750,27 +761,16 @@ window.catalogProducts = [
   {
     "id": "pg1",
     "source": "planeta-gamer",
-    "name": "HP VICTUS RYZEN 5 7535HS, 16GB RAM, 512GB SSD, VIDEO RTX 2050 4GB 15.6",
-    "specs": "15-FA1030NR · ESPECIFICACIONES TECNICAS : · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla ‎1920 x 1080 píxeles · Procesador Ryzen 5 7535HS Hasta 4.55 GHz · Memoria 16 RAM DDR4",
-    "price": 930,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XtjSj8REL._AC_SX679.jpg?v=1716931826",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XtjSj8REL._AC_SX679.jpg?v=1716931826",
-    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-5-7535hs16gb-ram-512gb-ssd-nvidia-2050-4gb-15-6",
-    "badge": "#1 más económico"
-  },
-  {
-    "id": "pg2",
-    "source": "planeta-gamer",
     "name": "LENOVO LOQ GAMING, RYZEN 5-7235HS, NVIDIA 4050 , 12GB RAM, 512GB SSD 15,6 \"",
     "specs": "Marca: Lenovo · Serie y modelo: LOQ 83JC00GKUS · Color: Gris · Tipo: Laptop Gaming · Marca: AMD · Línea: Ryzen 5",
     "price": 1180,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
     "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-ryzen-5-7235hs-nvidia-4050-16gb-ram-512gb-ssd-15-6",
-    "badge": "Precio bajo"
+    "badge": "#1 más económico"
   },
   {
-    "id": "pg3",
+    "id": "pg2",
     "source": "planeta-gamer",
     "name": "HP VICTUS GAMING, 16GB RAM, 512GB SSD, Intel Core i5-13420H RTX 4050, T.Video 6GB",
     "specs": "HP VICTUS 15-0032DX · Especificaciones técnicas · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920 x 1080 píxeles · Procesador Intel Core i5-13420H hasta 4.6Ghz",
@@ -781,7 +781,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg4",
+    "id": "pg3",
     "source": "planeta-gamer",
     "name": "Acer Nitro V15, I7-13th, Nvidia 4050 6GB, 16GB, 512GB SSD, 15.6Pulg",
     "specs": "Acer Nitro ANV15-51-789J · Especificaciones tecnicas: · Pantalla: · 15.6\" IPS (1920 x 1080p) · Procesador: · Intel Core i7-13620H (hasta 4.90 GHz, 10 cores)",
@@ -792,7 +792,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg5",
+    "id": "pg4",
     "source": "planeta-gamer",
     "name": "HP VICTUS RYZEN 5 8645HS, 16GB RAM, 512GB SSD, VIDEO RTX 4050 6GB 15.6''",
     "specs": "15-FB2082WM · ESPECIFICACIONES TECNICAS : · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla ‎1920 x 1080 píxeles · Procesador Ryzen 5 8645HS Hasta 5.0 GHz · Memoria 16 RAM",
@@ -803,7 +803,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg6",
+    "id": "pg5",
     "source": "planeta-gamer",
     "name": "MSI KATANA 15 I7 13VA 512GB SSD 16GB RAM , RTX 4050 15,6''",
     "specs": "Katana 15-B13Vfk · Especificaciones técnicas · Procesador: Intel Core i7-13620H (Frecuencia hasta 4.60 GHz, 24MB de caché, 10 núcleos, 16 hilos). · Memoria RAM: 16 GB DDR4 · Disco: 512 GB SSD M.2 · Tarjeta de video dedicada: NVIDIA GeForce RTX 4050 6GB",
@@ -814,7 +814,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg7",
+    "id": "pg6",
     "source": "planeta-gamer",
     "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4050 6GB, 15,6pulg",
     "specs": "Modelo · : MSI CYBORG 15 A12VF / RG1512043 · Procesador · : Intel Core i7-13620H, 10 nucleos (6P+4E) hasta 4.9Ghz · : 16GB DDR5-4800 SO-DIMM / (Máxima capacidad: 64GB) · Almacenamiento",
@@ -825,7 +825,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg8",
+    "id": "pg7",
     "source": "planeta-gamer",
     "name": "HP VICTUS RYZEN 7 7445 HS 16GB RAM 512GB SSD RTX 4050 15,6 \"",
     "specs": "HP VICTUS 15FB3093DX · ESPECIFICACIONES TECNICAS · Procesador: · AMD Ryzen™ 7 7445HS (alto rendimiento, ideal para gaming, edición y multitarea exigente) · Núcleos / Hilos: · 8 núcleos / 16 hilos",
@@ -836,7 +836,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg9",
+    "id": "pg8",
     "source": "planeta-gamer",
     "name": "ACER NITRO V15 I7-13VA 16GB RAM 512GB SSD RTX 4060 GAMING - 15.6",
     "specs": "ACER NITRO V15 ANV15-51 · ESPECIFICACIONES TECNICAS · Procesador: · Intel® Core™ i7-13620H de 13ª generación, 10 núcleos, 16 hilos, 24 MB de caché, hasta 4.90 GHz · Memoria RAM: · 16GB DDR5",
@@ -847,7 +847,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg10",
+    "id": "pg9",
     "source": "planeta-gamer",
     "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4060 8GB, 15,6pulg",
     "specs": "Modelo · : MSI CYBORG 15 A12VF / RG1512043 · Procesador · : Intel Core i7-13620H, 10 nucleos (6P+4E) hasta 4.9Ghz · : 16GB DDR5-4800 SO-DIMM / (Máxima capacidad: 64GB) · Almacenamiento",
@@ -858,7 +858,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg11",
+    "id": "pg10",
     "source": "planeta-gamer",
     "name": "ASUS VIVOBOOK PRO ULTRA 9 16GB RAM 512Gb SSD RTX 6GB OLED 15.6\"",
     "specs": "15N6506MJ - 185H · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución de pantalla 1920 x 1080 · Máxima resolución de pantalla ‎1920 x 1080 píxeles · Procesador ‎core_i9",
@@ -869,7 +869,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg12",
+    "id": "pg11",
     "source": "planeta-gamer",
     "name": "ASUS TUF A16 RYZEN 7 - 7445HS 16GB RAM 512GB SSD RTX 4050 16\"",
     "specs": "ASUS TUF A16 FA607N · ESPECIFICACIONES TECNICAS · - Pantalla: 16\"FHD 1920 x 1200 WUXGA. · - Procesador: AMD Ryzen 7 7445HS 3.5GHz hasta 4.7GHz. · - Gráficos dedicada: NVIDIA GeForce RTX 4050 6GB GDDR6 (194 AI Tops). · - Potencia Grafica: 2420MHz* at 140W (2370MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost).",
@@ -880,7 +880,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg13",
+    "id": "pg12",
     "source": "planeta-gamer",
     "name": "LENOVO LOQ RYZEN 7-8000HS 16GB RAM 512GB SSD RTX 4050 WINDOWS 11 - 15.6",
     "specs": "LENOVO LOQ RYZEN 7 - 8845 HS · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎15,6 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920 x 1080 píxeles · Procesador ‎3,8 GHz amd_ryzen_7_8000",
@@ -891,7 +891,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg14",
+    "id": "pg13",
     "source": "planeta-gamer",
     "name": "ASUS TUF A16 RYZEN 7 170 16GB RAM 512GB SSD RTX 4050 16\"",
     "specs": "8 núcleos / 16 hilos. · Frecuencia base de 3,2 GHz. · Frecuencia máxima de hasta 4,75 GHz. · 20 MB de caché total. · Arquitectura de alto rendimiento diseñada para portátiles. · Excelente capacidad para ejecutar varias aplicaciones simultáneamente.",
@@ -902,7 +902,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg15",
+    "id": "pg14",
     "source": "planeta-gamer",
     "name": "DELL ALIENWARE 15 RYZEN 5 220 16GB RAM 512GB SSD RTX 4050 15,3\"",
     "specs": "6 núcleos / 12 hilos · Frecuencia máxima de hasta 4.9 GHz · 22 MB de caché total · TDP de 28 W · Gráficos integrados AMD Radeon 740M · 16 GB DDR5",
@@ -913,7 +913,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg16",
+    "id": "pg15",
     "source": "planeta-gamer",
     "name": "ASUS TUF F16 I7 13VA 16GB RAM 512GB SSD RTX 4050 15,6\"",
     "specs": "Procesador: Intel® Core™ i7-13620H de 13.ª generación (alto rendimiento para gaming, edición y multitarea) · Núcleos / Hilos: 10 núcleos (6 de rendimiento + 4 de eficiencia) / 16 hilos · Frecuencia Máxima: Hasta 4.90 GHz · Memoria Caché: 24 MB Intel Smart Cache · Memoria RAM: 16 GB DDR5 · Almacenamiento: 512 GB SSD M.2 NVMe PCIe 4.0",
@@ -924,7 +924,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg17",
+    "id": "pg16",
     "source": "planeta-gamer",
     "name": "ACER NITRO V16 CORE 7 240H 16GB RAM 512GB SSD RTX 5050 16",
     "specs": "10 núcleos / 16 hilos. · Frecuencia máxima de hasta 5.2 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura híbrida: 6 núcleos de rendimiento (P-cores) y 4 núcleos de eficiencia (E-cores). · Buen rendimiento para juegos modernos, programación, edición de video y multitarea exigente. · Permite ejecutar aplicaciones pesadas y trabajar con varios programas simultáneamente.",
@@ -935,7 +935,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg18",
+    "id": "pg17",
     "source": "planeta-gamer",
     "name": "ASUS TUF A15 RYZEN 5 - 7535HS 16GB RAM 1TB SSD RTX 4060 8GB 16\"",
     "specs": "ASUS TUF A16 FA507N · ESPECIFICACIONES TECNICAS · - Pantalla: 16\"FHD 1920 x 1200 WUXGA. · - Procesador: AMD Ryzen 7 7535HS 3.5GHz hasta 4.55GHz. · - Gráficos dedicada: NVIDIA GeForce RTX 4060 8GB GDDR6 (194 AI Tops). · - Potencia Grafica: 2420MHz* at 140W (2370MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost).",
@@ -946,7 +946,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg19",
+    "id": "pg18",
     "source": "planeta-gamer",
     "name": "DELL INSPIRON 16 7640 ULTRA 7 24 GB RAM 1 TB SSD RTX 4060 16\"",
     "specs": "DELL INSPIRON 16 7640 155H · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Resolución máxima de pantalla 2560x1600 · Procesador ‎3,8 GHz intel_core_ultra_7",
@@ -957,7 +957,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg20",
+    "id": "pg19",
     "source": "planeta-gamer",
     "name": "MSI CYBORG I7-13va, 16GB RAM, 1TB SSD, Nvidia 4060 8GB, 15,6pulg",
     "specs": "Modelo · : MSI CYBORG 15 A12VF / RG1512043 · Procesador · : Intel Core i7-13620H, 10 nucleos (6P+4E) hasta 4.9Ghz · : 16GB DDR5-4800 SO-DIMM / (Máxima capacidad: 64GB) · Almacenamiento",
@@ -968,7 +968,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg21",
+    "id": "pg20",
     "source": "planeta-gamer",
     "name": "HP VICTUS RYZEN AI 7 350 16GB RAM 1TB SSD RTX 5060 15,6\"",
     "specs": "Wi-Fi 6E · Bluetooth® 5.3 · 1 × USB-C (10 Gbps, DisplayPort™ 1.4, HP Sleep & Charge) · 2 × USB-A (5 Gbps) · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet",
@@ -979,7 +979,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg22",
+    "id": "pg21",
     "source": "planeta-gamer",
     "name": "HP VICTUS I7-13VA 32GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 16\"",
     "specs": "Procesador Intel® Core™ i7 13520H de 13va generación · Windows 11 Home · Unidad de estado sólido PCIe® Gen4 NVMe™ TLC M.2 de 1 TB · 16.1 · NVIDIA® GeForce RTX™ 4060",
@@ -990,7 +990,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg23",
+    "id": "pg22",
     "source": "planeta-gamer",
     "name": "HP VICTUS I7-13VA, Nvidia 5050 8GB, 15.6Pulg 32GB RAM, 512GB SSD",
     "specs": "Procesador: Intel Core i7-13620H de 13.ª Generación (10 núcleos, hasta 4.9 GHz) · Memoria RAM: 32GB DDR5 5200 MHz · Almacenamiento: 512GB PCIe 4.0 NVMe M.2 SSD · Pantalla: 15.6\" IPS Full HD (1920 × 1080) · Frecuencia de actualización: 144Hz · Brillo: 300 nits",
@@ -1001,7 +1001,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg24",
+    "id": "pg23",
     "source": "planeta-gamer",
     "name": "ACER NITRO V15 I7 13VA 512GB SSD 16GB RAM RTX 5050 15,6\"",
     "specs": "ACER NITRO V15 - ANV15-52 · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i7-13620H (alto rendimiento, ideal para gaming y multitarea exigente) · Núcleos / Hilos: 10 núcleos híbridos (6 de rendimiento + 4 de eficiencia) / 16 hilos · Memoria RAM: 16 GB DDR5 (fluidez óptima para juegos, trabajo y uso intensivo) · Almacenamiento: 512GB SSD NVMe (arranque rápido, cargas instantáneas y amplio espacio)",
@@ -1012,7 +1012,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg25",
+    "id": "pg24",
     "source": "planeta-gamer",
     "name": "HP OMEN SLIM ULTRA 5 225H 16GB RAM 1TB SSD RTX 5050 16\"",
     "specs": "Marca: Intel · Procesador: Intel Core Ultra 5 225H · Generación: Intel Core Ultra Serie 2 — Arrow Lake · Núcleos: 14 núcleos 4 Performance Cores 8 Efficient Cores 2 Low Power Efficient Cores · 4 Performance Cores · 8 Efficient Cores",
@@ -1023,7 +1023,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg26",
+    "id": "pg25",
     "source": "planeta-gamer",
     "name": "HP OMEN I7 14VA 32GB RAM 512GB SSD RTX 4060 16\"",
     "specs": "16 núcleos / 24 hilos · Frecuencia base de 2.20 GHz · Frecuencia máxima de hasta 5.2 GHz · 30 MB de caché Intel Smart Cache · Arquitectura híbrida: núcleos de rendimiento (P-cores) y eficiencia (E-cores) · Excelente rendimiento para gaming, multitarea, edición de video y aplicaciones profesionales exigentes.",
@@ -1034,7 +1034,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg27",
+    "id": "pg26",
     "source": "planeta-gamer",
     "name": "MSI KATANA A17 RYZEN 9 - 8945HS 32 GB RAM 1TB SSD RTX 4050 - 17",
     "specs": "MSI KATANA A17 Ai B8VE · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎17,3 Pulgadas · Máxima resolución de pantalla 1920x1080 píxeles · Procesador 5,2 GHz ryzen_9_8945HS · 32 GB RAM SO-DIMM",
@@ -1045,7 +1045,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg28",
+    "id": "pg27",
     "source": "planeta-gamer",
     "name": "ALIENWARE 16 AURORA CORE 7 16GB RAM 1TB SSD RTX 5050 WINDOWS 11 16\"",
     "specs": "Procesador: Intel Core 7 240H, 10 núcleos, 16 hilos, hasta 5.2 GHz · Memoria RAM: 16GB DDR5 5600 MT/s · Disco: 1TB SSD PCIe NVMe M.2 · Tarjeta de video: NVIDIA GeForce RTX 5050 8GB GDDR7 · Sistema operativo: Windows 11 Home · Pantalla: 16\" WQXGA (2560 x 1600), 120Hz, 300 nits, 100% sRGB, ComfortView Plus",
@@ -1056,7 +1056,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg29",
+    "id": "pg28",
     "source": "planeta-gamer",
     "name": "HP VICTUS I7 13VA 16GB RAM 1TB SSD RTX 5060 15,6\"",
     "specs": "13.ª generación Intel. · 10 núcleos (6 de rendimiento + 4 de eficiencia). · 16 hilos de procesamiento. · Frecuencia máxima de hasta 4.90 GHz . · 24 MB de caché Intel Smart Cache. · Excelente rendimiento para gaming, productividad y multitarea.",
@@ -1067,7 +1067,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg30",
+    "id": "pg29",
     "source": "planeta-gamer",
     "name": "ASUS ROG FLOW Z13 I9-13VA 16GB RAM 1TB SSD RTX 4050 - 13.3\"",
     "specs": "GZ301VU · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎13,4 Pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Resolución máxima de pantalla 2560x1600 píxeles · Procesador ‎5,4 GHz core-I9-13va generación",
@@ -1078,7 +1078,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg31",
+    "id": "pg30",
     "source": "planeta-gamer",
     "name": "ASUS VIVOBOOK 16X I9-13VA 32GB RAM 1TB SSD RTX 4050 - 16\"",
     "specs": "ASUS VIVOBOOK 16X · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla ‎1920 x 1200 · Máxima resolución de pantalla 1920 x 1200 píxeles · Procesador ‎3 GHz intel_core_i9_13va",
@@ -1089,7 +1089,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg32",
+    "id": "pg31",
     "source": "planeta-gamer",
     "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5050 15,6 \"",
     "specs": "MSI BYBORG 15 B2RWEKG · ESPECIFICACIONES TECNICAS · Procesador: · AMD Ryzen™ 7 7445HS (alto rendimiento, ideal para gaming, streaming y creación de contenido) · Núcleos / Hilos: · 8 núcleos / 16 hilos",
@@ -1100,7 +1100,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg33",
+    "id": "pg32",
     "source": "planeta-gamer",
     "name": "HP OMEN I7 14VA 32GB RAM 1TB SSD RTX 4070 15,6\"",
     "specs": "20 núcleos y 28 hilos. · Frecuencia base de 1,5 GHz aproximadamente. · Frecuencia máxima de hasta 5,5 GHz con Intel® Turbo Boost. · 33 MB de caché Intel Smart Cache. · Arquitectura híbrida: 8 núcleos de rendimiento y 12 núcleos de eficiencia. · Excelente capacidad para ejecutar videojuegos exigentes y aplicaciones profesionales.",
@@ -1111,7 +1111,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg34",
+    "id": "pg33",
     "source": "planeta-gamer",
     "name": "HP OMEN I7 14VA 32GB RAM 1 TB SSD RTX 4070 15,6\"",
     "specs": "20 núcleos / 28 hilos · 8 núcleos de rendimiento (P-cores) y 12 núcleos de eficiencia (E-cores). · Frecuencia máxima de hasta 5.5 GHz . · 33 MB de caché Intel Smart Cache. · Diseñado para gaming de alto rendimiento, edición de video, programación y multitarea exigente. · Excelente capacidad para ejecutar juegos y aplicaciones profesionales simultáneamente.",
@@ -1122,7 +1122,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg35",
+    "id": "pg34",
     "source": "planeta-gamer",
     "name": "DELL ALIENWARE 16 AURORA , CORE 7 240H , 16 GB RAM , 1TB SSD RTX 5060 16 \"",
     "specs": "Marca: Dell Alienware · Serie y modelo: 16 AURORA AC16250 · Color: Azul · Tipo: Laptop Gaming · Marca: Intel · Línea: Core 7",
@@ -1133,7 +1133,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg36",
+    "id": "pg35",
     "source": "planeta-gamer",
     "name": "ACER NITRO V16 Core 7 240H, Nvidia 5060, 16GB, 1TB",
     "specs": "Modelo: Acer Gaming Nitro V16 AI ANV16-72 · Procesador: Intel® Core™ 7 240H (alto rendimiento, ideal para gaming moderno y multitarea exigente) · Núcleos / Hilos: 14 núcleos híbridos (6 de rendimiento + 8 de eficiencia) / 20 hilos · Memoria RAM: 32 GB DDR5 (altísima velocidad, perfecta para juegos AAA, streaming y edición profesional) · Almacenamiento: 1 TB SSD NVMe (arranque ultra rápido, carga instantánea de juegos y amplio espacio para archivos pesados) · Tarjeta de video: NVIDIA® GeForce RTX™ 5060 (8 GB GDDR dedicada)",
@@ -1141,6 +1141,17 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61AEP51n1eL._AC_SL1500.jpg?v=1779316272",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61AEP51n1eL._AC_SL1500.jpg?v=1779316272",
     "url": "https://planetadigitalec.com/products/acer-nitro-core-7-240h-nvidia-5060-16gb-1tb",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg36",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA A17 RYZEN 9 8945HS 32GB RAM 1TB SSD RTX 4060 17\"",
+    "specs": "8 núcleos / 16 hilos. · Frecuencia máxima de hasta 5.2 GHz . · 16 MB de caché L3. · Arquitectura Zen 4. · Excelente rendimiento para gaming, multitarea, programación, edición de video y diseño profesional. · 32 GB RAM DDR5.",
+    "price": 1740,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/BZ0AD2505150G8ZQW2D.jpg?v=1796422191",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/BZ0AD2505150G8ZQW2D.jpg?v=1796422191",
+    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32gb-ram-1tb-ssd-rtx-4060-17",
     "badge": "Precio bajo"
   },
   {
@@ -1410,16 +1421,38 @@ window.catalogProducts = [
   {
     "id": "m1",
     "source": "mundotek",
+    "name": "ZTE Blade A35e RAM 4+2GB/64GB",
+    "specs": "ZTE Blade A35e RAM 4+2GB/64GB",
+    "price": 190,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/05/zte_blade_a35e.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/05/zte_blade_a35e.webp",
+    "url": "https://mundotek.com.ec/producto/zte-blade-a35e-ram-42gb-64gb/",
+    "badge": "#1 más económico"
+  },
+  {
+    "id": "m2",
+    "source": "mundotek",
+    "name": "Realme C11 (2021) RAM 2GB/32GB",
+    "specs": "Realme C11 (2021) RAM 2GB/32GB",
+    "price": 200,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2021/07/Realme-C11.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2021/07/Realme-C11.jpg",
+    "url": "https://mundotek.com.ec/producto/realme-c11/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m3",
+    "source": "mundotek",
     "name": "Honor Play 10 ram4+4 GB-128GB",
     "specs": "Honor Play 10 ram4+4 GB-128GB",
     "price": 230,
     "image": "https://mundotek.com.ec/wp-content/uploads/2026/07/honor-play-10.jpg",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/07/honor-play-10.jpg",
     "url": "https://mundotek.com.ec/producto/honor-play-10-ram44-gb-128gb/",
-    "badge": "#1 más económico"
+    "badge": "Precio bajo"
   },
   {
-    "id": "m2",
+    "id": "m4",
     "source": "mundotek",
     "name": "LOGIC G1L GAMING PHONE+GAME PAD+BUDS RAM 4+10GB/ 128GB",
     "specs": "LOGIC G1L GAMING PHONE+GAME PAD+BUDS RAM 4+10GB/ 128GB",
@@ -1430,7 +1463,51 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m3",
+    "id": "m5",
+    "source": "mundotek",
+    "name": "Samsung A07 Ram 4GB-6GB/ 128GB",
+    "specs": "Samsung A07 Ram 4GB-6GB/ 128GB",
+    "price": 230,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/a07.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/a07.webp",
+    "url": "https://mundotek.com.ec/producto/samsung-a07-ram-4gb-128gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m6",
+    "source": "mundotek",
+    "name": "TCL L10+",
+    "specs": "TCL L10+",
+    "price": 230,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2021/04/1062.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2021/04/1062.jpg",
+    "url": "https://mundotek.com.ec/producto/l10/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m7",
+    "source": "mundotek",
+    "name": "Tecno Spark Go 3 Ram4+4GB-128GB",
+    "specs": "Tecno Spark Go 3 Ram4+4GB-128GB",
+    "price": 230,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/tecno-spark-go-3.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/tecno-spark-go-3.webp",
+    "url": "https://mundotek.com.ec/producto/tecno-spark-go-3-ram44gb-64gb-128gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m8",
+    "source": "mundotek",
+    "name": "ZTE Blade A56 Pro RAM 4+8 /128GB",
+    "specs": "ZTE Blade A56 Pro RAM 4+8 /128GB",
+    "price": 240,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/12/a56-pro.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/12/a56-pro.webp",
+    "url": "https://mundotek.com.ec/producto/zte-blade-a56-pro-ram-48-128gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m9",
     "source": "mundotek",
     "name": "Infinix Smart 20 Ram 4 +4 GB -128GB-256GB",
     "specs": "Infinix Smart 20 Ram 4 +4 GB -128GB-256GB",
@@ -1441,7 +1518,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m4",
+    "id": "m10",
     "source": "mundotek",
     "name": "Honor X5c Plus Ram 4GB- 256GB",
     "specs": "Honor X5c Plus Ram 4GB- 256GB",
@@ -1452,7 +1529,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m5",
+    "id": "m11",
+    "source": "mundotek",
+    "name": "SAMSUNG GALAXY A17 Ram 8GB-4gb /128GB-256GB",
+    "specs": "SAMSUNG GALAXY A17 Ram 8GB-4gb /128GB-256GB",
+    "price": 270,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/sam-a17-4g.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/sam-a17-4g.webp",
+    "url": "https://mundotek.com.ec/producto/samsung-galaxy-a17-4gb-128gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m12",
+    "source": "mundotek",
+    "name": "TELEFONO LOGIC Mobility L67 ULTRA KIT",
+    "specs": "TELEFONO LOGIC Mobility L67 ULTRA KIT",
+    "price": 270,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/12/l67.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/12/l67.jpg",
+    "url": "https://mundotek.com.ec/producto/telefono-logic-mobility-l67-ultra-kit/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m13",
     "source": "mundotek",
     "name": "honor Play 20a RAM 4GB-128GB",
     "specs": "honor Play 20a RAM 4GB-128GB",
@@ -1463,7 +1562,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m6",
+    "id": "m14",
+    "source": "mundotek",
+    "name": "ZTE Nubia V80 Max Ram 4+10 GB-256GB",
+    "specs": "ZTE Nubia V80 Max Ram 4+10 GB-256GB",
+    "price": 280,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/zte-v80-max.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/zte-v80-max.jpg",
+    "url": "https://mundotek.com.ec/producto/zte-nubia-v80-max-ram-812-gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m15",
     "source": "mundotek",
     "name": "Motorola G17 Ram 4GB- 256GB",
     "specs": "Motorola G17 Ram 4GB- 256GB",
@@ -1474,7 +1584,40 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m7",
+    "id": "m16",
+    "source": "mundotek",
+    "name": "Tecno Spark 9 Pro",
+    "specs": "Tecno Spark 9 Pro",
+    "price": 310,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2022/11/Tecno-Spark-9-Pro-4.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2022/11/Tecno-Spark-9-Pro-4.jpg",
+    "url": "https://mundotek.com.ec/producto/tecno-spark-9-pro/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m17",
+    "source": "mundotek",
+    "name": "Xiaomi Redmi 15c Ram 8gb / 256gb",
+    "specs": "Xiaomi Redmi 15c Ram 8gb / 256gb",
+    "price": 310,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/redmi15c.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/redmi15c.webp",
+    "url": "https://mundotek.com.ec/producto/xiaomi-redmi-15c-ram-8gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m18",
+    "source": "mundotek",
+    "name": "Realme Narzo 30 (5G)",
+    "specs": "Realme Narzo 30 (5G)",
+    "price": 320,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2021/11/719tm7l723L._SL1500_.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2021/11/719tm7l723L._SL1500_.jpg",
+    "url": "https://mundotek.com.ec/producto/realme-narzo-30-5g/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m19",
     "source": "mundotek",
     "name": "Infinix Hot 70 Ram 4+4 GB-256GB",
     "specs": "Infinix Hot 70 Ram 4+4 GB-256GB",
@@ -1485,7 +1628,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m8",
+    "id": "m20",
     "source": "mundotek",
     "name": "Celular Honor X6E Ram 4+4 GB -256GB",
     "specs": "Celular Honor X6E Ram 4+4 GB -256GB",
@@ -1496,7 +1639,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m9",
+    "id": "m21",
+    "source": "mundotek",
+    "name": "XIAOMI Redmi 17 Ram 6GB-256GB",
+    "specs": "XIAOMI Redmi 17 Ram 6GB-256GB",
+    "price": 370,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/10/redmi-17.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/10/redmi-17.webp",
+    "url": "https://mundotek.com.ec/producto/xiaomi-redmi-17-ram-6gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m22",
     "source": "mundotek",
     "name": "OPPO A5 5G Ram 8GB/ 256GB",
     "specs": "OPPO A5 5G Ram 8GB/ 256GB",
@@ -1507,7 +1661,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m10",
+    "id": "m23",
+    "source": "mundotek",
+    "name": "Samsung Galaxy A37 5G Ram 6GB- 8GB/128GB-256GB",
+    "specs": "Samsung Galaxy A37 5G Ram 6GB- 8GB/128GB-256GB",
+    "price": 380,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/a37.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/a37.webp",
+    "url": "https://mundotek.com.ec/producto/samsung-galaxy-a37-5g-ram-8gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m24",
+    "source": "mundotek",
+    "name": "Oukitel WP53 Pro 4G 8+16GB 256GB 6.52″ Negro",
+    "specs": "Oukitel WP53 Pro 4G 8+16GB 256GB 6.52″ Negro",
+    "price": 390,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/112-oukitel-wp53-4g-8gb-128gb.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/112-oukitel-wp53-4g-8gb-128gb.jpg",
+    "url": "https://mundotek.com.ec/producto/oukitel-wp53-4g-8gb-128gb-6-52-negro/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m25",
     "source": "mundotek",
     "name": "Celular Honor X7E 256GB Ram8GB-256GB",
     "specs": "Celular Honor X7E 256GB Ram8GB-256GB",
@@ -1518,7 +1694,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m11",
+    "id": "m26",
+    "source": "mundotek",
+    "name": "Realme P3 5G RAM 8GB/12GB- 256GB/512GB +control",
+    "specs": "Realme P3 5G RAM 8GB/12GB- 256GB/512GB +control",
+    "price": 410,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/09/realmemas-control.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/09/realmemas-control.jpg",
+    "url": "https://mundotek.com.ec/producto/realme-p3-5g-ram-8gb-12gb-256gb-512gb-control/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m27",
+    "source": "mundotek",
+    "name": "Xiaomi Mi 10 lite 128gb 6gb Ram 5G",
+    "specs": "Xiaomi Mi 10 lite 128gb 6gb Ram 5G",
+    "price": 420,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2023/01/1-15.svg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2023/01/1-15.svg",
+    "url": "https://mundotek.com.ec/producto/xiaomi-mi-10-lite-128gb-6gb-ram-5g/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m28",
     "source": "mundotek",
     "name": "Infinix HOT 70 Pro 5G+ RAM 8+8GB -256GB",
     "specs": "Infinix HOT 70 Pro 5G+ RAM 8+8GB -256GB",
@@ -1529,7 +1727,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m12",
+    "id": "m29",
+    "source": "mundotek",
+    "name": "Samsung Galaxy A36 5G Ram 8GB / 256GB",
+    "specs": "Samsung Galaxy A36 5G Ram 8GB / 256GB",
+    "price": 480,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/04/a36-black-mtk.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/04/a36-black-mtk.jpg",
+    "url": "https://mundotek.com.ec/producto/samsung-galaxy-a36-5g-ram-8gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m30",
     "source": "mundotek",
     "name": "Honor 600 Elite 5G Ram 8GB-256GB",
     "specs": "Honor 600 Elite 5G Ram 8GB-256GB",
@@ -1540,7 +1749,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m13",
+    "id": "m31",
+    "source": "mundotek",
+    "name": "Samsung Galaxy A57 Ram 8GB-256GB IA",
+    "specs": "Samsung Galaxy A57 Ram 8GB-256GB IA",
+    "price": 530,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/a57.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/a57.png",
+    "url": "https://mundotek.com.ec/producto/samsung-galaxy-a57-ram-8gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m32",
     "source": "mundotek",
     "name": "Honor Magic8 Lite Ram 8GB 512GB",
     "specs": "Honor Magic8 Lite Ram 8GB 512GB",
@@ -1551,7 +1771,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m14",
+    "id": "m33",
     "source": "mundotek",
     "name": "Honor 600E Ram 8GB-256GB",
     "specs": "Honor 600E Ram 8GB-256GB",
@@ -1562,7 +1782,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m15",
+    "id": "m34",
     "source": "mundotek",
     "name": "Infinix Note 60 Pro 5G RAM 8+8 GB/256GB",
     "specs": "Infinix Note 60 Pro 5G RAM 8+8 GB/256GB",
@@ -1573,18 +1793,40 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m16",
+    "id": "m35",
     "source": "mundotek",
-    "name": "Motorola Edge 70 Fusion Ram 8GB-256GB +Buds motorola",
-    "specs": "Motorola Edge 70 Fusion Ram 8GB-256GB +Buds motorola",
+    "name": "XIAOMI POCO F4 Ram 8GB/ 256GB",
+    "specs": "XIAOMI POCO F4 Ram 8GB/ 256GB",
     "price": 580,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/70-fushion.png",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/70-fushion.png",
-    "url": "https://mundotek.com.ec/producto/motorola-edge-70-fusion-ram-8gb-256gb-buds-motorola/",
+    "image": "https://mundotek.com.ec/wp-content/uploads/2022/08/Nuevo-proyecto-11-1.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2022/08/Nuevo-proyecto-11-1.png",
+    "url": "https://mundotek.com.ec/producto/xiaomi-poco-f4-ram-8gb-256gb/",
     "badge": "Precio bajo"
   },
   {
-    "id": "m17",
+    "id": "m36",
+    "source": "mundotek",
+    "name": "ZTE NUBIA NEO 05 GT RAM 12+12GB -256GB",
+    "specs": "ZTE NUBIA NEO 05 GT RAM 12+12GB -256GB",
+    "price": 580,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/10/nubia-neo-5.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/10/nubia-neo-5.webp",
+    "url": "https://mundotek.com.ec/producto/zte-nubia-neo-05-gt-ram-1212gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m37",
+    "source": "mundotek",
+    "name": "Redmi Note 15 Pro Plus 5G Ram12GB/ 256GB",
+    "specs": "Redmi Note 15 Pro Plus 5G Ram12GB/ 256GB",
+    "price": 660,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/xiaomi-redmi-note15-pro-plus.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/xiaomi-redmi-note15-pro-plus.png",
+    "url": "https://mundotek.com.ec/producto/redmi-note-15-pro-plus-5g-ram12gb-256gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m38",
     "source": "mundotek",
     "name": "IPHONE 11 PRO MAX OPEN BOX A 256GB",
     "specs": "IPHONE 11 PRO MAX OPEN BOX A 256GB",
@@ -1595,7 +1837,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m18",
+    "id": "m39",
+    "source": "mundotek",
+    "name": "Poco X8 Pro 5G Ram 12Gb-512GB",
+    "specs": "Poco X8 Pro 5G Ram 12Gb-512GB",
+    "price": 680,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/pocox8-pro.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/pocox8-pro.jpg",
+    "url": "https://mundotek.com.ec/producto/poco-x8-pro-5g-ram-8gb-512gb/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m40",
     "source": "mundotek",
     "name": "Infinix GT 50 Pro HydroFlow y gatillos laterales Ram 12+12 GB-256GB",
     "specs": "Infinix GT 50 Pro HydroFlow y gatillos laterales Ram 12+12 GB-256GB",
@@ -1606,7 +1859,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m19",
+    "id": "m41",
     "source": "mundotek",
     "name": "Oppo Reno13F 5G Ram 12GB/ 512GB IP69",
     "specs": "Oppo Reno13F 5G Ram 12GB/ 512GB IP69",
@@ -1630,23 +1883,23 @@ window.catalogProducts = [
   {
     "id": "ag2",
     "source": "alta-gama",
-    "name": "Galaxy A17",
-    "specs": "Pantalla: SUPER AMOLED, 90HZ 6.7 Gorilla Glass Victus + · Procesador: Mediatek Helio G99 · RAM: 4GB – 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 13MP · Cámara trasera: 50MP+5MP+2MP",
-    "price": 300,
-    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/GALAXY-A17-4G-NEGRO.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/GALAXY-A17-4G-NEGRO.png",
-    "url": "https://altagamastore.ec/producto/galaxy-a17-2/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag3",
-    "source": "alta-gama",
     "name": "C71",
     "specs": "Pantalla: IP LCD 6.67 HD +720 * 1604, 120HZ · Procesador: Unisoc T7250 Octa – Core · RAM: 4GB – 6GB – 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 5MP · Cámaras traseras: 50MP",
     "price": 310,
     "image": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-C71-VERDE-OSCURO.png",
     "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-C71-VERDE-OSCURO.png",
     "url": "https://altagamastore.ec/producto/c71/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag3",
+    "source": "alta-gama",
+    "name": "Galaxy A17",
+    "specs": "Pantalla: SUPER AMOLED, 90HZ 6.7 Gorilla Glass Victus + · Procesador: Mediatek Helio G99 · RAM: 4GB – 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 13MP · Cámara trasera: 50MP+5MP+2MP",
+    "price": 320,
+    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/GALAXY-A17-4G-NEGRO.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/GALAXY-A17-4G-NEGRO.png",
+    "url": "https://altagamastore.ec/producto/galaxy-a17-2/",
     "badge": "Precio bajo"
   },
   {
@@ -1698,7 +1951,7 @@ window.catalogProducts = [
     "source": "alta-gama",
     "name": "C85 – NFC",
     "specs": "Pantalla: IP LCD 6.8 HD +720 * 1570, 144HZ · Procesador: Snapdragon 685 · RAM: 6GB – 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 8MP · Cámaras traseras: 50MP",
-    "price": 370,
+    "price": 380,
     "image": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-C85-AZUL.png",
     "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-C85-AZUL.png",
     "url": "https://altagamastore.ec/producto/c85/",
@@ -1718,17 +1971,6 @@ window.catalogProducts = [
   {
     "id": "ag10",
     "source": "alta-gama",
-    "name": "P3 – 5G",
-    "specs": "Pantalla: AMOLED 6.67 Full HD + 1080 x 2400 · Procesador: Snapdragon 6 Gen 4 5G · RAM: 6GB – 8GB – 12GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 16MP · Cámaras traseras: 50MP – 2MP",
-    "price": 390,
-    "image": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-P3-ROSA.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-P3-ROSA.png",
-    "url": "https://altagamastore.ec/producto/p3-5g/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag11",
-    "source": "alta-gama",
     "name": "Pixel 8A – Open Box",
     "specs": "Pantalla: Super Actua Display OLED 6,1″ 2400 x 1080 px, 430 ppi), 60-120 Hz, Corning Gorilla Glass 3. · Procesador: Google Tensor G3 (4nm)Chip de seguridad Titan M2 · RAM: 8 GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 13MP (f/2.2, ultra gran angular) · Cámara trasera: 50MP + 48MP + 48MP",
     "price": 390,
@@ -1738,7 +1980,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag12",
+    "id": "ag11",
     "source": "alta-gama",
     "name": "Galaxy S22+ 5G – Open Box",
     "specs": "Pantalla: AMOLED 6,6″ Full HD+ 1080 x 2340 · Procesador: Snapdragon 8 Gen 1 · RAM: 8GB · Almacenamiento: 128GB- 256GB · Cámara frontal: 10MP · Cámara trasera: 50MP + 12MP + 12MP",
@@ -1749,7 +1991,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag13",
+    "id": "ag12",
     "source": "alta-gama",
     "name": "Galaxy S23 5G – Open Box",
     "specs": "Pantalla: AMOLED 6,1″ Full HD+ 2.340 x 1.080 · Procesador: Snapdragon 8 Gen 2 · RAM: 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal:12MP · Cámara trasera: 50MP + 12MP + 10MP",
@@ -1757,6 +1999,17 @@ window.catalogProducts = [
     "image": "https://altagamastore.ec/wp-content/uploads/2025/05/GALAXY-S23.png",
     "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/05/GALAXY-S23.png",
     "url": "https://altagamastore.ec/producto/galaxy-s23-5g-open-box/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag13",
+    "source": "alta-gama",
+    "name": "P3 – 5G",
+    "specs": "Pantalla: AMOLED 6.67 Full HD + 1080 x 2400 · Procesador: Snapdragon 6 Gen 4 5G · RAM: 6GB – 8GB – 12GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 16MP · Cámaras traseras: 50MP – 2MP",
+    "price": 420,
+    "image": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-P3-ROSA.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/10/REALME-P3-ROSA.png",
+    "url": "https://altagamastore.ec/producto/p3-5g/",
     "badge": "Precio bajo"
   },
   {
@@ -1795,17 +2048,6 @@ window.catalogProducts = [
   {
     "id": "ag17",
     "source": "alta-gama",
-    "name": "Galaxy S23+ 5G – Open Box",
-    "specs": "Pantalla: AMOLED 6,6″ Full HD+ 2.340 x 1.080 · Procesador: Snapdragon 8 Gen 2 · RAM: 8GB · Almacenamiento: 256GB · Cámara frontal: 12MP · Cámara trasera: 50MP + 12MP + 10MP",
-    "price": 460,
-    "image": "https://altagamastore.ec/wp-content/uploads/2025/09/Galaxy-S23-Plus-Negro.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/09/Galaxy-S23-Plus-Negro.png",
-    "url": "https://altagamastore.ec/producto/galaxy-s23-plus-5g-open-box/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag18",
-    "source": "alta-gama",
     "name": "Galaxy A36 5G",
     "specs": "Pantalla: SUPER AMOLED 6,7″ Full HD+ · Procesador: Snapdragon 6 GEN 3 · RAM: 8GB · Almacenamiento: 256GB · Cámara frontal: 12MP · Cámara trasera: 50MP + 8MP + 5MP",
     "price": 460,
@@ -1815,7 +2057,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag19",
+    "id": "ag18",
     "source": "alta-gama",
     "name": "iPhone 14 – Open Box",
     "specs": "Pantalla: OLED Retina 6.1″ 2532 x 1170 Super Retina XDR · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
@@ -1826,7 +2068,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag20",
+    "id": "ag19",
     "source": "alta-gama",
     "name": "Redmi Note 15 Pro 5G",
     "specs": "Pantalla: AMOLED CrystalRes 1.5K de 6.83 pulgadas a 120 Hz · Procesador: Mediatek Dimensity 7400-Ultra · RAM: 8GB · Almacenamiento: 256GB · Cámara frontal: 20MP · Cámaras traseras: 200MP + 8MP",
@@ -1837,7 +2079,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag21",
+    "id": "ag20",
     "source": "alta-gama",
     "name": "Pixel 9A – Open Box",
     "specs": "Pantalla: pOLED 6,3″ 2424 x 1080 · Procesador: Google Tensor G4 + chip de seguridad Titan M2 · RAM: 8GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 13MP · Cámara trasera: 48MP + 13MP (Ultra Gran Angular)",
@@ -1848,7 +2090,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag22",
+    "id": "ag21",
     "source": "alta-gama",
     "name": "iPhone 12 Pro Max – Open Box",
     "specs": "Pantalla: Super Retina XDR OLED de 6,7″ FullHD+ 2778 x 1184 · Procesador: Apple A14 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512 GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP + 12MP",
@@ -1859,7 +2101,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag23",
+    "id": "ag22",
     "source": "alta-gama",
     "name": "Pixel 8 Pro – Open Box",
     "specs": "Pantalla: Super Actua Display OLED 6,7″ 2992 x 1344 · Procesador: Google Tensor G3 Chip de seguridad Titan M2 · RAM: 12GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 10,5MP · Cámara trasera: 50MP + 48MP + 48MP",
@@ -1870,7 +2112,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag24",
+    "id": "ag23",
     "source": "alta-gama",
     "name": "Galaxy A37 5G",
     "specs": "Pantalla: SUPER AMOLED 6,7″ Full HD+ (2340 X 1080), 120Hz. · Procesador: Exynos 140 (4nm) · RAM: 6GB – 8GB · Almacenamiento: 128 GB – 256GB · Cámara frontal: 12MP · Cámara trasera: 50MP + 8MP + 5MP",
@@ -1881,7 +2123,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag25",
+    "id": "ag24",
     "source": "alta-gama",
     "name": "Moto Edge 70 Fusion",
     "specs": "Pantalla: AMOLED 6.78¨ 1.5K 2712X1220p HDR+ · Procesador: Snapdragon 7s Gen 3 · RAM: 8GB – 12gb · Almacenamiento: 256GB – 512GB · Cámara frontal: 32MP · Cámara trasera: 50MP Sony LYTIA 710 + 13MP Ultra Gran Angular",
@@ -1892,7 +2134,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag26",
+    "id": "ag25",
     "source": "alta-gama",
     "name": "A6 PRO",
     "specs": "Pantalla: 6,57″ AMOLED, 120Hz · Procesador: Media Tek Dimensity 6300 5G Octa-Core · RAM: 8GB · Almacenamiento:128GB/256GB · Cámara frontal: 16 MP · Cámara trasera: 50 MP + 2 MP",
@@ -1903,18 +2145,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag27",
-    "source": "alta-gama",
-    "name": "Poco X8 Pro 5G",
-    "specs": "Pantalla: AMOLED de 6.59 pulgadas con resolución 1.5K (2756 x 1268 píxeles). · Procesador: MediaTek Dimensity 8500 Ultra (4 nm) · RAM: 8GB – 12GB · Almacenamiento: 256GB – 512GB · Cámara frontal: 20MP · Cámaras traseras: 50MP + 8MP",
-    "price": 530,
-    "image": "https://altagamastore.ec/wp-content/uploads/2026/03/POCO-X8-PRO-NEGRO1.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/03/POCO-X8-PRO-NEGRO1.png",
-    "url": "https://altagamastore.ec/producto/poco-x8-pro-5g/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag28",
+    "id": "ag26",
     "source": "alta-gama",
     "name": "Galaxy S22 Ultra – Open Box",
     "specs": "Pantalla: AMOLED 6,8″ QHD+ 3.080 x 1.440 · Procesador: Snapdragon 8 Gen 1 · RAM: 8GB – 12GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara Frontal: 40MP · Cámara Trasera: 108MP + 12MP + 10MP + 10MP",
@@ -1925,7 +2156,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag29",
+    "id": "ag27",
     "source": "alta-gama",
     "name": "Galaxy S25 FE – Open box",
     "specs": "Pantalla: 6,7″ Dynamic AMOLED 2X, resolución 2340 × 1080, tasa de refresco hasta 120 Hz. · Procesador: Exynos 2400 (4 nm) · RAM: 8 GB · Almacenamiento: 256 GB · Cámara frontal: 12 MP · Cámara trasera: 50 MP (principal) + 12 MP (ultra-gran angular) + 8 MP (teleobjetivo 3×)",
@@ -1936,7 +2167,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag30",
+    "id": "ag28",
     "source": "alta-gama",
     "name": "iPhone 13",
     "specs": "Pantalla: Super Retina XDR OLED 6,1″ Full HD+ 2532 x 1170 · Procesador: Apple A15 Bionic · RAM: 4GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP",
@@ -1947,7 +2178,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag31",
+    "id": "ag29",
     "source": "alta-gama",
     "name": "Redmi Note 15 Pro Plus 5G",
     "specs": "Pantalla: AMOLED curva 6,83″ 1.5K+ 3200 x 1440 · Procesador: Snapdragon 7s Gen 4 · RAM: 12GB – 16GB · Almacenamiento: 256GB – 512GB – 1TB · Cámara frontal: 32MP · Cámaras traseras: 200MP + 12MP + 8MP",
@@ -1958,18 +2189,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag32",
-    "source": "alta-gama",
-    "name": "Galaxy A57 5G",
-    "specs": "Pantalla: 6,7″ FHD+ Super AMOLED (2340 X 1080), 120 Hz. · Procesador: Samsung Exynos 1580 (4 nm) · RAM: 8GB -12GB · Almacenamiento: 128 GB – 256GB · Cámara frontal: 32MP · Cámara trasera: 50MP + 12MP + 5MP",
-    "price": 590,
-    "image": "https://altagamastore.ec/wp-content/uploads/2026/06/Galaxy-A57-Lila.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/06/Galaxy-A57-Lila.png",
-    "url": "https://altagamastore.ec/producto/galaxy-a57-5g/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag33",
+    "id": "ag30",
     "source": "alta-gama",
     "name": "iPhone 13 Pro – Open Box",
     "specs": "Pantalla: OLED Super Retina XDR 6,1″ 2532 x 1170 120Hz · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámaras traseras: 12MP + 12MP + 12MP",
@@ -1980,7 +2200,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag34",
+    "id": "ag31",
     "source": "alta-gama",
     "name": "iPhone 14 Pro – Open Box",
     "specs": "Pantalla: 6,1″ OLED Super Retina XDR 2556 × 1179 · Procesador: Apple A16 Bionic · RAM: 6 GB · Almacenamiento: 128 GB – 256 GB – 512 GB – 1 TB · Cámara frontal: 12 MP · Cámara trasera: 48 MP + 12 MP + 12 MP",
@@ -1991,7 +2211,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag35",
+    "id": "ag32",
     "source": "alta-gama",
     "name": "iPhone 13 Pro Max – Open Box",
     "specs": "Pantalla: Super Retina XDR 6,7″ ProMotion 120 Hz 2778 x 1284 · Procesador: Apple A15 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámara trasera: 12MP + 12MP + 12MP",
@@ -2002,7 +2222,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag36",
+    "id": "ag33",
+    "source": "alta-gama",
+    "name": "Galaxy A57 5G",
+    "specs": "Pantalla: 6,7″ FHD+ Super AMOLED (2340 X 1080), 120 Hz. · Procesador: Samsung Exynos 1580 (4 nm) · RAM: 8GB -12GB · Almacenamiento: 128 GB – 256GB · Cámara frontal: 32MP · Cámara trasera: 50MP + 12MP + 5MP",
+    "price": 610,
+    "image": "https://altagamastore.ec/wp-content/uploads/2026/06/Galaxy-A57-Lila.png",
+    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/06/Galaxy-A57-Lila.png",
+    "url": "https://altagamastore.ec/producto/galaxy-a57-5g/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "ag34",
     "source": "alta-gama",
     "name": "iPhone 15 – Open Box",
     "specs": "Pantalla: OLED Super Retina XDR 6,1″ 2556 x 1179 · Procesador: Apple A16 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB · Cámara frontal: 12MP · Cámaras traseras: 48MP + 12MP",
@@ -2013,7 +2244,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag37",
+    "id": "ag35",
     "source": "alta-gama",
     "name": "Galaxy S23 Ultra – Open Box",
     "specs": "Pantalla: AMOLED 6,8″ QHD+ 3.080 x 1.440 · Procesador: Snapdragon 8 Gen 2 · RAM: 12GB · Almacenamiento: 256GB · Cámara Frontal: 12MP · Cámara Trasera: 200MP + 12MP + 10MP + 10MP",
@@ -2024,7 +2255,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag38",
+    "id": "ag36",
     "source": "alta-gama",
     "name": "RENO 16F 5G",
     "specs": "Pantalla: 6,57″ AMOLED, FullHD + 1080 X 2372, 120Hz · Procesador: Media Tek Dimensity 7300 – Energy · RAM: 8GB – 12GB · Almacenamiento: 128GB/256GB (Ampliable via microSD) · Cámara frontal: 50 MP · Cámara trasera: 50 MP + 50 MP + 8MP",
@@ -2035,18 +2266,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag39",
-    "source": "alta-gama",
-    "name": "Poco X8 Pro Max 5G",
-    "specs": "Pantalla: · 6,83″ 1,5K 120 Hz pantalla AMOLED ultra-brillante ( · 2772 x 1280) · Procesador: MediaTek Dimensity 9500s (3nm) · RAM: 12GB · Almacenamiento: 256GB – 512GB",
-    "price": 670,
-    "image": "https://altagamastore.ec/wp-content/uploads/2026/04/Poco-X8-Pro-Max-Negro.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2026/04/Poco-X8-Pro-Max-Negro.png",
-    "url": "https://altagamastore.ec/producto/poco-x8-pro-max-5g/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag40",
+    "id": "ag37",
     "source": "alta-gama",
     "name": "Honor 600",
     "specs": "Características Principales: · Pantalla: AMOLED 6,57″ con resolucion 1.5K (2728 x 1264 pixeles), tasa de refresco de 120Hz. · Procesador: Snapdragon 7 Gen 4 (Octa Core) con GPU Adreno 722. · RAM: 8GB – 12GB · Almacenamiento: 256GB – 512GB · Cámara frontal: 50 MP (F2.0).",
@@ -2057,7 +2277,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag41",
+    "id": "ag38",
     "source": "alta-gama",
     "name": "Pixel 10 – Open box",
     "specs": "Pantalla: LTPO OLED 6,3″ 2424 x 1080 · Procesador: Google Tensor G5 (3nm) + chip de seguridad Titan M3 · RAM: 12GB · Almacenamiento: 128GB – 256GB · Cámara frontal: 10.5 MP · Cámara trasera: 50MP + 48MP",
@@ -2068,7 +2288,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag42",
+    "id": "ag39",
     "source": "alta-gama",
     "name": "Pixel 9 Pro – Open Box",
     "specs": "Pantalla: LTPO OLED 6,3″ 2856 x 1280 · Procesador: Google Tensor G4 4nm · RAM: 16GB · Almacenamiento: 256GB · Cámara frontal: 42MP · Cámara trasera: 50MP + 48MP + 48MP",
@@ -2079,7 +2299,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag43",
+    "id": "ag40",
     "source": "alta-gama",
     "name": "iPhone 14 Pro Max – Open Box",
     "specs": "Pantalla: 6,7″ OLED Super Retina XDR 2796 x 1290 · Procesador: Apple A16 Bionic · RAM: 6GB · Almacenamiento: 128GB – 256GB – 512GB – 1TB · Cámara frontal: 12MP · Cámara trasera: 48MP + 12MP + 12MP",
@@ -2090,18 +2310,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "ag44",
-    "source": "alta-gama",
-    "name": "Pixel 9 Pro XL – Open Box",
-    "specs": "Pantalla: LTPO OLED 6,8″ 2992 x 1344 · Procesador: Google Tensor G4 4nm · RAM: 16GB · Almacenamiento: 128GB-256GB-512GB · Cámara frontal: 42MP · Cámara trasera: 50MP + 48MP + 48MP",
-    "price": 740,
-    "image": "https://altagamastore.ec/wp-content/uploads/2025/11/Pixel-9-pro-porcelana.png",
-    "image_remote": "https://altagamastore.ec/wp-content/uploads/2025/11/Pixel-9-pro-porcelana.png",
-    "url": "https://altagamastore.ec/producto/pixel-9-pro-xl-open-box-2/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "ag45",
+    "id": "ag41",
     "source": "alta-gama",
     "name": "Xiaomi 17T",
     "specs": "Pantalla: AMOLED de 6.59 pulgadas con resolución 1.5K (2756 x 1268 píxeles) tasa de refrezo de 120Hz. · Procesador: MediaTek Dimensity 8500 Ultra (4 nm) · RAM: 12GB LPDDR5X. · Almacenamiento: 512GB UFS 4.1. · Cámara frontal: 32MP · Cámaras traseras: 50MP (Leica) + 12MP Ultra Gran Angular 50MP Telefoto 5x.",
@@ -2125,6 +2334,17 @@ window.catalogProducts = [
   {
     "id": "t2",
     "source": "mundotek-tv",
+    "name": "Televisor RCA 32 HDRC",
+    "specs": "Televisor RCA 32 HDRC",
+    "price": 250,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/tvrca.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/tvrca.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-rca-32-hdrc/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t3",
+    "source": "mundotek-tv",
     "name": "Smart tv Innova IN-LED-32HD-GTV-MP 32 » hd led android google tv",
     "specs": "Smart tv Innova IN-LED-32HD-GTV-MP 32 » hd led android google tv",
     "price": 260,
@@ -2134,7 +2354,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t3",
+    "id": "t4",
+    "source": "mundotek-tv",
+    "name": "Smart tv SAMSUNG UN32H5000FP 32 » HD Led Tizen",
+    "specs": "Smart tv SAMSUNG UN32H5000FP 32 » HD Led Tizen",
+    "price": 270,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/10/un32h5000fp.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/10/un32h5000fp.jpg",
+    "url": "https://mundotek.com.ec/producto/smart-tv-samsung-un32h5000fp-32-hd-led-tizen/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t5",
+    "source": "mundotek-tv",
+    "name": "Tv Hisense 32Q4Q Qled sistema operativo Vida",
+    "specs": "Tv Hisense 32Q4Q Qled sistema operativo Vida",
+    "price": 270,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/hisense-serie-a4-smart-tv-a4q.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/hisense-serie-a4-smart-tv-a4q.png",
+    "url": "https://mundotek.com.ec/producto/tv-hisense-32q4q-qled-sistema-operativo-vida/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t6",
     "source": "mundotek-tv",
     "name": "HouseTV Televisor HouseTV 40″ Android 14",
     "specs": "HouseTV Televisor HouseTV 40″ Android 14",
@@ -2145,7 +2387,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t4",
+    "id": "t7",
+    "source": "mundotek-tv",
+    "name": "Televisor Google LED HD Indurama 32″ 32TIKGF5HD",
+    "specs": "Televisor Google LED HD Indurama 32″ 32TIKGF5HD",
+    "price": 280,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/32tikgf5hd.jpeg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/32tikgf5hd.jpeg",
+    "url": "https://mundotek.com.ec/producto/televisor-google-led-hd-indurama-32-32tikgf5hd/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t8",
+    "source": "mundotek-tv",
+    "name": "Televisor Google QLED Riviera 32″ GLT32TPQ10",
+    "specs": "Televisor Google QLED Riviera 32″ GLT32TPQ10",
+    "price": 280,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/ri-rled-glt32tpq10.jpeg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/ri-rled-glt32tpq10.jpeg",
+    "url": "https://mundotek.com.ec/producto/televisor-google-qled-riviera-32-glt32tpq10/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t9",
     "source": "mundotek-tv",
     "name": "LG 32″(32LQ630BPS) MODELO",
     "specs": "LG 32″(32LQ630BPS) MODELO",
@@ -2156,7 +2420,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t5",
+    "id": "t10",
+    "source": "mundotek-tv",
+    "name": "Smart tv Tcl 32S5K 32 » fhd qled android 14 google tv",
+    "specs": "Smart tv Tcl 32S5K 32 » fhd qled android 14 google tv",
+    "price": 290,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k32.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k32.jpg",
+    "url": "https://mundotek.com.ec/producto/smart-tv-tcl-32s5k-32-fhd-qled-android-14-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t11",
+    "source": "mundotek-tv",
+    "name": "Tv Motorola 32Tmkfhd GOOGLE TV 32PULGADAS",
+    "specs": "Tv Motorola 32Tmkfhd GOOGLE TV 32PULGADAS",
+    "price": 310,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2024/03/32tmkgfhd.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2024/03/32tmkgfhd.jpg",
+    "url": "https://mundotek.com.ec/producto/tv-motorola-32tmkgfhd-android-11-32pulgadas/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t12",
     "source": "mundotek-tv",
     "name": "Smart tv House Tv HT-43 43 » fhd led android 14 definición full hd",
     "specs": "Smart tv House Tv HT-43 43 » fhd led android 14 definición full hd",
@@ -2167,7 +2453,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t6",
+    "id": "t13",
     "source": "mundotek-tv",
     "name": "Smart tv Philips PH-40GFS-FISDB 40 » fhd led android 14 mando",
     "specs": "Smart tv Philips PH-40GFS-FISDB 40 » fhd led android 14 mando",
@@ -2178,7 +2464,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t7",
+    "id": "t14",
+    "source": "mundotek-tv",
+    "name": "Tv Rca 40FHDRC 40 » fhd led google tv dolby audio bluetooth",
+    "specs": "Tv Rca 40FHDRC 40 » fhd led google tv dolby audio bluetooth",
+    "price": 320,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/40fhdrc-full-hd.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/40fhdrc-full-hd.jpg",
+    "url": "https://mundotek.com.ec/producto/tv-rca-40fhdrc-40-fhd-led-android-11-google-tv-dolby-audio-bluetooth/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t15",
     "source": "mundotek-tv",
     "name": "Smart tv Philips PH-43GFS-FISDB 43 » fhd led android 14 mando",
     "specs": "Smart tv Philips PH-43GFS-FISDB 43 » fhd led android 14 mando",
@@ -2189,7 +2486,40 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t8",
+    "id": "t16",
+    "source": "mundotek-tv",
+    "name": "Tv 40 Pulgadas TCL (40S5K) QLED",
+    "specs": "Tv 40 Pulgadas TCL (40S5K) QLED",
+    "price": 350,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/07/s5k.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/07/s5k.webp",
+    "url": "https://mundotek.com.ec/producto/tv-40-pulgadas-tcl-40s5k-qled/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t17",
+    "source": "mundotek-tv",
+    "name": "Televisor RCA 43 FHDRC",
+    "specs": "Televisor RCA 43 FHDRC",
+    "price": 360,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/43fhdrc.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/43fhdrc.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-rca-43-fhdrc/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t18",
+    "source": "mundotek-tv",
+    "name": "TV Tcl 43S5K 43 » Qled android 14 google tv",
+    "specs": "TV Tcl 43S5K 43 » Qled android 14 google tv",
+    "price": 380,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/43s5k.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/43s5k.jpg",
+    "url": "https://mundotek.com.ec/producto/tv-tcl-43s5k-43-fhd-qled-android-14-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t19",
     "source": "mundotek-tv",
     "name": "Smart tv Riviera RI-RLED-GLT43TPQ10 43 » QLED 43",
     "specs": "Smart tv Riviera RI-RLED-GLT43TPQ10 43 » QLED 43",
@@ -2200,7 +2530,84 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t9",
+    "id": "t20",
+    "source": "mundotek-tv",
+    "name": "Televisor Smart 43” Crystal 4K 43U8000H (2026)",
+    "specs": "Televisor Smart 43” Crystal 4K 43U8000H (2026)",
+    "price": 410,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/10/u8000-mtk.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/10/u8000-mtk.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-smart-43-crystal-4k-43u8000f-2025/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t21",
+    "source": "mundotek-tv",
+    "name": "TV Hyundai FHD 43 pulgadas HYLED4326G Google TV",
+    "specs": "TV Hyundai FHD 43 pulgadas HYLED4326G Google TV",
+    "price": 430,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/06/hyled4326g.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/06/hyled4326g.jpg",
+    "url": "https://mundotek.com.ec/producto/tv-hyundai-fhd-43-pulgadas-hyled4326g-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t22",
+    "source": "mundotek-tv",
+    "name": "Smart tv Tcl 50S5K 50 » fhd qled android 14 google tv panel hva QLED",
+    "specs": "Smart tv Tcl 50S5K 50 » fhd qled android 14 google tv panel hva QLED",
+    "price": 450,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/s5k.jpg",
+    "url": "https://mundotek.com.ec/producto/smart-tv-tcl-50s5k-50-fhd-qled-android-14-google-tv-panel-hva-qled/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t23",
+    "source": "mundotek-tv",
+    "name": "Televisor PHILIPS PH-Q50GFU-FISDB 50 » 4k UHD Qled Android 14 Google TV",
+    "specs": "Televisor PHILIPS PH-Q50GFU-FISDB 50 » 4k UHD Qled Android 14 Google TV",
+    "price": 450,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/11/tv.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/11/tv.jpg",
+    "url": "https://mundotek.com.ec/producto/televisor-philips-ph-q50gfu-fisdb-50-4k-uhd-qled-android-14-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t24",
+    "source": "mundotek-tv",
+    "name": "Televisor 43 Pulgadas LED directo TCL V6C-UK, televisor 4K HDR, Smart TV Google TV",
+    "specs": "Televisor 43 Pulgadas LED directo TCL V6C-UK, televisor 4K HDR, Smart TV Google TV",
+    "price": 460,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/04/01-tcl-43-v6c-mtk.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/04/01-tcl-43-v6c-mtk.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-43-pulgadas-led-directo-tcl-v6c-uk-televisor-4k-hdr-smart-tv-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t25",
+    "source": "mundotek-tv",
+    "name": "Televisor Samsung LED 50″ Pulgadas Crystal UHD 4K 50U8000H",
+    "specs": "Televisor Samsung LED 50″ Pulgadas Crystal UHD 4K 50U8000H",
+    "price": 460,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/latin-uhd-u8000h-591289.avif",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/latin-uhd-u8000h-591289.avif",
+    "url": "https://mundotek.com.ec/producto/televisor-samsung-led-50%e2%80%b3-pulgadas-crystal-uhd-4k-50u8000/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t26",
+    "source": "mundotek-tv",
+    "name": "Televisor LG 43pulgadas UHD AI 43UA75 4K Smart TV 2025",
+    "specs": "Televisor LG 43pulgadas UHD AI 43UA75 4K Smart TV 2025",
+    "price": 470,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/10/43ua75.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/10/43ua75.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-lg-43pulgadas-uhd-ai-43ua75-4k-smart-tv-2025/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t27",
     "source": "mundotek-tv",
     "name": "SMART TV INDURAMA TV 43TIKJ5UHD 43Pulgadas",
     "specs": "SMART TV INDURAMA TV 43TIKJ5UHD 43Pulgadas",
@@ -2211,7 +2618,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t10",
+    "id": "t28",
     "source": "mundotek-tv",
     "name": "Smart tv LG 43NU850BPSA 43 » 4k UHD NanoCell WebOS | Nano Detail Enhance",
     "specs": "Smart tv LG 43NU850BPSA 43 » 4k UHD NanoCell WebOS | Nano Detail Enhance",
@@ -2222,7 +2629,40 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t11",
+    "id": "t29",
+    "source": "mundotek-tv",
+    "name": "Televisor RCA 50 Pulgadas UHDRC",
+    "specs": "Televisor RCA 50 Pulgadas UHDRC",
+    "price": 480,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/50uhdrc.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/50uhdrc.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-rca-50-pulgadas-uhdrc/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t30",
+    "source": "mundotek-tv",
+    "name": "Televisor rca Google TV 4K 58UHDRC",
+    "specs": "Televisor rca Google TV 4K 58UHDRC",
+    "price": 480,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/11/televisor-google-tv-4k-58uhdrc.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/11/televisor-google-tv-4k-58uhdrc.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-rca-google-tv-4k-58uhdrc/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t31",
+    "source": "mundotek-tv",
+    "name": "TV Innova IN LED 50UHD GTV 50″ GOOGLE TV",
+    "specs": "TV Innova IN LED 50UHD GTV 50″ GOOGLE TV",
+    "price": 480,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2024/10/50uhd.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2024/10/50uhd.png",
+    "url": "https://mundotek.com.ec/producto/tv-innova-in-led-50uhd-gtv-50-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t32",
     "source": "mundotek-tv",
     "name": "Smart tv INNOVA IN-TVLED-58NUHD-MPS 58 » 4k UHD Led Android 14 Google TV",
     "specs": "Smart tv INNOVA IN-TVLED-58NUHD-MPS 58 » 4k UHD Led Android 14 Google TV",
@@ -2233,7 +2673,51 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t12",
+    "id": "t33",
+    "source": "mundotek-tv",
+    "name": "Televisor PHILIPS QLED 55″ Pulgadas UHD 4K – Google TV – Q55gfu",
+    "specs": "Televisor PHILIPS QLED 55″ Pulgadas UHD 4K – Google TV – Q55gfu",
+    "price": 530,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/55gfu.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/55gfu.png",
+    "url": "https://mundotek.com.ec/producto/televisor-philips-qled-55%e2%80%b3-pulgadas-uhd-4k-google-tv-q55gfu/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t34",
+    "source": "mundotek-tv",
+    "name": "Tv Hisense 55″ LED 4K Smart VIDAA 55A6H",
+    "specs": "Tv Hisense 55″ LED 4K Smart VIDAA 55A6H",
+    "price": 530,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2024/05/tv-hisense-55-55a6h.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2024/05/tv-hisense-55-55a6h.jpg",
+    "url": "https://mundotek.com.ec/producto/televisor-tv-hisense-55%e2%80%b3-led-4k-smart-vidaa/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t35",
+    "source": "mundotek-tv",
+    "name": "TV RIVIERA QLED 4K -GLT50TPQ10 50″ GOOGLE TV",
+    "specs": "TV RIVIERA QLED 4K -GLT50TPQ10 50″ GOOGLE TV",
+    "price": 530,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/rled-glt50tpq10.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/rled-glt50tpq10.png",
+    "url": "https://mundotek.com.ec/producto/tv-riviera-qled-4k-glt50tpq10-50%e2%80%b3-google-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t36",
+    "source": "mundotek-tv",
+    "name": "Televisor LG UHD AI 50UA7500 4K Smart TV",
+    "specs": "Televisor LG UHD AI 50UA7500 4K Smart TV",
+    "price": 540,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/50ua7500.jpeg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/50ua7500.jpeg",
+    "url": "https://mundotek.com.ec/producto/televisor-lg-uhd-ai-50ua7500-4k-smart-tv/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t37",
     "source": "mundotek-tv",
     "name": "Smart tv Innova TVQLED-55GUHD 55 » 4k uhd qled android 14",
     "specs": "Smart tv Innova TVQLED-55GUHD 55 » 4k uhd qled android 14",
@@ -2244,7 +2728,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t13",
+    "id": "t38",
     "source": "mundotek-tv",
     "name": "Smart tv Riviera RLED-GLT55PX9 55 » 4k uhd led android google tv color negro 2025",
     "specs": "Smart tv Riviera RLED-GLT55PX9 55 » 4k uhd led android google tv color negro 2025",
@@ -2255,7 +2739,29 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t14",
+    "id": "t39",
+    "source": "mundotek-tv",
+    "name": "Televisor Qled TCL 55T6C 55 PULGADAS",
+    "specs": "Televisor Qled TCL 55T6C 55 PULGADAS",
+    "price": 560,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/05/qled-tcl-t6c.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/05/qled-tcl-t6c.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-qled-tcl-t6c-55-pulgadas/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t40",
+    "source": "mundotek-tv",
+    "name": "Televisor Riviera QLED 55″ RLED-GLT55TPQ10",
+    "specs": "Televisor Riviera QLED 55″ RLED-GLT55TPQ10",
+    "price": 560,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/rled-glt55tpq10.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/rled-glt55tpq10.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-riviera-qled-55-rled-glt55tpq10/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t41",
     "source": "mundotek-tv",
     "name": "Smart tv Innova IN-LED-55UHD-GTV-MP 55 » 4k uhd led",
     "specs": "Smart tv Innova IN-LED-55UHD-GTV-MP 55 » 4k uhd led",
@@ -2266,7 +2772,62 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t15",
+    "id": "t42",
+    "source": "mundotek-tv",
+    "name": "Televisor 55Pulgadas TCL 55P6K 4K UHD",
+    "specs": "Televisor 55Pulgadas TCL 55P6K 4K UHD",
+    "price": 580,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/04/tv-tcl-55-55p6k.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/04/tv-tcl-55-55p6k.jpg",
+    "url": "https://mundotek.com.ec/producto/televisor-55pulgadas-tcl-p6k-4k-uhd/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t43",
+    "source": "mundotek-tv",
+    "name": "Televisor Hisense 55Q6QV 55 » 4k uhd QLED Vidaa",
+    "specs": "Televisor Hisense 55Q6QV 55 » 4k uhd QLED Vidaa",
+    "price": 580,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/55q6qv.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/55q6qv.jpg",
+    "url": "https://mundotek.com.ec/producto/smart-tv-hisense-55q6qv-55-4k-uhd-qled-vidaa/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t44",
+    "source": "mundotek-tv",
+    "name": "Televisor Motorola 55MGFUHD Google 4K Tv 55″",
+    "specs": "Televisor Motorola 55MGFUHD Google 4K Tv 55″",
+    "price": 580,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2024/10/mtk-tmkuhd.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2024/10/mtk-tmkuhd.png",
+    "url": "https://mundotek.com.ec/producto/televisor-motorola-55tmkuhd-google-tv-55/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t45",
+    "source": "mundotek-tv",
+    "name": "Televisor inteligente Crystal UHD DU7000 4K de 50” con sistema operativo Tizen",
+    "specs": "Televisor inteligente Crystal UHD DU7000 4K de 50” con sistema operativo Tizen",
+    "price": 630,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/01/du7000-mtk.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/01/du7000-mtk.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-inteligente-crystal-uhd-du7000-4k-de-50-con-sistema-operativo-tizen-2024-copia/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t46",
+    "source": "mundotek-tv",
+    "name": "TV 55″ Crystal UHD 4K 55U8000 Tizen OS Smart TV (2026)",
+    "specs": "TV 55″ Crystal UHD 4K 55U8000 Tizen OS Smart TV (2026)",
+    "price": 640,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/ue65u8000.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/ue65u8000.png",
+    "url": "https://mundotek.com.ec/producto/tv-55-crystal-uhd-4k-u8000-tizen-os-smart-tv-2025/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t47",
     "source": "mundotek-tv",
     "name": "Samsung 50 pulgadas 50Q7FAA Series 4K Vision AI Smart TV",
     "specs": "Samsung 50 pulgadas 50Q7FAA Series 4K Vision AI Smart TV",
@@ -2277,7 +2838,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t16",
+    "id": "t48",
     "source": "mundotek-tv",
     "name": "55″ LG UHD AI 4K Smart TV 55ua7300 2025",
     "specs": "55″ LG UHD AI 4K Smart TV 55ua7300 2025",
@@ -2288,7 +2849,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t17",
+    "id": "t49",
     "source": "mundotek-tv",
     "name": "Pantalla LG NanoCell 55» NANO80TSA 4K SMART TV con ThinQ AI",
     "specs": "Pantalla LG NanoCell 55» NANO80TSA 4K SMART TV con ThinQ AI",
@@ -2299,7 +2860,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t18",
+    "id": "t50",
     "source": "mundotek-tv",
     "name": "Smart TV PHILIPS 4K Uhd QLED android 14 Google tv sin bordes 65 pulgadas 65PH-Q65GFU-FISDB",
     "specs": "Smart TV PHILIPS 4K Uhd QLED android 14 Google tv sin bordes 65 pulgadas 65PH-Q65GFU-FISDB",
@@ -2310,7 +2871,95 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "t19",
+    "id": "t51",
+    "source": "mundotek-tv",
+    "name": "TELEVISOR INNOVA IN-TVLED-65GUHD-MP GOOGLE TV 65″",
+    "specs": "TELEVISOR INNOVA IN-TVLED-65GUHD-MP GOOGLE TV 65″",
+    "price": 680,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/tv65.avif",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/tv65.avif",
+    "url": "https://mundotek.com.ec/producto/televisor-innova-in-tvled-65guhd-mp-google-tv-65/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t52",
+    "source": "mundotek-tv",
+    "name": "Televisor LG 60″ LED 4K UHD 60UA8500PSA",
+    "specs": "Televisor LG 60″ LED 4K UHD 60UA8500PSA",
+    "price": 680,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/60ua85.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/60ua85.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-lg-60-led-4k-uhd-60ua8500psa/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t53",
+    "source": "mundotek-tv",
+    "name": "Televisor Motorola 65″ LED 4K UHD 65MNUHD",
+    "specs": "Televisor Motorola 65″ LED 4K UHD 65MNUHD",
+    "price": 680,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/65mnuhd.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/65mnuhd.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-motorola-65-led-4k-uhd-65mnuhd/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t54",
+    "source": "mundotek-tv",
+    "name": "Televisor Philips Led 65GFS-FISDB Google Tv 65″",
+    "specs": "Televisor Philips Led 65GFS-FISDB Google Tv 65″",
+    "price": 680,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/03/philips-65-gfs-fisdb.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/03/philips-65-gfs-fisdb.png",
+    "url": "https://mundotek.com.ec/producto/televisor-philips-led-65gfs-fisdb-google-tv-65/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t55",
+    "source": "mundotek-tv",
+    "name": "Televisor Samsung 55″ Mini LED UHD UN55M70HAGXPE",
+    "specs": "Televisor Samsung 55″ Mini LED UHD UN55M70HAGXPE",
+    "price": 680,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/nini-led-sam.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/nini-led-sam.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-samsung-55-mini-led-uhd-un55m70hagxpe/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t56",
+    "source": "mundotek-tv",
+    "name": "Televisor TCL 55″ P8L Premium QLED QD-Mini LED TV 2026",
+    "specs": "Televisor TCL 55″ P8L Premium QLED QD-Mini LED TV 2026",
+    "price": 690,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/p8l-55.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/p8l-55.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-tcl-55-p8l-premium-qled-tv-2026/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t57",
+    "source": "mundotek-tv",
+    "name": "Tv Samsung 55″ QLED Q7FAA 4K Vision AI Smart TV (2025)",
+    "specs": "Tv Samsung 55″ QLED Q7FAA 4K Vision AI Smart TV (2025)",
+    "price": 700,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/tv.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/tv.webp",
+    "url": "https://mundotek.com.ec/producto/55-qled-q7f-4k-samsung-vision-ai-smart-tv-2025/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t58",
+    "source": "mundotek-tv",
+    "name": "TV Hisense Hi-QLED MiniLED 55″ 4K 55U6ESG Google TV 2026",
+    "specs": "TV Hisense Hi-QLED MiniLED 55″ 4K 55U6ESG Google TV 2026",
+    "price": 710,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/06/50u6esg.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/06/50u6esg.webp",
+    "url": "https://mundotek.com.ec/producto/tv-hisense-hi-qled-miniled-55-4k-55u6esg-google-tv-2026/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t59",
     "source": "mundotek-tv",
     "name": "Smart tv Riviera GLT65PX9 65 » 4k uhd led android google tv sin borde mando de voz 2025",
     "specs": "Smart tv Riviera GLT65PX9 65 » 4k uhd led android google tv sin borde mando de voz 2025",
@@ -2318,6 +2967,50 @@ window.catalogProducts = [
     "image": "https://mundotek.com.ec/wp-content/uploads/2025/05/tv-glt65px9.jpg",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/05/tv-glt65px9.jpg",
     "url": "https://mundotek.com.ec/producto/smart-tv-riviera-glt65px9-65-4k-uhd-led-android-google-tv-sin-borde-mando-de-voz-2025/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t60",
+    "source": "mundotek-tv",
+    "name": "Televisor Qled TCL 65T6C 65 PULGADAS",
+    "specs": "Televisor Qled TCL 65T6C 65 PULGADAS",
+    "price": 780,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/06/t6c.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/06/t6c.webp",
+    "url": "https://mundotek.com.ec/producto/televisor-qled-tcl-t6c-65-pulgadas/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t61",
+    "source": "mundotek-tv",
+    "name": "Televisor Samsung 70″ 4K LED 70U8000F",
+    "specs": "Televisor Samsung 70″ 4K LED 70U8000F",
+    "price": 780,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/04/u8000f70.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/04/u8000f70.png",
+    "url": "https://mundotek.com.ec/producto/televisor-samsung-70-4k-led-70u8000f/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t62",
+    "source": "mundotek-tv",
+    "name": "TV 65″ Crystal UHD 4K 65U8000F Tizen OS Smart TV (2025)",
+    "specs": "TV 65″ Crystal UHD 4K 65U8000F Tizen OS Smart TV (2025)",
+    "price": 780,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/ue65u8000.png",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/ue65u8000.png",
+    "url": "https://mundotek.com.ec/producto/tv-65-crystal-uhd-4k-65u8000f-tizen-os-smart-tv-2025/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "t63",
+    "source": "mundotek-tv",
+    "name": "TV TCL 55″ Pulgadas 55C6K 4K-UHD QD-MINI LED Smart TV Google",
+    "specs": "TV TCL 55″ Pulgadas 55C6K 4K-UHD QD-MINI LED Smart TV Google",
+    "price": 780,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2025/07/mini55.jpg",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/07/mini55.jpg",
+    "url": "https://mundotek.com.ec/producto/tv-tcl-55-pulgadas-55c6k-4k-uhd-qd-mini-led-smart-tv-google/",
     "badge": "Precio bajo"
   }
 ];
