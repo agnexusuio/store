@@ -398,23 +398,23 @@ window.catalogProducts = [
   {
     "id": "pd26",
     "source": "planeta-digital",
-    "name": "ASUS VIVOBOOK GO RYZEN 5 40 16 GB RAM 512GB SSD 15,6\"",
-    "specs": "4 núcleos / 8 hilos. · Frecuencia máxima de hasta 4.3 GHz. · Arquitectura AMD Zen 2. · 6 MB de caché total. · Gráficos integrados AMD Radeon 610M. · Excelente para ofimática, navegación, clases virtuales y multitarea diaria.",
-    "price": 740,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-go-ryzen-5-40-8gb-ram-512gb-ssd-15-6-copia",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd27",
-    "source": "planeta-digital",
     "name": "LENOVO IDEAPAD SLIM 3X SNAPDRAGON 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos · Frecuencia máxima: 3.0 GHz · Caché: 30 MB · Arquitectura ARM · NPU Qualcomm Hexagon de hasta 45 TOPS para funciones de Inteligencia Artificial · Plataforma Copilot+ PC",
     "price": 740,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/870825db-439a-4dee-b0bb-353b2aa47448.5ad994a9e4d7001a7751e5e63cc0c769.avif?v=1790459205",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/870825db-439a-4dee-b0bb-353b2aa47448.5ad994a9e4d7001a7751e5e63cc0c769.avif?v=1790459205",
     "url": "https://planetadigitalec.com/products/lenovo-ideapad-slim-3x-snapdragon-16gb-ram-512gb-ssd-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd27",
+    "source": "planeta-digital",
+    "name": "ASUS VIVOBOOK GO RYZEN 5 40 16 GB RAM 512GB SSD 15,6\"",
+    "specs": "4 núcleos / 8 hilos. · Frecuencia máxima de hasta 4.3 GHz. · Arquitectura AMD Zen 2. · 6 MB de caché total. · Gráficos integrados AMD Radeon 610M. · Excelente para ofimática, navegación, clases virtuales y multitarea diaria.",
+    "price": 740,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
+    "url": "https://planetadigitalec.com/products/asus-vivobook-go-ryzen-5-40-8gb-ram-512gb-ssd-15-6-copia",
     "badge": "Precio bajo"
   },
   {
@@ -981,28 +981,6 @@ window.catalogProducts = [
   {
     "id": "pg21",
     "source": "planeta-gamer",
-    "name": "HP VICTUS I7-13VA 32GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 16\"",
-    "specs": "Procesador Intel® Core™ i7 13520H de 13va generación · Windows 11 Home · Unidad de estado sólido PCIe® Gen4 NVMe™ TLC M.2 de 1 TB · 16.1 · NVIDIA® GeForce RTX™ 4060",
-    "price": 1480,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
-    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-32gb-ram-1tb-ssd-rtx-4060-windows-11-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg22",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS I7-13VA, Nvidia 5050 8GB, 15.6Pulg 32GB RAM, 512GB SSD",
-    "specs": "Procesador: Intel Core i7-13620H de 13.ª Generación (10 núcleos, hasta 4.9 GHz) · Memoria RAM: 32GB DDR5 5200 MHz · Almacenamiento: 512GB PCIe 4.0 NVMe M.2 SSD · Pantalla: 15.6\" IPS Full HD (1920 × 1080) · Frecuencia de actualización: 144Hz · Brillo: 300 nits",
-    "price": 1480,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
-    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-nvidia-5050-8gb-15-6pulg-32gb-ram-512gb-ssd",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg23",
-    "source": "planeta-gamer",
     "name": "ACER NITRO V15 I7 13VA 512GB SSD 16GB RAM RTX 5050 15,6\"",
     "specs": "ACER NITRO V15 - ANV15-52 · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i7-13620H (alto rendimiento, ideal para gaming y multitarea exigente) · Núcleos / Hilos: 10 núcleos híbridos (6 de rendimiento + 4 de eficiencia) / 16 hilos · Memoria RAM: 16 GB DDR5 (fluidez óptima para juegos, trabajo y uso intensivo) · Almacenamiento: 512GB SSD NVMe (arranque rápido, cargas instantáneas y amplio espacio)",
     "price": 1480,
@@ -1012,7 +990,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg24",
+    "id": "pg22",
     "source": "planeta-gamer",
     "name": "HP OMEN SLIM ULTRA 5 225H 16GB RAM 1TB SSD RTX 5050 16\"",
     "specs": "Marca: Intel · Procesador: Intel Core Ultra 5 225H · Generación: Intel Core Ultra Serie 2 — Arrow Lake · Núcleos: 14 núcleos 4 Performance Cores 8 Efficient Cores 2 Low Power Efficient Cores · 4 Performance Cores · 8 Efficient Cores",
@@ -1023,11 +1001,33 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
+    "id": "pg23",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA A17 RYZEN 9 - 8945HS 32 GB RAM 1TB SSD RTX 4050 - 17",
+    "specs": "MSI KATANA A17 Ai B8VE · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎17,3 Pulgadas · Máxima resolución de pantalla 1920x1080 píxeles · Procesador 5,2 GHz ryzen_9_8945HS · 32 GB RAM SO-DIMM",
+    "price": 1570,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
+    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32-gb-ram-1tb-ssd-rtx-4050-17",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg24",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS I7-13VA 32GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 16\"",
+    "specs": "Procesador Intel® Core™ i7 13520H de 13va generación · Windows 11 Home · Unidad de estado sólido PCIe® Gen4 NVMe™ TLC M.2 de 1 TB · 16.1 · NVIDIA® GeForce RTX™ 4060",
+    "price": 1580,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
+    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-32gb-ram-1tb-ssd-rtx-4060-windows-11-16",
+    "badge": "Precio bajo"
+  },
+  {
     "id": "pg25",
     "source": "planeta-gamer",
     "name": "HP OMEN I7 14VA 32GB RAM 512GB SSD RTX 4060 16\"",
     "specs": "16 núcleos / 24 hilos · Frecuencia base de 2.20 GHz · Frecuencia máxima de hasta 5.2 GHz · 30 MB de caché Intel Smart Cache · Arquitectura híbrida: núcleos de rendimiento (P-cores) y eficiencia (E-cores) · Excelente rendimiento para gaming, multitarea, edición de video y aplicaciones profesionales exigentes.",
-    "price": 1510,
+    "price": 1580,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81I-GqmwgFL._AC_SX466_483d14e8-9882-441d-bfea-d0a292e6ed5d.jpg?v=1792877975",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81I-GqmwgFL._AC_SX466_483d14e8-9882-441d-bfea-d0a292e6ed5d.jpg?v=1792877975",
     "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-512gb-ssd-rtx-4060-16",
@@ -1036,12 +1036,12 @@ window.catalogProducts = [
   {
     "id": "pg26",
     "source": "planeta-gamer",
-    "name": "MSI KATANA A17 RYZEN 9 - 8945HS 32 GB RAM 1TB SSD RTX 4050 - 17",
-    "specs": "MSI KATANA A17 Ai B8VE · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎17,3 Pulgadas · Máxima resolución de pantalla 1920x1080 píxeles · Procesador 5,2 GHz ryzen_9_8945HS · 32 GB RAM SO-DIMM",
-    "price": 1570,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
-    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32-gb-ram-1tb-ssd-rtx-4050-17",
+    "name": "HP VICTUS I7-13VA, Nvidia 5050 8GB, 15.6Pulg 32GB RAM, 512GB SSD",
+    "specs": "Procesador: Intel Core i7-13620H de 13.ª Generación (10 núcleos, hasta 4.9 GHz) · Memoria RAM: 32GB DDR5 5200 MHz · Almacenamiento: 512GB PCIe 4.0 NVMe M.2 SSD · Pantalla: 15.6\" IPS Full HD (1920 × 1080) · Frecuencia de actualización: 144Hz · Brillo: 300 nits",
+    "price": 1580,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
+    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-nvidia-5050-8gb-15-6pulg-32gb-ram-512gb-ssd",
     "badge": "Precio bajo"
   },
   {
@@ -1113,12 +1113,12 @@ window.catalogProducts = [
   {
     "id": "pg33",
     "source": "planeta-gamer",
-    "name": "HP OMEN I7 14VA 32GB RAM 1 TB SSD RTX 4070 15,6\"",
-    "specs": "20 núcleos / 28 hilos · 8 núcleos de rendimiento (P-cores) y 12 núcleos de eficiencia (E-cores). · Frecuencia máxima de hasta 5.5 GHz . · 33 MB de caché Intel Smart Cache. · Diseñado para gaming de alto rendimiento, edición de video, programación y multitarea exigente. · Excelente capacidad para ejecutar juegos y aplicaciones profesionales simultáneamente.",
-    "price": 1710,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
-    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-1-tb-ssd-rtx-4070-15-6",
+    "name": "MSI KATANA A17 RYZEN 9 - 8000HS 32 GB RAM 1TB SSD RTX 4070 - 17",
+    "specs": "MSI KATANA A17 RYZEN 9 -AiB8VG · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎17,3 Pulgadas · Resolución de la pantalla ‎2560 x 1440 píxeles · Máxima resolución de pantalla ‎2560 x 1440 píxeles · Procesador 4 GHz ryzen_9_8945HS",
+    "price": 1720,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355.jpg?v=1743626211",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355.jpg?v=1743626211",
+    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8000hs-64gb-ram-1tb-ssd-rtx-4070-17-copia",
     "badge": "Precio bajo"
   },
   {
@@ -1168,6 +1168,17 @@ window.catalogProducts = [
   {
     "id": "pg38",
     "source": "planeta-gamer",
+    "name": "HP OMEN I7 14VA 32GB RAM 1 TB SSD RTX 4070 15,6\"",
+    "specs": "20 núcleos / 28 hilos · 8 núcleos de rendimiento (P-cores) y 12 núcleos de eficiencia (E-cores). · Frecuencia máxima de hasta 5.5 GHz . · 33 MB de caché Intel Smart Cache. · Diseñado para gaming de alto rendimiento, edición de video, programación y multitarea exigente. · Excelente capacidad para ejecutar juegos y aplicaciones profesionales simultáneamente.",
+    "price": 1780,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
+    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-1-tb-ssd-rtx-4070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg39",
+    "source": "planeta-gamer",
     "name": "ACER NITRO V15 I9 13VA 32GB RAM, 1TB SSD RTX 5060 15,6\"",
     "specs": "Hasta 5.40 GHz con Intel® Turbo Boost · 24 MB de Intel® Smart Cache · Arquitectura NVIDIA Blackwell de última generación · Ray Tracing para iluminación y gráficos ultra realistas · DLSS 4 con generación de fotogramas mediante IA · NVIDIA Reflex para menor latencia en juegos competitivos",
     "price": 1830,
@@ -1177,7 +1188,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg39",
+    "id": "pg40",
     "source": "planeta-gamer",
     "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5060 15,6\"",
     "specs": "MSI CYBORG 15 · ESPECIFICACIONES TECNICAS · Procesador: · Intel® Core™ 7 240H (10 Núcleos / 16 Hilos, hasta 5.2 GHz) · Memoria RAM: · 32GB DDR5 5600 MHz (2×16GB, Expandible hasta 96GB)",
@@ -1188,7 +1199,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg40",
+    "id": "pg41",
     "source": "planeta-gamer",
     "name": "ASUS V16 CORE 7 16GB RAM 1TB SSD RTX 5070 16\"",
     "specs": "Wi-Fi 6 · Bluetooth 5.3 · 1 × USB-C 3.2 Gen 1 · 2 × USB-A 3.2 Gen 1 · 1 × USB 2.0 · 1 × HDMI",
@@ -1199,7 +1210,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg41",
+    "id": "pg42",
     "source": "planeta-gamer",
     "name": "ASUS TUF A17 RYZEN 9 7940 HS 32GB 1TB SSD RTX 4060 17\"",
     "specs": "ASUS TUF A17 FA707XV · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎17 Pulgadas · Resolución de la pantalla ‎1920 x 1080 píxeles · Máxima resolución de pantalla 1920x1080 píxeles · Procesador 4 GHz ryzen_9",
@@ -1210,7 +1221,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg42",
+    "id": "pg43",
     "source": "planeta-gamer",
     "name": "ASUS ROG FLOW Z13 I9 13VA 16GB RAM 1TB SSD RTX 4060 13,3\"",
     "specs": "14 núcleos / 20 hilos (6 Performance + 8 Efficient) · Frecuencia máxima de hasta 5.4 GHz · 24 MB de caché Intel Smart Cache · Alto rendimiento para gaming, multitarea, edición y aplicaciones exigentes · 16 GB RAM · Memoria de alto rendimiento para multitarea, gaming y productividad",
@@ -1221,7 +1232,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg43",
+    "id": "pg44",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO 14 ULTRA 9 16GB RAM 1TB SSD RTX 4070 14\"",
     "specs": "16 núcleos / 22 hilos. · Frecuencia máxima de hasta 5.1 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura Intel Meteor Lake. · Tecnología de fabricación Intel 4. · Incorpora NPU Intel AI Boost para tareas de inteligencia artificial.",
@@ -1232,7 +1243,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg44",
+    "id": "pg45",
     "source": "planeta-gamer",
     "name": "HP OMEN SLIM ULTRA 9 1TB SSD 16GB RAM RTX 5070 15,6\"",
     "specs": "HP OMEN SLIM 16-AN0119NR · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ Ultra 9 285H (alto rendimiento de nueva generación con IA, ideal para gaming y multitarea pesada) · Núcleos / Hilos: 16 núcleos híbridos (alto rendimiento + eficiencia optimizada) · Memoria RAM: 16 GB DDR5 (alta velocidad, ideal para juegos modernos y trabajo profesional) · Almacenamiento: 1 TB SSD PCIe® Gen4 NVMe (arranque ultra rápido y gran capacidad para juegos y archivos)",
@@ -1240,17 +1251,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81EQ4Hev9nL._AC_SX466.jpg?v=1778521321",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81EQ4Hev9nL._AC_SX466.jpg?v=1778521321",
     "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-9-1tb-ssd-16gb-ram-rtx-5070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg45",
-    "source": "planeta-gamer",
-    "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
-    "specs": "ESPECIFICACIONES TECNICAS: · EQUIPO OPEN BOX - GARANTIA 1 AÑO · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla ‎2560 x 1600 · Máxima resolución de pantalla 2560 x 1600 píxeles · Procesador ‎2,5 GHz Ultra _i7_family",
-    "price": 1960,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
-    "url": "https://planetadigitalec.com/products/alienware-m16-ultra-7-32gb-ram-2tb-ssd-rtx-4070-windows-11-16",
     "badge": "Precio bajo"
   },
   {
@@ -1278,6 +1278,17 @@ window.catalogProducts = [
   {
     "id": "pg48",
     "source": "planeta-gamer",
+    "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
+    "specs": "ESPECIFICACIONES TECNICAS: · GARANTIA 1 AÑO · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla ‎2560 x 1600 · Máxima resolución de pantalla 2560 x 1600 píxeles · Procesador ‎2,5 GHz Ultra _i7_family",
+    "price": 2060,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
+    "url": "https://planetadigitalec.com/products/alienware-m16-ultra-7-32gb-ram-2tb-ssd-rtx-4070-windows-11-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pg49",
+    "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7-14VA(>Ultra 7 155h) 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎16 Pulgadas · Procesador ‎5,5 GHz core_i7_14va · Memoria RAM 16GB DDR5 · Disco duro 1TB ‎SSD",
     "price": 2070,
@@ -1287,7 +1298,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg49",
+    "id": "pg50",
     "source": "planeta-gamer",
     "name": "ASUS ROG ZEPHYRUS G16 ULTRA 9-18H 16GB RAM 1TB SSD RTX 4070 - 16",
     "specs": "ASUS ROG ZEPHYRUS G16 GU605MI · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Procesador ‎intel_core_ultra_9 · RAM ‎16 GB SO-DIMM",
@@ -1298,7 +1309,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg50",
+    "id": "pg51",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7 14VA 32GB RAM 512GB SSD RTX 4070 16\"",
     "specs": "Base: 2.2 GHz · Turbo Máximo: Hasta 5.2 GHz · Tamaño: 16 pulgadas · Resolución: WQXGA (2560 × 1600) (en la mayoría de configuraciones del Legion 5 16IRX9 con RTX 4070) · Relación de aspecto: 16:10 · Tasa de refresco: 165 Hz",
@@ -1309,7 +1320,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg51",
+    "id": "pg52",
     "source": "planeta-gamer",
     "name": "ASUS TUF F16 I7-14VA 32 GB RAM 1 TB SSD VIDEO 8GB RTX 5060 16\"",
     "specs": "Marca: ASUS TUF · Color: Gris · Tipo: Laptop · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
@@ -1320,7 +1331,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg52",
+    "id": "pg53",
     "source": "planeta-gamer",
     "name": "HP OMEN SLIM ULTRA 7 - 255H 1TB SSD 16GB RAM RTX 5070 15,6\"",
     "specs": "16 pulgadas · Resolución hasta WQXGA (según configuración) · Panel IPS · Relación 16:10 · Alta tasa de refresco (hasta 240 Hz según versión) · Colores precisos y amplios ángulos de visión",
@@ -1331,7 +1342,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg53",
+    "id": "pg54",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION PRO 5 RYZEN 7 8745HX 1TB SSD 32GB RAM RTX 5060 15,6\"",
     "specs": "LENOVO LEGION PRO 5 16ADR10 · ESPECIFICACIONES TECNICAS · Procesador: AMD Ryzen™ 7 8745HX (alto rendimiento, ideal para gaming exigente y tareas profesionales pesadas) · Núcleos / Hilos: 8 núcleos / 16 hilos (excelente potencia en multitarea y procesos intensivos) · Memoria RAM: 32 GB DDR5 (máxima fluidez para juegos, edición avanzada y trabajo profesional) · Almacenamiento: 1 TB SSD NVMe (velocidad ultra rápida y amplio espacio para archivos y juegos)",
@@ -1342,7 +1353,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg54",
+    "id": "pg55",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 PRO RYZEN 9 8945HX 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "LENOVO LEGION 5 PRO 16ADR10 · Rendimiento · Procesador · Procesador AMD Ryzen™ 9 8940HX (2,40 GHz hasta 5,30 GHz) · Sistema operativo · Windows 11 Home 64",
@@ -1353,7 +1364,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg55",
+    "id": "pg56",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Marca: ASUS · Color: Gris · Tipo: Laptop Gaming · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
@@ -1364,7 +1375,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg56",
+    "id": "pg57",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "ACER PREDATOR HELIOS NEO ULTRA 9 PHN16S-71 · ESPECIFICACIONES TECNICAS · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de la pantalla ‎2560 x 1600 píxeles · Resolución máxima de pantalla 2560x1600 píxeles · Procesador ‎2,7 GHz intel_core_ultra_9",
@@ -1375,7 +1386,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg57",
+    "id": "pg58",
     "source": "planeta-gamer",
     "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
     "specs": "Modelo: MSI Crosshair 16 HX AI 02XW · Procesador: Intel Core Ultra 7 255HX · Núcleos / hilos: 20 núcleos / 20 hilos · Memoria RAM: 16 GB DDR5 · Almacenamiento: 1 TB SSD NVMe · Tarjeta gráfica: NVIDIA GeForce RTX 5070 de 8 GB GDDR7",
@@ -1386,7 +1397,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pg58",
+    "id": "pg59",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 RYZEN 9-9900HX 16GB RAM 1TB SSD RTX 5060 - GAMING 16\"",
     "specs": "ASUS ROG STRIX G16 RYZEN 9 G614FM · ESPECIFICACIONES TECNICAS · Procesador AMD Ryzen 9-9955HX · (Frecuencia hasta 5.40 GHz, 80MB de caché, 16 núcleos, 32 subprocesos). · Memoria RAM 16 GB 5600 DDR5 · Almacenamiento 1TB SSD (Disco estado sólido PCIe NVME M.2).",
@@ -1394,17 +1405,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
     "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-9900hx-32gb-ram-1tb-ssd-rtx-5060-gaming-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pg59",
-    "source": "planeta-gamer",
-    "name": "ALIENWARE M16 R2 ULTRA 9-18 32GB RAM 1TB SSD RTX 4070 16",
-    "specs": "OPEN BOX LAPTOP DE EXHIBICIÓN · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · Resolución de pantalla 3840 x 2160 píxeles · Máxima resolución de pantalla 2560 x 1600 píxeles · Procesador core ultra 9 ‎3.8 GHz otros",
-    "price": 2180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61W3E-IQqYL._AC_SX466.jpg?v=1738085919",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61W3E-IQqYL._AC_SX466.jpg?v=1738085919",
-    "url": "https://planetadigitalec.com/products/alienware-m16-r2-ultra-9-18-32gb-ram-1tb-ssd-rtx-4070-16",
     "badge": "Precio bajo"
   },
   {
@@ -3000,17 +3000,6 @@ window.catalogProducts = [
     "image": "https://mundotek.com.ec/wp-content/uploads/2025/09/ue65u8000.png",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/09/ue65u8000.png",
     "url": "https://mundotek.com.ec/producto/tv-65-crystal-uhd-4k-65u8000f-tizen-os-smart-tv-2025/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "t63",
-    "source": "mundotek-tv",
-    "name": "TV TCL 55″ Pulgadas 55C6K 4K-UHD QD-MINI LED Smart TV Google",
-    "specs": "TV TCL 55″ Pulgadas 55C6K 4K-UHD QD-MINI LED Smart TV Google",
-    "price": 780,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/07/mini55.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/07/mini55.jpg",
-    "url": "https://mundotek.com.ec/producto/tv-tcl-55-pulgadas-55c6k-4k-uhd-qd-mini-led-smart-tv-google/",
     "badge": "Precio bajo"
   }
 ];
