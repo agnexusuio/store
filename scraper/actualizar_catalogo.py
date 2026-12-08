@@ -70,7 +70,8 @@ def parse_price(raw: Any) -> float | None:
         return val if val > 0 else None
 
     text = clean_text(str(raw))
-    match = re.search(r"(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)", text)
+    # Captura números completos con o sin separadores de miles (ej: 1000.00, 1,000.00, 1.000,00)
+    match = re.search(r"(\d[\d.,]*\d|\d+)", text)
     if not match:
         return None
 
@@ -82,17 +83,21 @@ def parse_price(raw: Any) -> float | None:
             num_str = num_str.replace(",", "")
     elif "," in num_str:
         parts = num_str.split(",")
-        if len(parts[-1]) == 2:
+        if len(parts[-1]) in (1, 2):
             num_str = num_str.replace(",", ".")
         else:
             num_str = num_str.replace(",", "")
+    elif "." in num_str:
+        parts = num_str.split(".")
+        # Si tiene exactamente 3 dígitos después del punto (ej. 1.000), es separador de miles
+        if len(parts) > 1 and all(len(p) == 3 for p in parts[1:]):
+            num_str = num_str.replace(".", "")
 
     try:
         val = float(num_str)
         return val if val > 0 else None
     except ValueError:
         return None
-
 
 def extract_lowest_woo_price(card: BeautifulSoup) -> float | None:
     """
