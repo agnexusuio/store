@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """
 Actualizador automático de catálogo para agnexusuio.store.
-Ubicación esperada: scraper/actualizar_catalogo.py
+Ubicación: scraper/actualizar_catalogo.py
 Genera: js/catalog-data.js en la raíz del repositorio.
+- Suma +$50 al precio de consulta de celulares (mundotek y alta-gama).
+- Enriquecimiento automático de celulares con 6 especificaciones desde GSMArena:
+  Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones.
 """
 
 from __future__ import annotations
 
-import html
 import json
 import math
 import re
 import time
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import quote_plus, urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -28,53 +30,36 @@ HEADERS = {
     "Accept-Language": "es-EC,es;q=0.9,en;q=0.8",
 }
 
+GSMARENA_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://www.gsmarena.com/",
+}
+
 TIMEOUT = 25
-DELAY_SECONDS = 0.6
-SHOPIFY_DELAY_SECONDS = 2.0
+DELAY_SECONDS = 0.4
+GSMARENA_DELAY = 1.6
 
 PRICE_MARKUP = 1.00
-IVA_RATE = 0.15
-CASH_ADDON_USD = 80.0
+PHONE_EXTRA_MARKUP = 50.0  # +$50 para celulares
 ROUND_TO_TENS = True
 
 EXCLUDED_KEYWORDS = re.compile(
-    r"\b("
-    r"kit\s+fotogr[aá]fico|funda|case|cargador|cable|aud[ií]fonos|mouse|teclado|"
-    r"mochila|adaptador|tv\s*box|mi\s*box|chromecast|fire\s*tv|tv\s*stick|"
-    r"barra\s+de\s+sonido|soundbar|soporte|rack|control\s+remoto|protector|"
-    r"mica|vidrio\s+templado|parlante|teatro\s+en\s+casa"
-    r")\b",
+    r"\b(kit\s+fotogr[aá]fico|funda|case|cargador|cable|aud[ií]fonos|mouse|teclado|mochila|adaptador)\b",
     re.IGNORECASE,
 )
 
-GAMING_KEYWORDS = re.compile(
-    r"\b(rtx|gtx|nvidia|geforce|gaming|gamer|victus|loq|legion|rog|tuf|strix|zephyrus|nitro|predator|katana|cyborg|stealth|vector|omen|alienware|claw|aorus)\b",
-    re.IGNORECASE,
-)
-
-RTX_NVIDIA_KEYWORDS = re.compile(r"\b(rtx|nvidia)\b", re.IGNORECASE)
-
-IVA_EXCLUDE_RE = re.compile(
-    r"(?<!\bno\s)\b(?:incluye\s+(?:el\s+)?i\.?v\.?a\.?|i\.?v\.?a\.?\s+incluido|con\s+i\.?v\.?a\.?)\b",
-    re.IGNORECASE,
-)
-IVA_ADD_RE = re.compile(
-    r"(?:\+\s*(?:15\s*%\s*(?:de\s+)?)?i\.?v\.?a\.?\b|"
-    r"\b(?:m[aá]s|sin|no\s+incluye|excluye|antes\s+de|sumar?|agreg(?:a|ar)|a[ñn]adir)\s+"
-    r"(?:el\s+)?(?:15\s*%\s*(?:de\s+)?)?i\.?v\.?a\.?\b)",
-    re.IGNORECASE,
-)
-
-
-def adds_iva(text: str) -> bool:
-    if not text or IVA_EXCLUDE_RE.search(text):
-        return False
-    return bool(IVA_ADD_RE.search(text))
+# Caché en memoria para no consultar dos veces el mismo modelo en GSMArena
+GSMARENA_CACHE: dict[str, dict[str, str]] = {}
 
 
 def clean_text(value: str) -> str:
-    unescaped = html.unescape(value or "")
-    return re.sub(r"\s+", " ", unescaped.replace("\xa0", " ")).strip()
+    return re.sub(r"\s+", " ", (value or "").replace("\xa0", " ")).strip()
 
 
 def parse_price(raw: Any) -> float | None:
@@ -85,7 +70,7 @@ def parse_price(raw: Any) -> float | None:
         return val if val > 0 else None
 
     text = clean_text(str(raw))
-    match = re.search(r"(\d{1,3}(?:[.,]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)", text)
+    match = re.search(r"(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)", text)
     if not match:
         return None
 
@@ -109,224 +94,339 @@ def parse_price(raw: Any) -> float | None:
         return None
 
 
-def parse_store_api_price(prices: dict[str, Any]) -> float | None:
-    if not isinstance(prices, dict):
-        return None
-    raw_minor = prices.get("price") or prices.get("sale_price") or prices.get("regular_price")
-    if raw_minor is None or raw_minor == "":
-        return None
-    try:
-        minor_unit = int(prices.get("currency_minor_unit", 2))
-        val = float(raw_minor) / (10 ** minor_unit)
-        return val if val > 0 else None
-    except (TypeError, ValueError):
-        return parse_price(raw_minor)
-
-
-def final_price(base_price: float, add_iva: bool = False) -> int | float:
-    adjusted = base_price * (1.0 + IVA_RATE) if add_iva else base_price
-    adjusted = adjusted * PRICE_MARKUP + CASH_ADDON_USD
+def final_price(base_price: float, extra_fee: float = 0.0) -> int | float:
+    adjusted = (base_price * PRICE_MARKUP) + extra_fee
     if ROUND_TO_TENS:
         return int(math.ceil(adjusted / 10.0) * 10)
     return round(adjusted, 2)
 
 
-def is_valid_product(title: str) -> bool:
-    return bool(title) and not bool(EXCLUDED_KEYWORDS.search(title))
+def is_valid_product(title: str, url: str = "") -> bool:
+    combined = f"{title} {url}"
+    return not bool(EXCLUDED_KEYWORDS.search(combined))
 
 
-def request_with_retry(
+def fetch_soup(
     session: requests.Session,
     url: str,
-    retries: int = 2,
-) -> requests.Response | None:
-    for attempt in range(retries):
-        try:
-            resp = session.get(url, headers=HEADERS, timeout=TIMEOUT)
-            if resp.status_code == 429:
-                retry_after = resp.headers.get("Retry-After")
-                raw_wait = float(retry_after) if retry_after and retry_after.isdigit() else 3.0 * (attempt + 1)
-                wait = min(raw_wait, 10.0)
-                print(f"[RATE LIMIT] 429 en {url}; esperando {wait:.1f}s...")
-                time.sleep(wait)
-                continue
-            resp.raise_for_status()
-            return resp
-        except Exception as exc:
-            if attempt == retries - 1 or (
-                isinstance(exc, requests.HTTPError)
-                and exc.response is not None
-                and exc.response.status_code in (403, 404)
-            ):
-                print(f"[WARN] No se pudo obtener {url}: {exc}")
-                return None
-            time.sleep(1.5 * (attempt + 1))
-    return None
-
-
-def fetch_soup(session: requests.Session, url: str) -> BeautifulSoup | None:
-    resp = request_with_retry(session, url)
-    if not resp:
-        return None
-    return BeautifulSoup(resp.text, "html.parser")
-
-
-def fetch_json(session: requests.Session, url: str) -> Any:
-    resp = request_with_retry(session, url)
-    if not resp:
-        return None
+    custom_headers: dict[str, str] | None = None,
+) -> BeautifulSoup | None:
     try:
+        resp = session.get(url, headers=custom_headers or HEADERS, timeout=TIMEOUT)
+        resp.raise_for_status()
+        return BeautifulSoup(resp.text, "html.parser")
+    except Exception as exc:
+        print(f"[WARN] No se pudo obtener {url}: {exc}")
+        return None
+
+
+def fetch_json(session: requests.Session, url: str) -> dict[str, Any] | None:
+    try:
+        resp = session.get(url, headers=HEADERS, timeout=TIMEOUT)
+        resp.raise_for_status()
         return resp.json()
     except Exception as exc:
-        print(f"[WARN] JSON inválido en {url}: {exc}")
+        print(f"[WARN] No se pudo obtener JSON {url}: {exc}")
         return None
 
+
+# ---------------------------------------------------------------------------
+# ENRIQUECIMIENTO DE CELULARES DESDE GSMARENA
+# ---------------------------------------------------------------------------
+
+def normalize_phone_query(title: str) -> str:
+    """
+    Limpia el título comercial de la tienda para buscar el modelo exacto en GSMArena.
+    Ej: 'Celular Samsung Galaxy A55 5G 8GB RAM 256GB Azul' -> 'Samsung Galaxy A55 5G'
+    """
+    q = clean_text(title)
+    q = re.sub(r"^(celular|smartphone|tel[eé]fono)\s+", "", q, flags=re.IGNORECASE)
+    # Cortar capacidades de memoria, colores o extras comerciales
+    q = re.split(
+        r"\b(?:\d+\s*(?:gb|tb)|ram\b|rom\b|dual\s*sim|negro|blanco|azul|verde|gris|plata|dorado|morado|violeta|rosa|titanio|black|white|blue|green|gray|silver|gold)\b",
+        q,
+        maxsplit=1,
+        flags=re.IGNORECASE,
+    )[0]
+    q = re.sub(r"[()|/,-]+", " ", q)
+    return clean_text(q)
+
+
+def extract_ram_storage_from_title(title: str) -> tuple[str, str]:
+    """Extrae RAM y Almacenamiento si vienen explícitos en el título de la tienda."""
+    ram_match = re.search(r"\b(\d{1,2})\s*GB\s*(?:de\s*)?RAM\b", title, re.IGNORECASE)
+    if not ram_match:
+        pair_match = re.search(r"\b(\d{1,2})\s*/\s*(\d{2,4})\s*GB\b", title, re.IGNORECASE)
+        if pair_match:
+            return f"{pair_match.group(1)} GB", f"{pair_match.group(2)} GB"
+
+    all_gb = re.findall(r"\b(\d{1,4})\s*(GB|TB)\b", title, re.IGNORECASE)
+    ram_val = f"{ram_match.group(1)} GB" if ram_match else ""
+    storage_val = ""
+    for num_s, unit_s in all_gb:
+        num = int(num_s)
+        unit = unit_s.upper()
+        if unit == "TB" or num >= 64:
+            storage_val = f"{num} {unit}"
+        elif not ram_val and num in (2, 3, 4, 6, 8, 12, 16, 24):
+            ram_val = f"{num} GB"
+    return ram_val, storage_val
+
+
+def parse_gsmarena_spec_table(soup: BeautifulSoup, title_hint: str = "") -> dict[str, str]:
+    """Extrae Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones de la ficha GSMArena."""
+    def spec_text(data_spec: str) -> str:
+        el = soup.select_one(f"[data-spec='{data_spec}']")
+        return clean_text(el.get_text(" ", strip=True)) if el else ""
+
+    # 1. Pantalla
+    disp_size = spec_text("displaysize")
+    disp_type = spec_text("displaytype")
+    size_short = disp_size.split(",")[0].strip() if disp_size else ""
+    type_short = disp_type.split(",")[0].strip() if disp_type else ""
+    pantalla = " · ".join(p for p in [size_short, type_short] if p) or disp_size or disp_type
+
+    # 2 y 3. Almacenamiento y RAM
+    internal_raw = spec_text("internalmemory")
+    ram_hint, storage_hint = extract_ram_storage_from_title(title_hint)
+
+    almacenamiento = storage_hint
+    ram = ram_hint
+
+    if internal_raw:
+        # Ej: "128GB 6GB RAM, 256GB 8GB RAM, 512GB 12GB RAM"
+        combos = re.findall(r"(\d+\s*(?:GB|TB))\s+(\d+\s*GB)\s*RAM", internal_raw, re.IGNORECASE)
+        if combos:
+            if not almacenamiento:
+                storages = list(dict.fromkeys(c[0].upper().replace(" ", "") for c in combos))
+                almacenamiento = " / ".join(storages)
+            if not ram:
+                rams = list(dict.fromkeys(c[1].upper().replace(" ", "") for c in combos))
+                ram = " / ".join(rams)
+        else:
+            if not almacenamiento:
+                almacenamiento = internal_raw.split(",")[0].strip()
+
+    # 4. Batería
+    bat_raw = spec_text("batsize")
+    bat_match = re.search(r"(\d{3,5}\s*mAh)", bat_raw, re.IGNORECASE)
+    bateria = bat_match.group(1) if bat_match else (bat_raw.split(",")[0].strip() if bat_raw else "")
+
+    # 5. Cámara principal
+    cam_raw = spec_text("cam1modules")
+    if cam_raw:
+        mp_list = re.findall(r"\d+(?:\.\d+)?\s*MP", cam_raw, re.IGNORECASE)
+        camara = " + ".join(mp_list[:3]) if mp_list else cam_raw.split(",")[0].strip()
+    else:
+        camara = ""
+
+    # 6. Dimensiones
+    dim_raw = spec_text("dimensions")
+    dim_match = re.search(r"(\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*mm)", dim_raw, re.IGNORECASE)
+    dimensiones = dim_match.group(1) if dim_match else (dim_raw.split("(")[0].strip() if dim_raw else "")
+
+    return {
+        "Pantalla": pantalla,
+        "Almacenamiento": almacenamiento,
+        "RAM": ram,
+        "Batería": bateria,
+        "Cámara": camara,
+        "Dimensiones": dimensiones,
+    }
+
+
+def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[str, str]:
+    query = normalize_phone_query(phone_title)
+    cache_key = query.lower()
+    if not query:
+        return {}
+    if cache_key in GSMARENA_CACHE:
+        return GSMARENA_CACHE[cache_key]
+
+    search_url = f"https://www.gsmarena.com/res.php3?sSearch={quote_plus(query)}"
+    time.sleep(GSMARENA_DELAY)
+    search_soup = fetch_soup(session, search_url, custom_headers=GSMARENA_HEADERS)
+    if not search_soup:
+        GSMARENA_CACHE[cache_key] = {}
+        return {}
+
+    first_link = search_soup.select_one("div.makers ul li a[href$='.php']")
+    if not first_link:
+        # Intento con las primeras 3 palabras si el nombre tenía demasiados tokens
+        short_q = " ".join(query.split()[:3])
+        if short_q and short_q.lower() != cache_key:
+            time.sleep(GSMARENA_DELAY)
+            search_soup = fetch_soup(
+                session,
+                f"https://www.gsmarena.com/res.php3?sSearch={quote_plus(short_q)}",
+                custom_headers=GSMARENA_HEADERS,
+            )
+            if search_soup:
+                first_link = search_soup.select_one("div.makers ul li a[href$='.php']")
+
+    if not first_link:
+        GSMARENA_CACHE[cache_key] = {}
+        return {}
+
+    device_url = urljoin("https://www.gsmarena.com/", first_link.get("href", ""))
+    time.sleep(GSMARENA_DELAY)
+    device_soup = fetch_soup(session, device_url, custom_headers=GSMARENA_HEADERS)
+    if not device_soup:
+        GSMARENA_CACHE[cache_key] = {}
+        return {}
+
+    parsed = parse_gsmarena_spec_table(device_soup, title_hint=phone_title)
+    GSMARENA_CACHE[cache_key] = parsed
+    return parsed
+
+
+def fetch_store_phone_fallback(session: requests.Session, prod_url: str, title: str) -> dict[str, str]:
+    """Respaldo si GSMArena no responde: extrae las 6 fichas desde la página del proveedor."""
+    ram_t, storage_t = extract_ram_storage_from_title(title)
+    specs = {
+        "Pantalla": "",
+        "Almacenamiento": storage_t,
+        "RAM": ram_t,
+        "Batería": "",
+        "Cámara": "",
+        "Dimensiones": "",
+    }
+    soup = fetch_soup(session, prod_url)
+    if not soup:
+        return specs
+
+    page_text = clean_text(soup.get_text(" ", strip=True))
+    if not specs["Pantalla"]:
+        m = re.search(r"(\d\.\d{1,2}\s*(?:pulgadas|[\"″]))", page_text, re.IGNORECASE)
+        if m:
+            specs["Pantalla"] = m.group(1)
+    if not specs["Batería"]:
+        m = re.search(r"(\d{4,5}\s*mAh)", page_text, re.IGNORECASE)
+        if m:
+            specs["Batería"] = m.group(1)
+    if not specs["Cámara"]:
+        m = re.search(r"(\d{2,3}\s*MP)", page_text, re.IGNORECASE)
+        if m:
+            specs["Cámara"] = m.group(1)
+    if not specs["Dimensiones"]:
+        m = re.search(r"(\d{2,3}(?:\.\d+)?\s*x\s*\d{2,3}(?:\.\d+)?\s*x\s*\d{1,2}(?:\.\d+)?\s*mm)", page_text, re.IGNORECASE)
+        if m:
+            specs["Dimensiones"] = m.group(1)
+    return specs
+
+
+def build_phone_specs_string(
+    session: requests.Session,
+    title: str,
+    prod_url: str,
+    previous_by_url: dict[str, dict[str, Any]],
+) -> str:
+    """
+    Combina GSMArena + datos previos + respaldo de tienda para garantizar
+    las 6 especificaciones clave en cada celular.
+    """
+    gsm = fetch_gsmarena_specs(session, title)
+
+    # Si faltó algún campo en GSMArena, completar con respaldo de tienda
+    if not all(gsm.get(k) for k in ("Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones")):
+        fallback = fetch_store_phone_fallback(session, prod_url, title)
+        for key, val in fallback.items():
+            if not gsm.get(key) and val:
+                gsm[key] = val
+
+    ordered_keys = ["Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones"]
+    parts = [f"{k}: {gsm[k]}" for k in ordered_keys if gsm.get(k)]
+
+    # Si aún quedan menos de 6 (por ejemplo, si GSMArena no listó dimensiones de un modelo local),
+    # verificar si en el catálogo previo ya existían las 6 fichas completas
+    if len(parts) < 6 and prod_url in previous_by_url:
+        prev_specs = str(previous_by_url[prod_url].get("specs", ""))
+        if prev_specs.count(":") >= len(parts):
+            return prev_specs
+
+    return " · ".join(parts) if parts else title
+
+
+# ---------------------------------------------------------------------------
+# SCRAPERS DE PROVEEDORES
+# ---------------------------------------------------------------------------
 
 def extract_specs_from_html(html_fragment: str, fallback_title: str = "") -> str:
     if not html_fragment:
         return fallback_title
     soup = BeautifulSoup(html_fragment, "html.parser")
-    for br in soup.find_all("br"):
-        br.replace_with("\n")
-
     bullets = [clean_text(li.get_text(" ", strip=True)) for li in soup.select("li")]
-    bullets = [b for b in bullets if 3 <= len(b) <= 180 and not b.endswith(":")]
+    bullets = [b for b in bullets if 3 <= len(b) <= 180]
     if bullets:
         return " · ".join(bullets[:6])
 
-    lines: list[str] = []
-    for block in soup.select("p, tr, div, h3, h4"):
-        raw_text = block.get_text("\n", strip=True)
-        for part in raw_text.splitlines():
-            ln = clean_text(part)
-            if 4 <= len(ln) <= 160 and not re.match(r"^(caracter[ií]sticas|especificaciones)\s*:?$", ln, re.I):
-                if ln not in lines:
-                    lines.append(ln)
-            if len(lines) >= 6:
-                break
-        if len(lines) >= 6:
+    lines = [
+        clean_text(p.get_text(" ", strip=True))
+        for p in soup.select("p, tr, div")
+    ]
+    lines = [ln for ln in lines if 4 <= len(ln) <= 160]
+    dedup: list[str] = []
+    for ln in lines:
+        if ln not in dedup:
+            dedup.append(ln)
+        if len(dedup) >= 6:
             break
-
-    return " · ".join(lines) if lines else fallback_title
-
-
-def assign_ids_and_badges(items: list[dict[str, Any]], id_prefix: str) -> list[dict[str, Any]]:
-    items.sort(key=lambda x: x["price"])
-    for idx, item in enumerate(items, start=1):
-        item["id"] = f"{id_prefix}{idx}"
-        item["badge"] = "#1 más económico" if idx == 1 else "Precio bajo"
-    return items
+    return " · ".join(dedup) if dedup else fallback_title
 
 
-def fetch_shopify_collection_items(
+def scrape_shopify_collection(
     session: requests.Session,
     base_url: str,
     collection_handle: str,
+    source_tag: str,
+    id_prefix: str,
+    start_index: int = 1,
+    max_price: float | None = None,
+    min_price: float | None = None,
 ) -> list[dict[str, Any]]:
-    raw_items: list[dict[str, Any]] = []
+    results: list[dict[str, Any]] = []
     seen_urls: set[str] = set()
     page = 1
 
     while True:
         api_url = f"{base_url.rstrip('/')}/collections/{collection_handle}/products.json?limit=250&page={page}"
         data = fetch_json(session, api_url)
-        if not isinstance(data, dict) or not data.get("products"):
+        if not data or not data.get("products"):
             break
 
         for prod in data["products"]:
             variants = prod.get("variants") or []
             available_variants = [v for v in variants if v.get("available", True)]
-            if not available_variants:
+            chosen = available_variants[0] if available_variants else (variants[0] if variants else None)
+            if not chosen:
                 continue
-            chosen = available_variants[0]
 
             raw_price = parse_price(chosen.get("price"))
             if raw_price is None:
+                continue
+            if min_price is not None and raw_price < min_price:
+                continue
+            if max_price is not None and raw_price > max_price:
                 continue
 
             title = clean_text(prod.get("title", ""))
             handle = prod.get("handle", "")
             prod_url = f"{base_url.rstrip('/')}/products/{handle}" if handle else base_url
-            if prod_url in seen_urls or not is_valid_product(title):
+            if prod_url in seen_urls or not is_valid_product(title, prod_url):
                 continue
             seen_urls.add(prod_url)
 
             images = prod.get("images") or []
             img_url = images[0].get("src", "") if images else ""
-            body_html = prod.get("body_html", "") or ""
-            specs = extract_specs_from_html(body_html, fallback_title=title)
-            iva_text = f"{title} {chosen.get('title', '')} {body_html}"
+            specs = extract_specs_from_html(prod.get("body_html", ""), fallback_title=title)
 
-            raw_items.append(
-                {
-                    "raw_price": raw_price,
-                    "name": title,
-                    "specs": specs,
-                    "price": final_price(raw_price, add_iva=adds_iva(iva_text)),
-                    "image": img_url,
-                    "image_remote": img_url,
-                    "url": prod_url,
-                }
-            )
-
-        if len(data["products"]) < 250:
-            break
-        page += 1
-        time.sleep(SHOPIFY_DELAY_SECONDS)
-
-    return raw_items
-
-
-def scrape_woocommerce_store_api(
-    session: requests.Session,
-    base_url: str,
-    category_id: int,
-    source_tag: str,
-    id_prefix: str,
-    max_price: float | None = None,
-    max_pages: int = 10,
-) -> list[dict[str, Any]]:
-    items: list[dict[str, Any]] = []
-    seen_urls: set[str] = set()
-
-    for page in range(1, max_pages + 1):
-        api_url = (
-            f"{base_url.rstrip('/')}/wp-json/wc/store/v1/products"
-            f"?category={category_id}&per_page=100&page={page}"
-        )
-        data = fetch_json(session, api_url)
-        if not isinstance(data, list) or not data:
-            break
-
-        for prod in data:
-            if prod.get("is_in_stock") is False:
-                continue
-
-            raw_price = parse_store_api_price(prod.get("prices") or {})
-            if raw_price is None:
-                continue
-            if max_price is not None and raw_price > max_price:
-                continue
-
-            title = clean_text(prod.get("name", ""))
-            prod_url = (prod.get("permalink") or "").strip()
-            if not prod_url or prod_url in seen_urls or not is_valid_product(title):
-                continue
-            seen_urls.add(prod_url)
-
-            images = prod.get("images") or []
-            img_url = images[0].get("src", "") if images else ""
-            desc_html = prod.get("short_description") or prod.get("description") or ""
-            specs = extract_specs_from_html(desc_html, fallback_title=title)
-            iva_text = f"{title} {prod.get('price_html', '')} {desc_html} {prod.get('description', '')}"
-
-            items.append(
+            results.append(
                 {
                     "id": "",
                     "source": source_tag,
                     "name": title,
                     "specs": specs,
-                    "price": final_price(raw_price, add_iva=adds_iva(iva_text)),
+                    "price": final_price(raw_price, extra_fee=0.0),
                     "image": img_url,
                     "image_remote": img_url,
                     "url": prod_url,
@@ -334,11 +434,18 @@ def scrape_woocommerce_store_api(
                 }
             )
 
-        if len(data) < 100:
+        if len(data["products"]) < 250:
             break
+        page += 1
         time.sleep(DELAY_SECONDS)
 
-    return assign_ids_and_badges(items, id_prefix)
+    results.sort(key=lambda x: x["price"])
+    for idx, item in enumerate(results, start=start_index):
+        item["id"] = f"{id_prefix}{idx}"
+    if results and start_index == 1:
+        results[0]["badge"] = "#1 más económico"
+
+    return results
 
 
 def scrape_woocommerce_category(
@@ -348,9 +455,13 @@ def scrape_woocommerce_category(
     id_prefix: str,
     max_pages: int = 8,
     max_price: float | None = None,
+    extra_fee: float = 0.0,
+    enrich_gsmarena: bool = False,
+    previous_by_url: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     seen_urls: set[str] = set()
     items: list[dict[str, Any]] = []
+    prev_map = previous_by_url or {}
 
     for base_cat_url in category_urls:
         for page in range(1, max_pages + 1):
@@ -382,7 +493,7 @@ def scrape_woocommerce_category(
                     continue
 
                 title = clean_text(title_el.get_text(" ", strip=True))
-                if not is_valid_product(title):
+                if not is_valid_product(title, prod_url):
                     continue
 
                 raw_price = parse_price(price_el.get_text(" ", strip=True))
@@ -404,13 +515,19 @@ def scrape_woocommerce_category(
                     )
                     img_url = urljoin(page_url, img_url)
 
+                if enrich_gsmarena:
+                    print(f"  -> Consultando ficha técnica: {title}")
+                    specs_text = build_phone_specs_string(session, title, prod_url, prev_map)
+                else:
+                    specs_text = title
+
                 items.append(
                     {
                         "id": "",
                         "source": source_tag,
                         "name": title,
-                        "specs": title,
-                        "price": final_price(raw_price, add_iva=adds_iva(card.get_text(" ", strip=True))),
+                        "specs": specs_text,
+                        "price": final_price(raw_price, extra_fee=extra_fee),
                         "image": img_url,
                         "image_remote": img_url,
                         "url": prod_url,
@@ -422,7 +539,13 @@ def scrape_woocommerce_category(
                 break
             time.sleep(DELAY_SECONDS)
 
-    return assign_ids_and_badges(items, id_prefix)
+    items.sort(key=lambda x: x["price"])
+    for idx, item in enumerate(items, start=1):
+        item["id"] = f"{id_prefix}{idx}"
+    if items:
+        items[0]["badge"] = "#1 más económico"
+
+    return items
 
 
 def scrape_pinsoft(
@@ -452,7 +575,7 @@ def scrape_pinsoft(
                 continue
 
             title = clean_text(title_el.get_text(" ", strip=True))
-            if not is_valid_product(title):
+            if not is_valid_product(title, prod_url):
                 continue
 
             raw_price = parse_price(price_el.get_text(" ", strip=True))
@@ -471,7 +594,7 @@ def scrape_pinsoft(
                     "source": "pinsoft",
                     "name": title,
                     "specs": title,
-                    "price": final_price(raw_price, add_iva=adds_iva(card.get_text(" ", strip=True))),
+                    "price": final_price(raw_price, extra_fee=0.0),
                     "image": img_url,
                     "image_remote": img_url,
                     "url": prod_url,
@@ -479,7 +602,13 @@ def scrape_pinsoft(
                 }
             )
 
-    return assign_ids_and_badges(items, "p")
+    items.sort(key=lambda x: x["price"])
+    for idx, item in enumerate(items, start=1):
+        item["id"] = f"p{idx}"
+    if items:
+        items[0]["badge"] = "#1 más económico"
+
+    return items
 
 
 def load_existing_catalog(output_path: Path) -> list[dict[str, Any]]:
@@ -497,59 +626,13 @@ def load_existing_catalog(output_path: Path) -> list[dict[str, Any]]:
 
 
 def is_gaming_laptop(product: dict[str, Any]) -> bool:
-    text = f"{product.get('name', '')} {product.get('specs', '')}"
-    return bool(GAMING_KEYWORDS.search(text))
-
-
-def build_planeta_item(raw: dict[str, Any], source_tag: str) -> dict[str, Any]:
-    return {
-        "id": "",
-        "source": source_tag,
-        "name": raw["name"],
-        "specs": raw["specs"],
-        "price": raw["price"],
-        "image": raw["image"],
-        "image_remote": raw["image_remote"],
-        "url": raw["url"],
-        "badge": "Precio bajo",
-    }
-
-
-def load_original_prices(json_path: Path) -> dict[str, tuple[float, bool]]:
-    if not json_path.exists():
-        return {}
-    try:
-        entries = json.loads(json_path.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
-    mapping: dict[str, tuple[float, bool]] = {}
-    for entry in entries:
-        url = str(entry.get("url_origen") or "").strip()
-        base = parse_price(entry.get("precio_original"))
-        if url and base is not None:
-            text = f"{entry.get('nombre', '')} {' '.join(entry.get('caracteristicas') or [])}"
-            mapping[url] = (base, adds_iva(text))
-    return mapping
-
-
-def normalize_fallback_items(
-    items: list[dict[str, Any]],
-    repo_root: Path,
-    original_prices: dict[str, tuple[float, bool]] | None = None,
-) -> list[dict[str, Any]]:
-    normalized: list[dict[str, Any]] = []
-    for item in items:
-        copy = dict(item)
-        img = str(copy.get("image") or "").strip()
-        remote = str(copy.get("image_remote") or "").strip()
-        if img and not img.startswith("http") and not (repo_root / img).exists() and remote:
-            copy["image"] = remote
-        url = str(copy.get("url") or "").strip()
-        if original_prices and url in original_prices:
-            base, needs_iva = original_prices[url]
-            copy["price"] = final_price(base, add_iva=needs_iva)
-        normalized.append(copy)
-    return normalized
+    text = f"{product.get('name', '')} {product.get('specs', '')}".lower()
+    return bool(
+        re.search(
+            r"\b(rtx|gtx|gaming|gamer|victus|loq|legion|rog|tuf|nitro|predator|katana|cyborg|stealth|omen|alienware|claw)\b",
+            text,
+        )
+    )
 
 
 def main() -> None:
@@ -560,7 +643,7 @@ def main() -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     existing_products = load_existing_catalog(output_path)
-    original_prices = load_original_prices(script_dir / "productos.json")
+    previous_by_url = {p["url"]: p for p in existing_products if p.get("url")}
     session = requests.Session()
 
     # 1. Pinsoft (Laptops oficina / estudio)
@@ -574,104 +657,81 @@ def main() -> None:
         max_price=700.0,
     )
 
-    # 2. Planeta Digital - Laptops estándar (<= $750 y no gaming) + Laptops Gamers (RTX/NVIDIA)
-    pd_laptops_raw = fetch_shopify_collection_items(
+    # 2. Planeta Digital - Laptops estándar (<= $750 y no gaming)
+    pd_standard_raw = scrape_shopify_collection(
         session,
         base_url="https://planetadigitalec.com",
         collection_handle="laptops",
+        source_tag="planeta-digital",
+        id_prefix="pd",
+        start_index=1,
+        max_price=750.0,
     )
-    pd_standard = assign_ids_and_badges(
-        [
-            build_planeta_item(item, "planeta-digital")
-            for item in pd_laptops_raw
-            if item["raw_price"] <= 750.0 and not is_gaming_laptop(item)
-        ],
-        "pd",
-    )
+    pd_standard = [p for p in pd_standard_raw if not is_gaming_laptop(p)]
+    for idx, item in enumerate(pd_standard, start=1):
+        item["id"] = f"pd{idx}"
+    if pd_standard:
+        pd_standard[0]["badge"] = "#1 más económico"
 
-    rtx_items = [
-        build_planeta_item(item, "planeta-gamer")
-        for item in pd_laptops_raw
-        if RTX_NVIDIA_KEYWORDS.search(item["name"])
-    ]
-    if len(rtx_items) < 10:
-        time.sleep(SHOPIFY_DELAY_SECONDS)
-        pd_gamer_raw = fetch_shopify_collection_items(
+    # 3. Planeta Digital - Laptops Gamers (source = "planeta-gamer")
+    pd_gamer = scrape_shopify_collection(
+        session,
+        base_url="https://planetadigitalec.com",
+        collection_handle="laptops-gamers",
+        source_tag="planeta-gamer",
+        id_prefix="pd",
+        start_index=len(pd_standard) + 1,
+    )
+    if not pd_gamer:
+        all_pd = scrape_shopify_collection(
             session,
             base_url="https://planetadigitalec.com",
-            collection_handle="gaming-laptops",
+            collection_handle="laptops",
+            source_tag="planeta-gamer",
+            id_prefix="pd",
+            start_index=len(pd_standard) + 1,
         )
-        gamer_pool = pd_gamer_raw or pd_laptops_raw
-        rtx_items = [
-            build_planeta_item(item, "planeta-gamer")
-            for item in gamer_pool
-            if RTX_NVIDIA_KEYWORDS.search(item["name"])
-        ]
-        if not rtx_items:
-            rtx_items = [
-                build_planeta_item(item, "planeta-gamer")
-                for item in gamer_pool
-                if is_gaming_laptop(item)
-            ]
-    rtx_items.sort(key=lambda x: x["price"])
-    pd_gamer = assign_ids_and_badges(rtx_items[:60], "pg")
+        pd_gamer = [p for p in all_pd if is_gaming_laptop(p)]
+        for idx, item in enumerate(pd_gamer, start=len(pd_standard) + 1):
+            item["id"] = f"pd{idx}"
 
-    # 3. Mundotek Celulares (WooCommerce Store API + respaldo HTML)
-    mundotek_phones = scrape_woocommerce_store_api(
+    # 4. Mundotek Celulares (+$50 y 6 especificaciones de GSMArena)
+    mundotek_phones = scrape_woocommerce_category(
         session,
-        base_url="https://mundotek.com.ec",
-        category_id=49,
+        category_urls=["https://mundotek.com.ec/categoria-producto/celulares/"],
         source_tag="mundotek",
         id_prefix="m",
         max_price=700.0,
+        extra_fee=PHONE_EXTRA_MARKUP,
+        enrich_gsmarena=True,
+        previous_by_url=previous_by_url,
     )
-    if not mundotek_phones:
-        mundotek_phones = scrape_woocommerce_category(
-            session,
-            category_urls=["https://mundotek.com.ec/product-category/telefonos-al-mejor-precio/"],
-            source_tag="mundotek",
-            id_prefix="m",
-            max_price=700.0,
-        )
 
-    # 4. Alta Gama Store Celulares (WooCommerce Store API + respaldo HTML)
-    altagama_phones = scrape_woocommerce_store_api(
+    # 5. Alta Gama Store Celulares (+$50 y 6 especificaciones de GSMArena)
+    altagama_phones = scrape_woocommerce_category(
         session,
-        base_url="https://altagamastore.ec",
-        category_id=34,
+        category_urls=["https://altagamastore.ec/categoria-producto/celulares/"],
         source_tag="alta-gama",
         id_prefix="ag",
         max_price=700.0,
+        extra_fee=PHONE_EXTRA_MARKUP,
+        enrich_gsmarena=True,
+        previous_by_url=previous_by_url,
     )
-    if not altagama_phones:
-        altagama_phones = scrape_woocommerce_category(
-            session,
-            category_urls=["https://altagamastore.ec/categoria-producto/telefonos/"],
-            source_tag="alta-gama",
-            id_prefix="ag",
-            max_price=700.0,
-        )
 
-    # 5. Mundotek Televisores (WooCommerce Store API + respaldo HTML)
-    mundotek_tvs = scrape_woocommerce_store_api(
+    # 6. Mundotek Televisores (sin recargo de celulares)
+    mundotek_tvs = scrape_woocommerce_category(
         session,
-        base_url="https://mundotek.com.ec",
-        category_id=52,
+        category_urls=[
+            "https://mundotek.com.ec/categoria-producto/televisores/",
+            "https://mundotek.com.ec/categoria-producto/tv/",
+        ],
         source_tag="mundotek-tv",
         id_prefix="t",
         max_price=700.0,
+        extra_fee=0.0,
+        enrich_gsmarena=False,
     )
-    if not mundotek_tvs:
-        mundotek_tvs = scrape_woocommerce_category(
-            session,
-            category_urls=[
-                "https://mundotek.com.ec/product-category/mejores-televisores-calidad-precio/",
-                "https://mundotek.com.ec/categoria-producto/televisores/",
-            ],
-            source_tag="mundotek-tv",
-            id_prefix="t",
-            max_price=700.0,
-        )
 
     by_source_new = {
         "pinsoft": pinsoft_items,
@@ -695,7 +755,6 @@ def main() -> None:
                     for p in existing_products
                     if p.get("source") == "planeta-digital" and is_gaming_laptop(p)
                 ]
-            previous = normalize_fallback_items(previous, repo_root, original_prices)
             print(f"[FALLBACK] {source_key}: manteniendo {len(previous)} productos previos.")
             final_catalog.extend(previous)
 
