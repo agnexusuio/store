@@ -123,368 +123,16 @@ window.catalogProducts = [
   {
     "id": "pd1",
     "source": "planeta-digital",
-    "name": "HP PROBOOK ULTRA 7 255U 16GB RAM 512GB SSD 16\"",
-    "specs": "Arquitectura Intel Xe-LPG de nueva generación · Excelente rendimiento para productividad, edición ligera de fotografías y video · Compatible con múltiples monitores de alta resolución · Optimizada para bajo consumo energético · 16 pulgadas · Resolución WUXGA (1920 × 1200)",
-    "price": 100,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/LapHp_4G1iR_U5_1.webp?v=1783021796",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/LapHp_4G1iR_U5_1.webp?v=1783021796",
-    "url": "https://planetadigitalec.com/products/hp-probook-ultra-7-255u-16gb-ram-512gb-ssd-16",
-    "badge": "#1 más económico"
-  },
-  {
-    "id": "pd2",
-    "source": "planeta-digital",
-    "name": "LENOVO THINKPAD X13 GEN 5 ULTRA 7 16GB RAM 512GB 13,3\"",
-    "specs": "LENOVO THINKPAD X13 GEN 5 155U · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 100,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71VJGJVc6JL._AC_SX466.jpg?v=1758665450",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71VJGJVc6JL._AC_SX466.jpg?v=1758665450",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkpad-x13-gen-5-ultra-7-16gb-ram-512gb-13-3",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd3",
-    "source": "planeta-digital",
-    "name": "LENOVO THINKPAD T14 ULTRA 7 - 155U 16GB RAM 512GB SSD WINDOWS 11 PRO - 14",
-    "specs": "LENOVO THINKPAD T14GEN 5 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/7qbio276pu760nd02tvq98ug6crvry638758.avif?v=1768844853",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/7qbio276pu760nd02tvq98ug6crvry638758.avif?v=1768844853",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkpad-t14-ultra-7-155u-16gb-ram-512gb-ssd-windows-11-pro-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd4",
-    "source": "planeta-digital",
-    "name": "LENOVO THINKPAD E14 ULTRA 7 255H 16GB RAM 512GB SSD 14\"",
-    "specs": "Wi-Fi 6E · Bluetooth 5.3 · 2 × USB-C (Thunderbolt™ 4 / USB4 según configuración) · 2 × USB-A 3.2 Gen 1 · 1 × HDMI 2.1 · 1 × RJ-45 (Ethernet Gigabit)",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/0ba5b430-7793-4cd4-8271-193747eac975.webp?v=1784240998",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/0ba5b430-7793-4cd4-8271-193747eac975.webp?v=1784240998",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkpad-e14-ultra-7-255h-16gb-ram-512gb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd5",
-    "source": "planeta-digital",
-    "name": "LENOVO IDEAPAD 5 RYZEN AI 7 445W 16GB RAM 512GB SSD 16\"",
-    "specs": "6 núcleos / 12 hilos. · Frecuencia base de 2.0 GHz. · Frecuencia máxima de hasta 4.6 GHz. · 6 MB de caché L2 y 8 MB de caché L3. · Arquitectura AMD Zen 5 y Zen 5c. · Fabricado con tecnología de 4 nm.",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ideapad-5-2-in-1-16-amd-gallery-1_e1c532ba-c6bf-4b37-b6db-0d9f18665986.avif?v=1792788485",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ideapad-5-2-in-1-16-amd-gallery-1_e1c532ba-c6bf-4b37-b6db-0d9f18665986.avif?v=1792788485",
-    "url": "https://planetadigitalec.com/products/lenovo-ideapad-5-ryzen-ai-7-445w-16gb-ram-512gb-ssd-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd6",
-    "source": "planeta-digital",
-    "name": "LENOVO THINKBOOK ULTRA 7 16GB RAM 512GB SSD 14\"",
-    "specs": "12 núcleos / 14 hilos · Frecuencia máxima de hasta 5.2 GHz · 12 MB de caché Intel Smart Cache · Potencia base de 15 W · Potencia turbo máxima de hasta 57 W · Arquitectura Intel Core Ultra Serie 2",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/109vq5fdalv01w5jsu6vh35ncnk5jn890135.avif?v=1792615290",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/109vq5fdalv01w5jsu6vh35ncnk5jn890135.avif?v=1792615290",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkbook-ultra-7-16gb-ram-512gb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd7",
-    "source": "planeta-digital",
-    "name": "HP OMNIBOOK FLIP ULTRA 7 256V 16GB DE RAM 1TB SSD 14\"",
-    "specs": "8 núcleos / 8 hilos · Hasta 4.8 GHz · 12 MB de caché L3 · Intel AI Boost – 47 TOPS para funciones de IA · Integrada en placa · 8 GB de memoria gráfica compartida/dedicada según asignación del sistema",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/f1d4dab5-409a-4ad0-9fc6-c25c56febd9e.webp?v=1788892931",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/f1d4dab5-409a-4ad0-9fc6-c25c56febd9e.webp?v=1788892931",
-    "url": "https://planetadigitalec.com/products/hp-omnibook-flip-ultra-7-256v-16gb-de-ram-1tb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd8",
-    "source": "planeta-digital",
-    "name": "DELL PRO 14 PLUS ULTRA 5-200H 16GB RAM 512GB SSD TOUCH 14\"",
-    "specs": "DELL PRO 13 PLUS PB13250 · ESPECIFICACIONES TECNICAS · Portátil Concha Aluminio · Intel Core Ultra 5 235U Número de núcleos de procesador: 12 · 33,8 cm (13.3\") Full HD+ 1920 x 1200 Pixeles IPS Retroiluminación LED 16:10 · 16 GB DDR5-SDRAM",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/251629065960ee5199bb11d9afdfa2187d1bc21f_1768541_T7Y86_image2.jpg?v=1774123171",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/251629065960ee5199bb11d9afdfa2187d1bc21f_1768541_T7Y86_image2.jpg?v=1774123171",
-    "url": "https://planetadigitalec.com/products/dell-pro-13-plus-ultra-5-16gb-ram-512gb-ssd-touch-13-3-copia",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd9",
-    "source": "planeta-digital",
-    "name": "DELL 14 PLUS ULTRA 7 - 16GB RAM 1TB SSD TOUCH 14 \"",
-    "specs": "DELL 14 PLUS ULTRA 7 258v - DB04250 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71M7TvD9k3L._AC_SX466.jpg?v=1770831019",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71M7TvD9k3L._AC_SX466.jpg?v=1770831019",
-    "url": "https://planetadigitalec.com/products/dell-14-plus-ultra-7-32gb-ram-1tb-ssd-touch-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd10",
-    "source": "planeta-digital",
-    "name": "LENOVO IDEACENTRE RYZEN 5 8000 HS 16GB RAM 1TBSSD 27\"",
-    "specs": "LENOVO IDEACENTRE AIO · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71pl2PoeSUL._AC_SX466.jpg?v=1768934329",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71pl2PoeSUL._AC_SX466.jpg?v=1768934329",
-    "url": "https://planetadigitalec.com/products/lenovo-ideacentre-ryzen-5-8000-hs-16gb-ram-512gbssd-27",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd11",
-    "source": "planeta-digital",
-    "name": "LENOVO YOGA 7 ULTRA 7 - 256V 16GB RAM 1TB SSD X360 16\"",
-    "specs": "LENOVO YOGA 7I -16ILL10 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71xY44SohAL._AC_SX466.jpg?v=1773777461",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71xY44SohAL._AC_SX466.jpg?v=1773777461",
-    "url": "https://planetadigitalec.com/products/lenovo-yoga-7-ultra-7-256v-16gb-ram-1tb-ssd-x360-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd12",
-    "source": "planeta-digital",
-    "name": "ASUS ZENBOOK SNAPDRAGON XPLUS 16GB RAM 1TB SSD 14\"",
-    "specs": "ASUS ZENBOOK A14-UX3407QA SNAPDRAGON XPLUS - X1P42100 · ESPECIFICACIONES TECNICAS · Pantalla: 14\" 1920 x 1200 WUXGA 600 liendres Pantalla de bisel fino 100% DCI-P3 gama de colores · Gráficos: Gráficos Qualcomm Snapdragon X Plus Adreno · CPU: Qualcomm Snapdragon X Plus X1P-42-100 3.4 GHz con Turbo BoostSmart Cache 8 núcleos +10 hilos · Memoria: Actualizado 16 GB DDR5 SDRAM 8533 MHz",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/31Wn79U1jCL._AC.jpg?v=1772040003",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/31Wn79U1jCL._AC.jpg?v=1772040003",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-snapdragon-xplus-32gb-ram-1tb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd13",
-    "source": "planeta-digital",
-    "name": "ASUS ZENBOOK ULTRA 7 -155H 16GB RAM 512GB SSD OLED EVO 14\"",
-    "specs": "ULTRA 7 Q425M · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51okgnHrVkL._AC_SL1360.jpg?v=1734720828",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51okgnHrVkL._AC_SL1360.jpg?v=1734720828",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-ultra-7-155h-16gb-ram-1tb-ssd-oled-evo-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd14",
-    "source": "planeta-digital",
-    "name": "HP PAVILION ULTRA 7 32GB RAM 1TB SSD TOUCH 16\"",
-    "specs": "12 núcleos / 14 hilos. · Frecuencia máxima de hasta 4.8 GHz . · 12 MB de caché Intel Smart Cache. · Arquitectura Intel Core Ultra. · Excelente rendimiento para multitarea, ofimática avanzada, programación y aplicaciones profesionales. · Incorpora tecnología Intel AI Boost (NPU).",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61gbgbx1f8L._AC_SX466.jpg?v=1796422966",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61gbgbx1f8L._AC_SX466.jpg?v=1796422966",
-    "url": "https://planetadigitalec.com/products/hp-pavilion-ultra-7-32gb-ram-1tb-ssd-touch-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd15",
-    "source": "planeta-digital",
-    "name": "DELL LATITUDE 7450 ULTRA 7 32GB RAM 512GB SSD 14\"",
-    "specs": "12 núcleos / 14 hilos. · Frecuencia máxima de hasta 4.9 GHz. · 12 MB de caché Intel Smart Cache. · Arquitectura híbrida con núcleos de rendimiento y eficiencia. · Incorpora una NPU Intel AI Boost para acelerar determinadas tareas de inteligencia artificial. · Diseñado para ofrecer un buen equilibrio entre rendimiento y consumo energético.",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71kXNUFtqSL._AC_SX466.jpg?v=1792785273",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71kXNUFtqSL._AC_SX466.jpg?v=1792785273",
-    "url": "https://planetadigitalec.com/products/dell-latitude-7450-ultra-7-32gb-ram-512gb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd16",
-    "source": "planeta-digital",
-    "name": "ASUS VIVOBOOK FLIP ULTRA 7 16 GB RAM 1 TB SSD X360 14\"",
-    "specs": "ASUS VIVOBOOK FLIP ULTRA 7 TP3407SA · ESPECIFICACIONES TECNICAS · PROCESADOR: Intel Core Ultra 7 (IA 2.0v) MEMORIA RAM: 16GB MARCA: ASUS · PROCESADOR: Intel Core Ultra 7 (IA 2.0v) · MEMORIA RAM: 16GB · MARCA: ASUS",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/TP3407SA-DS74T-NY-1-3.png?v=1769275936",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/TP3407SA-DS74T-NY-1-3.png?v=1769275936",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-flip-ultra-7-16-gb-ram-1-tb-ssd-x360-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd17",
-    "source": "planeta-digital",
-    "name": "LENOVO SLIM 7 AURA ULTRA 7 258V 32GB RAM 1TB SSD TOUCH 14\"",
-    "specs": "8 núcleos y 8 hilos. · Arquitectura híbrida: 4 núcleos de rendimiento y 4 núcleos de bajo consumo. · Frecuencia máxima de hasta 4,8 GHz en los núcleos de rendimiento. · Frecuencia máxima de hasta 3,7 GHz en los núcleos de bajo consumo. · 12 MB de caché Intel Smart Cache. · Diseñado para ofrecer un equilibrio entre rendimiento y eficiencia energética.",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61vY0B9MBLL._AC_SX466.jpg?v=1793219189",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61vY0B9MBLL._AC_SX466.jpg?v=1793219189",
-    "url": "https://planetadigitalec.com/products/lenovo-slim-7-aura-ultra-7-258v-32gb-ram-1tb-ssd-touch-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd18",
-    "source": "planeta-digital",
-    "name": "ASUS VIVOBOOK S14 ULTRA 7 258V 32GB RAM 1TB SSD 14\"",
-    "specs": "Modelo: ASUS Vivobook S 14 S5406SA · Procesador: Intel® Core™ Ultra 7 258V · Generación: Intel Core Ultra, Serie 2 · Núcleos: 8 núcleos · Memoria RAM: 32 GB · Almacenamiento: 1 TB SSD",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/43167C05-932C-474B-89D3772521E264BA_sc7.avif?v=1787778299",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/43167C05-932C-474B-89D3772521E264BA_sc7.avif?v=1787778299",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-s14-ultra-7-258v-32gb-ram-1tb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd19",
-    "source": "planeta-digital",
-    "name": "LENOVO THINKPAD E16 GEN 2 ULTRA 7 16GB RAM 512gb SSD 16\"",
-    "specs": "Intel Core Ultra 7 155U · Intel Arc Graphics (integrado) · Memoria RAM: 16GB DDR5-5600 · Almacenamiento: 512Gb SSD PCIe Gen4 NVMe Opal 2.0 · Pantalla: 16″ WUXGA (1920×1200), IPS, 300nits, antirreflejo · Puertos: Thunderbolt 4/USB4, USB-C 20Gbps, 2× USB-A, HDMI 2.1, RJ-45, audio",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/thinkpad-e16-gen2-21ma005wlm-frontal-16-wuxga-ips-60hz-ultra7-155h-16gb-ddr5-1tb-pcie4-win11-pro-tb4-numerico.webp?v=1773180977",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/thinkpad-e16-gen2-21ma005wlm-frontal-16-wuxga-ips-60hz-ultra7-155h-16gb-ddr5-1tb-pcie4-win11-pro-tb4-numerico.webp?v=1773180977",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkpad-e16-gen-2-ultra-7-16gb-ram-1tb-ssd-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd20",
-    "source": "planeta-digital",
-    "name": "ASUS ZENBOOK I9-13VA 16GB RAM 1TB SSD TOUCH 14",
-    "specs": "ASUS ZENBOOK UX3402VA · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/611L-hmJdTL._AC_SX466.jpg?v=1749666588",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/611L-hmJdTL._AC_SX466.jpg?v=1749666588",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-i9-13va-16gb-ram-1tb-ssd-touch-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd21",
-    "source": "planeta-digital",
-    "name": "LENOVO IDEAPAD 5 2 EN 1 CORE ULTRA 7 255U 32GB RAM 1TB SSD 16\"",
-    "specs": "12 núcleos (2 P-Cores + 8 E-Cores + 2 LP E-Cores) · 14 hilos · Frecuencia base P-Core: 2.0 GHz · Hasta 5.2 GHz Turbo · 12 MB Intel Smart Cache · NPU Intel AI Boost de hasta 12 TOPS",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71G5q0c9aKL._AC_SX466.jpg?v=1790271155",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71G5q0c9aKL._AC_SX466.jpg?v=1790271155",
-    "url": "https://planetadigitalec.com/products/lenovo-ideapad-5-2-en-1-core-ultra-7-255u-32gb-ram-1tb-ssd",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd22",
-    "source": "planeta-digital",
-    "name": "ASUS ZENBOOK 14 RYZEN AI7 350W 32GB RAM 1TB SSD 14\"",
-    "specs": "8 núcleos / 16 hilos · Frecuencia base de 2.0 GHz · Frecuencia máxima de hasta 5.0 GHz · 24 MB de caché · Arquitectura AMD Zen 5 / Zen 5c · Procesador con inteligencia artificial integrada (NPU de hasta 50 TOPS )",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ASUS-Zenbook-14-inch-OLED-WUXGA-Touch-Windows-Laptop-AMD-Ryzen-AI7-32GB-RAM-1TB-SSD-Jade-Black_85116be3-1e71-4878-8086-2c9cb82.avif?v=1795284945",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ASUS-Zenbook-14-inch-OLED-WUXGA-Touch-Windows-Laptop-AMD-Ryzen-AI7-32GB-RAM-1TB-SSD-Jade-Black_85116be3-1e71-4878-8086-2c9cb82.avif?v=1795284945",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-14-ryzen-ai7-350w-32gb-ram-1tb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd23",
-    "source": "planeta-digital",
-    "name": "LENOVO THINKPAD E16 GEN 3 ULTRA 7 16GB RAM 512 GB SSD 16\"",
-    "specs": "Intel Core Ultra 7 255H · Intel Arc Graphics (integrado) · Memoria RAM: 16GB DDR5-5600 · Almacenamiento: 512Gb SSD PCIe Gen4 NVMe Opal 2.0 · Pantalla: 16″ WUXGA (1920×1200), IPS, 300nits, antirreflejo · Puertos: Thunderbolt 4/USB4, USB-C 20Gbps, 2× USB-A, HDMI 2.1, RJ-45, audio",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/thinkpad-e16-gen2-21ma005wlm-frontal-16-wuxga-ips-60hz-ultra7-155h-16gb-ddr5-1tb-pcie4-win11-pro-tb4-numerico.webp?v=1773180977",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/thinkpad-e16-gen2-21ma005wlm-frontal-16-wuxga-ips-60hz-ultra7-155h-16gb-ddr5-1tb-pcie4-win11-pro-tb4-numerico.webp?v=1773180977",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkpad-e16-gen-3-ultra-7-16gb-ram-512gb-ssd-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd24",
-    "source": "planeta-digital",
-    "name": "ASUS ZENBOOK ULTRA 9 285H 32GB RAM 1TB SSD 14\"",
-    "specs": "Wi-Fi 7 (802.11be) · Bluetooth 5.4 · 2 × Thunderbolt™ 4 (USB-C) · 1 × USB 3.2 Gen 1 Tipo-A · 1 × HDMI 2.1 · 1 × Jack combinado de audio 3.5 mm",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/41O7UUBjpcL._AC_SX466.jpg?v=1783200227",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/41O7UUBjpcL._AC_SX466.jpg?v=1783200227",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-ultra-9-285h-32gb-ram-1tb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd25",
-    "source": "planeta-digital",
-    "name": "LENOVO YOGA BOOK 9I 16GB RAM 512Gb SSD I7-13VA DOBLE PANTALLA OLED 13.3\"",
-    "specs": "La primera computadora portátil multimodo de pantalla completa del mundo · Dos impresionantes pantallas OLED PureSight de 13.3 ″ para un uso versátil · Desarrollado por procesadores Intel Core de 13ª generación y la plataforma Intel Evo · Teclado Bluetooth desmontable, lápiz óptico y soporte para folio incluidos · Modelo estadounidense. Garantía estadounidense. Modelo SSD de 512Gb ssd",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/KHGGK.jpg?v=1724112488",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/KHGGK.jpg?v=1724112488",
-    "url": "https://planetadigitalec.com/products/lenovo-yoga-book-9i-16gb-ram-16gb-ssd-i7-13va-doble-pantalla-oled-13-3",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd26",
-    "source": "planeta-digital",
-    "name": "ASUS ZENBOOK S16 AMD RYZEN AI 9 365W 24GB RAM 1TB SSD TOUCH 16",
-    "specs": "ASUS ZENBOOK UM5606WA · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61oltDX2ZeL._AC_SY355.jpg?v=1745953556",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61oltDX2ZeL._AC_SY355.jpg?v=1745953556",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-s16-amd-ryzen-ai-9-365w-24gb-ram-1tb-ssd-touch-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd27",
-    "source": "planeta-digital",
-    "name": "LENOVO YOGA BOOK ULTRA 7 16GB RAM 1TB SSD 13,3 \"",
-    "specs": "LENOVO YOGA BOOK 9 - 13IMU9 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/lenovo-yoga-book-9i-13imu9-2-in-1-copilot-core-83ff0000us-ny-hb-2.png?v=1765831991",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/lenovo-yoga-book-9i-13imu9-2-in-1-copilot-core-83ff0000us-ny-hb-2.png?v=1765831991",
-    "url": "https://planetadigitalec.com/products/lenovo-yoga-book-ultra-7-16gb-ram-1tb-ssd-13-3",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd28",
-    "source": "planeta-digital",
-    "name": "ASUS PRO ART RYZEN AI 9 - 1 TB SSD 32 GB GB RAM 14''",
-    "specs": "ASUS PRO ART PX13-HN7306 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 190,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tpEU3-8kL._AC_SX466.jpg?v=1760479333",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tpEU3-8kL._AC_SX466.jpg?v=1760479333",
-    "url": "https://planetadigitalec.com/products/asus-zenbook-pro-art-ryzen-ai-9-1-tb-ssd-32-gb-gb-ram-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd29",
-    "source": "planeta-digital",
-    "name": "LENOVO YOGA BOOK 9 ULTRA 7 255H 16GB RAM 1TB SSD 13,3\"",
-    "specs": "Marca: Intel · Procesador: Intel Core Ultra 5 225H · Generación: Intel Core Ultra Serie 2 — Arrow Lake · Núcleos: 14 núcleos 4 Performance Cores 8 Efficient Cores 2 Low Power Efficient Cores · 4 Performance Cores · 8 Efficient Cores",
-    "price": 190,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/6ba7dc71-07dc-4f84-947f-14027e0d00ff.webp?v=1787774422",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/6ba7dc71-07dc-4f84-947f-14027e0d00ff.webp?v=1787774422",
-    "url": "https://planetadigitalec.com/products/lenovo-yoga-book-9-ultra-7-255h-16gb-ram-1tb-ssd-13-3",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd30",
-    "source": "planeta-digital",
-    "name": "MSI VECTOR RYZEN 9 8940 HX , 16 GB RAM, 1 TB SSD, NVIDIA 5070 TI 16\"",
-    "specs": "MSI VECTOR RYZEN 9 8940 HX A8XWHG · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71utwk8egkL._AC_SX466.jpg?v=1770826783",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71utwk8egkL._AC_SX466.jpg?v=1770826783",
-    "url": "https://planetadigitalec.com/products/msi-vector-ryzen-9-8940-hx-32-gb-ram-1-tb-ssd-nvidia-5070-ti-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd31",
-    "source": "planeta-digital",
-    "name": "MSI VECTOR ULTRA 7, 16 GB RAM, 1 TB SSD, NVIDIA 5070 TI 12GB, 15,6\"",
-    "specs": "MSI VECTOR ULTRA 7 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71yLESsmgmL._AC_SX466.jpg?v=1765050655",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71yLESsmgmL._AC_SX466.jpg?v=1765050655",
-    "url": "https://planetadigitalec.com/products/msi-vector-ultra-7-32-gb-ram-1-tb-ssd-nvidia-5070-ti-8gb-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd32",
-    "source": "planeta-digital",
-    "name": "MSI VECTOR RYZEN 9 8940 HX , 32GB RAM, 1 TB SSD, NVIDIA 5070 TI 16\"",
-    "specs": "MSI VECTOR RYZEN 9 8940 HX A8XWHG · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 270,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71utwk8egkL._AC_SX466.jpg?v=1770826783",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71utwk8egkL._AC_SX466.jpg?v=1770826783",
-    "url": "https://planetadigitalec.com/products/msi-vector-ryzen-9-8940-hx-32-gb-ram-1-tb-ssd-nvidia-5070-ti-17",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd33",
-    "source": "planeta-digital",
     "name": "HP 14 N150 4GB RAM 128GB SSD 14\"",
     "specs": "Modelo: HP 14-EP2011WM · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
     "price": 290,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/D_NQ_NP_705083-MLA87064978485_072025-O.webp?v=1790020963",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/D_NQ_NP_705083-MLA87064978485_072025-O.webp?v=1790020963",
     "url": "https://planetadigitalec.com/products/hp-14-n150-4gb-ram-128gb-ssd-14",
-    "badge": "Precio bajo"
+    "badge": "#1 más económico"
   },
   {
-    "id": "pd34",
+    "id": "pd2",
     "source": "planeta-digital",
     "name": "HP 15 INTEL 200 4GB RAM 128GB SSD 15,6\"",
     "specs": "Modelo: HP 15-FD0084WM / HP 15-FD008WM · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -495,7 +143,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd35",
+    "id": "pd3",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK FLIP I3-12VA 8GB RAM 256GB SSD WINDOWS 11 - 14\" LEER",
     "specs": "ASUS VIVOBOOK FLIP TP3402Z · PANTALLA TRIZADA PERO FUNCIONA CORRECTAMENTE TODO GARANTIA 1 MES · ESPECIFICACIONES TECNICAS:",
@@ -506,7 +154,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd36",
+    "id": "pd4",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 3530 I3-13VA 8GB RAM 512GB SSD 15.6\"",
     "specs": "DELL INSPIRON 3530 1305U · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -517,7 +165,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd37",
+    "id": "pd5",
     "source": "planeta-digital",
     "name": "ACER ASPIRE I3 N305 - 8GB RAM 256GB SSD TOUCH WINDOWS 11 - 14",
     "specs": "ACER ASPIRE I3 N305 SPIN - A3SP14-31PT · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -528,7 +176,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd38",
+    "id": "pd6",
     "source": "planeta-digital",
     "name": "ACER SPIN I3-12VA 8GB RAM 256GB SSD TOUCH WINDOWS 11 - 14",
     "specs": "SP314-55 / 1215U · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en de Quito , sector la republica salvador atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm.",
@@ -539,7 +187,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd39",
+    "id": "pd7",
     "source": "planeta-digital",
     "name": "HP 15 I3-N305 8GB RAM 256 GB SSD 15\"",
     "specs": "Intel Core I3-N305 Ram 12Gb Física Disco SSD 512Gb HDD 14″ (1366 x 768) Windows 11 · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos.",
@@ -550,7 +198,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd40",
+    "id": "pd8",
     "source": "planeta-digital",
     "name": "Estación de energía ECOFLOW RIVER PRO 700WH",
     "specs": "Capacidad: 720 Wh (700 Wh nominales). · Potencia de salida: 600 W (1200 W con X-Boost). · Batería: Iones de litio (NCM). · Salida AC: 2 tomas de corriente de 120 V. · Puertos USB: 3 USB-A y 1 USB-C de 100 W. · Salida DC: 12 V para dispositivos compatibles.",
@@ -561,7 +209,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd41",
+    "id": "pd9",
     "source": "planeta-digital",
     "name": "DELL CORE 3 100U 8GB RAM 512GB SSD 15,6\"",
     "specs": "Frecuencia base: 1.20 GHz · Frecuencia Turbo: hasta 3.40 GHz · Caché Intel Smart Cache: 4 MB · Arquitectura de 64 bits · Fabricación de 14 nm · Bajo consumo energético (TDP de 15 W)",
@@ -572,7 +220,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd42",
+    "id": "pd10",
     "source": "planeta-digital",
     "name": "HP 15 I3-13VA 256GB SSD 8GB RAM 15,6\"",
     "specs": "HP 15 - FD0239WM · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i3-13VA (eficiente y confiable, ideal para uso diario, estudio y oficina) · Núcleos / Hilos: 8 núcleos / 8 hilos (optimizado para bajo consumo y multitarea ligera) · Memoria RAM: 8 GB DDR4 (rendimiento fluido para navegación, ofimática y multitarea básica) · Almacenamiento: 256 GB SSD PCIe® NVMe (arranque rápido y buena capacidad para uso diario) (puede variar según versión, base hasta 512GB)",
@@ -583,7 +231,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd43",
+    "id": "pd11",
     "source": "planeta-digital",
     "name": "HP Pavilion 16'', AMD Ryzen 5-8540U AI, 8GB RAM, 512GB SSD",
     "specs": "Portátil HP Pavilion de 16\" con pantalla IPS micro-borde, anti-reflejo · Windows 11 Home, procesador AMD Ryzen 5 8540U, gráficos AMD Radeon · 8 GB LPDDR5 RAM, 512 GB PCIe Gen4 NVMe M.2 unidad de estado sólido · Tarjeta inalámbrica Wi-Fi 6 y Bluetooth 5.3 · Cámara IR FHD con obturador, tecla de silencio del micrófono · Windows Clave del copiloto: La ayuda siempre está a mano. Obtenga acceso rápido a la asistencia de IA con la tecla Copiloto.",
@@ -594,7 +242,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd44",
+    "id": "pd12",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK I7-13VA 16GB RAM 512GB SSD WINDOWS 11 - OLED 14X\" DAÑADA",
     "specs": "ASUS ZENBOOK 14-UX3404V OLED · LAPTOP NUEVA SIN CAJA SE REINICIA O SE APAGA EN CUALQUIER MOMENTO - NO TIENE GARANTIA · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! ¡ENVIAMOS RAPIDO Y SEGURO! TENEMOS MAS LAPTOPS",
@@ -605,7 +253,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd45",
+    "id": "pd13",
     "source": "planeta-digital",
     "name": "HP CORE 3 100U 8GB RAM 256GB SSD 15,6\"",
     "specs": "6 núcleos (2 de rendimiento + 4 de eficiencia). · 8 hilos de procesamiento. · Frecuencia máxima de hasta 4.7 GHz . · 10 MB de caché Intel Smart Cache. · Arquitectura híbrida para un buen equilibrio entre rendimiento y eficiencia energética. · 8 GB RAM",
@@ -616,7 +264,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd46",
+    "id": "pd14",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD SLIM 3 RYZEN 5 7520U 8GB RAM 512GB SSD 16\"",
     "specs": "Gráficos integrados basados en arquitectura RDNA 2 · Adecuada para multimedia, ofimática y diseño ligero · Compatible con reproducción de video en alta resolución · Soporte para múltiples monitores externos · 15.6 pulgadas · Pantalla táctil (Touchscreen)",
@@ -627,7 +275,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd47",
+    "id": "pd15",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK 5 RYZEN 5 8540 U - 8 GB RAM 512Gb SSD 16\"",
     "specs": "HP OMNIBOOK 5BC1052WM · ESPECIFICACIONES TECNICAS · sistema operativo Idioma único de Windows 11 Home · Familia del procesador Procesador AMD Ryzen™ 5 · Procesador AMD Ryzen™ 5 8540U (velocidad de aumento máxima de hasta 4,9 GHz, 16 MB de caché L3, 6 núcleos y 12 subprocesos) 1 2 · conjunto de chips SoC integrado AMD",
@@ -638,7 +286,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd48",
+    "id": "pd16",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I5 - 13VA 8GB Ram 512GB, 15.6 \"",
     "specs": "ASUS VIVOBOOK · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -649,7 +297,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd49",
+    "id": "pd17",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 15 3530, RYZEN 5-7520U, 8GB RAM, 512GB SSD, 15.6\" PULGADAS",
     "specs": "DELL INSPIRON 15 3530 · Procesador: AMD Ryzen 5 7520U Hasta 4.3Ghz · Memoria RAM: 8GB RAM DDR4 · Disco: 512GB SSD · Tarjeta de video integrada: Gráficos AMD Radeon · Sistema operativo: Windows 11 home",
@@ -660,7 +308,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd50",
+    "id": "pd18",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I5-13VA 12GB 256B, 14\".",
     "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA · AV. CHECOSLOVAQUIA Y SUIZA EDIFICIO SALOME PLANTA BAJA, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10:00 AM A 5:30 PM. · AV. REPUBLICA SALVADOR EDIFICIO DYGOIL DE QUITO, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 9:30 AM A 6:30 PM.",
@@ -671,7 +319,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd51",
+    "id": "pd19",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5-7520U 12GB RAM 512GB SSD 15.6''",
     "specs": "VIVOBOOK GO - E1504FA - 7520U · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -682,7 +330,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd52",
+    "id": "pd20",
     "source": "planeta-digital",
     "name": "HP I5-13VA 8GB RAM 512GB SSD 11 15,6\"",
     "specs": "HP I5 FD000 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -693,7 +341,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd53",
+    "id": "pd21",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5 40 8GB RAM 512GB SSD 15,6\"",
     "specs": "4 núcleos / 8 hilos. · Frecuencia máxima de hasta 4.3 GHz. · Arquitectura AMD Zen 2. · 6 MB de caché total. · Gráficos integrados AMD Radeon 610M. · Excelente para ofimática, navegación, clases virtuales y multitarea diaria.",
@@ -704,7 +352,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd54",
+    "id": "pd22",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK FLIP RYZEN 5 AI 220W 8GB RAM 512GB SSD 16\"",
     "specs": "HP OMNIBOOK FLIP 16 be0003dx · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -715,7 +363,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd55",
+    "id": "pd23",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK CORE 5 8 GB RAM 512GB SSD 14\"",
     "specs": "- Modelo: Intel Core 5 120U. · ESPECIFICACIONES TECNICAS · Especificaciones de pantalla de la familia X1404; pueden variar según la variante regional. · Especificaciones técnicas｜Portátiles para el hogar｜ASUS EE.UU. +1 · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO!",
@@ -726,7 +374,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd56",
+    "id": "pd24",
     "source": "planeta-digital",
     "name": "MACBOOK AIR M1 8GB RAM 256GB SSD SPACE GRAY 13.3",
     "specs": "MACBOOK AIR M1 8GB 256GB · ESPECIFICACIONES TECNICAS:",
@@ -737,7 +385,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd57",
+    "id": "pd25",
     "source": "planeta-digital",
     "name": "MACBOOK AIR M1 8GB RAM 256GB SSD 13.3 \"",
     "specs": "MACBOOK AIR M1 - A2337 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -748,7 +396,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd58",
+    "id": "pd26",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK CORE 5 120U 16GB RAM 512GB SSD 17\"",
     "specs": "Frecuencia base optimizada para bajo consumo. · Frecuencia Turbo de hasta 5.0 GHz . · 12 MB Intel Smart Cache . · Arquitectura híbrida Intel. · Tecnología Intel Thread Director para una mejor distribución de tareas. · Bajo consumo energético (15 W), ofreciendo mayor duración de batería.",
@@ -759,7 +407,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd59",
+    "id": "pd27",
     "source": "planeta-digital",
     "name": "Lenovo ideapad Flex, Ultra 5 225U 8GB, 512GB, 2-1, Tactil 14Pulg",
     "specs": "Lenovo IdeaPad 5 14″ 14IAL10 · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA · AV. CHECOSLOVAQUIA Y SUIZA EDIFICIO SALOME PLANTA BAJA, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10:00 AM A 5:30 PM. TEL 0939137252",
@@ -770,7 +418,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd60",
+    "id": "pd28",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD SLIM 3X SNAPDRAGON 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos · Frecuencia máxima: 3.0 GHz · Caché: 30 MB · Arquitectura ARM · NPU Qualcomm Hexagon de hasta 45 TOPS para funciones de Inteligencia Artificial · Plataforma Copilot+ PC",
@@ -781,7 +429,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd61",
+    "id": "pd29",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5 40 16 GB RAM 512GB SSD 15,6\"",
     "specs": "4 núcleos / 8 hilos. · Frecuencia máxima de hasta 4.3 GHz. · Arquitectura AMD Zen 2. · 6 MB de caché total. · Gráficos integrados AMD Radeon 610M. · Excelente para ofimática, navegación, clases virtuales y multitarea diaria.",
@@ -792,7 +440,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd62",
+    "id": "pd30",
     "source": "planeta-digital",
     "name": "ACER ASPIRE I5 13VA 8GB RAM 512GB SSD X360 15,6\"",
     "specs": "Intel Core i5-1335U · 13ª generación · 10 núcleos / 12 hilos · 2 núcleos de rendimiento + 8 de eficiencia · Frecuencia base: 1.30 GHz · Hasta 4.60 GHz Turbo",
@@ -803,7 +451,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd63",
+    "id": "pd31",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK I7-13VA 12GB RAM 512GB SSD 14\"",
     "specs": "ASUS VIVOBOOK X1404VA · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -814,7 +462,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd64",
+    "id": "pd32",
     "source": "planeta-digital",
     "name": "HP OmniBook 3, Ryzen 5 40, 16GB, 256GB, 16 Pulg",
     "specs": "2 x USB Type-C (10Gbps, Power Delivery 3.1, DisplayPort 1.4, HP Sleep and Charge) · 2 x USB Type-A (5Gbps) · 1 x HDMI 2.1 · 1 x Conector combinado auriculares/micrófono 3.5 mm",
@@ -825,7 +473,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd65",
+    "id": "pd33",
     "source": "planeta-digital",
     "name": "NINTENDO SWITCH 2 256GB",
     "specs": "Pantalla: LCD táctil de 7 .9 pulgadas con resolución de 1920×1080, HDR10 y tasa de refresco variable de hasta 120 Hz . · Procesador: medida fabricado por NVIDIA · Memoria RAM: 12 GB LPDDR5X . · Almacenamiento: 256 GB UFS interno, expandible hasta 2 TB con microSD Express. · Rendimiento de Batería: Batería de 5220 mAh, ofreciendo 2 a 6.5 horas de juego . · Salida de Video (TV): Hasta 4K a 60 fps o 1080p/1440p a 120 fps con HDR10.",
@@ -836,7 +484,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd66",
+    "id": "pd34",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3540, I5-13va, 16GB, 512GB, 15.6Pulg",
     "specs": "Especificaciones técnicas · Procesador: Intel Ci5-1355U 1.7Ghz hasta 5.0Ghz. · Memoria RAM: 16GB DDR5-4800 · Disco: 512B PCIe Gen 4.0 · Tarjeta de video: Tarjeta gráfica Intel® Iris® Xe o UHD integrada para procesador · Sistema operativo: WINDOWS 11 HOME",
@@ -847,7 +495,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd67",
+    "id": "pd35",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8GB RAM 512GB SSD TOUCH 14",
     "specs": "14AHP9-8640HS · ESPECIFICACIONES TECNICAS: · Tamaño del área de visualización de la pantalla con pie ‎14 pulgadas",
@@ -858,7 +506,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd68",
+    "id": "pd36",
     "source": "planeta-digital",
     "name": "LENOVO IDEPAD SLIM 3 RYZEN 5 16GB RAM 512 GB SSD 15,6\"",
     "specs": "Wi-Fi 6 (802.11ax) · Bluetooth 5.1 o superior · 1 × USB-C 3.2 Gen 1 (datos, carga y DisplayPort según versión) · 2 × USB-A 3.2 Gen 1 · 1 × HDMI 1.4b · 1 × Entrada combinada para audífonos y micrófono (3.5 mm)",
@@ -869,7 +517,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd69",
+    "id": "pd37",
     "source": "planeta-digital",
     "name": "DELL INSPIRON 15 3535, RYZEN 7-7730U, 16GB RAM, 512GB SSD, TACTIL 15.6\" PULGADAS",
     "specs": "DELL INSPIRON 15 3535 · Procesador: AMD Ryzen 7 7730U · Memoria RAM: 16GB RAM DDR4 · Disco: 512GB SSD · Tarjeta de video integrada: Gráficos AMD Radeon · Sistema operativo: Windows 11 home",
@@ -880,7 +528,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd70",
+    "id": "pd38",
     "source": "planeta-digital",
     "name": "Asus Vivobook Core 5-14va (>i7-13va) 12GB, 512GB, 15.6Pulg",
     "specs": "Asus vivobook X1504VAP · Procesador: Intel® Core™ 5 120U 1,4 GHz (caché de 12 MB, hasta 5,0 GHz, 10 núcleos, 12 subprocesos) · RAM: 12GB DDR4 · DISCO: 512GB SSD M.2 · PUERTOS: 1x USB 2.0 Tipo A 1x USB 3.2 Gen 1 Tipo C 2x USB 3.2 Gen 1 Type-A 1x HDMI 1.4 1x 3.5mm Combo Audio Jack 1x entrada CC · ¡SOMOS TIENDA FISICA!",
@@ -891,7 +539,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd71",
+    "id": "pd39",
     "source": "planeta-digital",
     "name": "LENOVO THINKBOOK CORE 5 16GB RAM 512GB SSD 15,6\"",
     "specs": "8 núcleos / 12 hilos. · 4 núcleos de alto rendimiento (P-Cores). · 4 núcleos de eficiencia (E-Cores). · Frecuencia máxima de hasta 4.8 GHz en núcleos de rendimiento. · Frecuencia máxima de hasta 3.6 GHz en núcleos de eficiencia. · 12 MB de caché Intel® Smart Cache.",
@@ -902,7 +550,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd72",
+    "id": "pd40",
     "source": "planeta-digital",
     "name": "DELL PRO 16 RYZEN 5 220 16GB RAM 512GB SS 16\"",
     "specs": "2× USB-C Thunderbolt™ 4.0 con Power Delivery y DisplayPort™ · 2× USB-A 3.2 Gen 1 · 1× HDMI 2.1 · 1× RJ45 Ethernet Gigabit · 1× entrada combinada para audífonos/micrófono · 1× puerto de alimentación de 4.5 mm",
@@ -913,7 +561,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd73",
+    "id": "pd41",
     "source": "planeta-digital",
     "name": "HP PROBOOK 440 ULTRA 5 16GB RAM 512GB SSD WINDOWS 11 - 14 \"",
     "specs": "HP PROBOOK 440 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -924,7 +572,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd74",
+    "id": "pd42",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK 5 FLIP 14, CORE 5-120U, 8GB, 512GB 14 \"",
     "specs": "Brand: HP · Model: OmniBook 5 Flip · Form Factor: 2-in-1 Convertible · Operating System: Windows 11 Pro · Display Size: 14 inch · Resolution: FHD+ (1920 x 1200p)",
@@ -935,7 +583,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd75",
+    "id": "pd43",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK S16 i5-13va 8 GB RAM 512GB SSD FLIP 16'' táctil WUXGA",
     "specs": "ASUS VIVOBOOK S16 FLIP X360 · ESPECIFICACIONES TECNICAS: · Procesador: Intel® Core™ i5-1335U · Processor 1.3 GHz (12MB Cache, up to 4.6 GHz, 10 cores, 12 Threads) · Tarjeta de video: Intel® HD Graphics · Ram: 8 GB DDR4",
@@ -946,7 +594,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd76",
+    "id": "pd44",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK RYZEN AI 5 330W 16GB RAM 512 GB SSD TOUCH 15.6\"",
     "specs": "Arquitectura Zen 5 · 6 núcleos / 12 hilos · Procesador con NPU para funciones de IA · Ideal para productividad, multitarea, programación y uso profesional · 16 GB RAM · Ideal para multitarea y aplicaciones de productividad",
@@ -957,7 +605,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd77",
+    "id": "pd45",
     "source": "planeta-digital",
     "name": "DELL 14 RYZEN Al5 330W 16GB RAM 512GB SSD 14\"",
     "specs": "CPU · AMD Ryzen AI 5 330 · GPU · AMD Radeon 820M · Pantalla · 14.0”, WQXGA (2560 x 1600), 120 Hz, IPS",
@@ -968,7 +616,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd78",
+    "id": "pd46",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK 16 SNAPDRAGON 16GB RAM 1TB SSD 16\"",
     "specs": "Procesador: Qualcomm Snapdragon X · Velocidad: Hasta 4 GHz · Núcleos: 8 · Modelo CPU: Purwa · Frecuencia máxima: 2.97 GHz · RAM instalada: 16 GB",
@@ -979,7 +627,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd79",
+    "id": "pd47",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
     "specs": "LENOVO YOGA 7 RYZEN 5 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -990,7 +638,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd80",
+    "id": "pd48",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 3340 I7-13VA 16GB RAM 512GB SSD WINDOWS 11- 13.3\"",
     "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO LOCAL QUITO SECTOR REPUBLICA SALVADOR EDIFICIO DYGOIL DE QUITO, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10 AM A 6 PM. · Nuestro local está ubicado LOCAL QUITO SECTOR REPUBLICA SALVADOR EDIFICIO DYGOIL de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos.",
@@ -1001,7 +649,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd81",
+    "id": "pd49",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK ULTRA 5 8GB RAM 512GB SSD OLED TOUCH 14\"",
     "specs": "UX3405MA-125H · ESPECIFICACIONES TECNICAS:",
@@ -1012,7 +660,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd82",
+    "id": "pd50",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5340 I7-13VA 16 GB RAM 512GB SSD 13,3''",
     "specs": "DELL LATITUDE 5340 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -1023,7 +671,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd83",
+    "id": "pd51",
     "source": "planeta-digital",
     "name": "HP ENVY RYZEN 5-8000HS 16GB RAM 512GB SSD X360 14",
     "specs": "HP ENVY X360 14 - FA0013DX · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -1034,7 +682,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd84",
+    "id": "pd52",
     "source": "planeta-digital",
     "name": "DELL LATITUDE 5550 ULTRA 5-13U 16GB RAM 512GB SSD EMPRESARIAL 15.6",
     "specs": "DELL LATITUDE 5550 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -1045,7 +693,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd85",
+    "id": "pd53",
     "source": "planeta-digital",
     "name": "HP CORE 7-150u, 16 GB RAM, 512GB SSD, WINDOWS 11, TOUCH 15.6PULG",
     "specs": "Procesador: Intel Core 7 150U (10 núcleos / 12 hilos / hasta 5.40 GHz / 12 MB caché). · RAM: 16 GB DDR5 5600 MHz. · Disco: 512 GB SSD NVMe M.2. · Tarjeta de video integrada: Intel Graphics. · Sistema operativo: Windows 11 Home. · Pantalla: 15.6\" Full HD (1920 × 1080) IPS Táctil, 60 Hz.",
@@ -1056,7 +704,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd86",
+    "id": "pd54",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5 16GB RAM 512GB SSD 15,6\"",
     "specs": "Base: 2.8 GHz · Turbo: Hasta 4.3 GHz · 15.6 pulgadas · Resolución Full HD (1920 × 1080) · Panel antirreflejo (Anti-Glare) · Relación de aspecto 16:9",
@@ -1067,7 +715,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd87",
+    "id": "pd55",
     "source": "planeta-digital",
     "name": "HP ENVY ULTRA 5 8GB RAM DDR5 512GB SSD TOUCH X360 16",
     "specs": "HP ENVY ULTRA 5 AC0013DX · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -1078,7 +726,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd88",
+    "id": "pd56",
     "source": "planeta-digital",
     "name": "HP 15 FD ULTRA 5 225U 16GB RAM 512GB SSD 15,6\"",
     "specs": "Arquitectura gráfica moderna integrada en los procesadores Intel Core Ultra · Compatible con creación de contenido, edición multimedia y diseño ligero · Soporte para múltiples pantallas externas · Aceleración por IA para aplicaciones compatibles · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
@@ -1089,7 +737,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd89",
+    "id": "pd57",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD 5 CORE 5 - 120U 16GB RAM 512 GB SSD TOUCH X360 16",
     "specs": "LENOVO IDEAPAD 5 CORE 5 - 120U · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
@@ -1100,7 +748,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd90",
+    "id": "pd58",
     "source": "planeta-digital",
     "name": "LENOVO IDEAPAD 5 2 EN 1 RYZEN 5 8645HS 16GB RAM 512GB SSD 16\"",
     "specs": "6 núcleos / 12 hilos. · Frecuencia base de 4.3 GHz. · Frecuencia máxima de hasta 5.0 GHz . · 22 MB de caché total. · Arquitectura Zen 4. · Tecnología de fabricación de 4 nm.",
@@ -1111,7 +759,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd91",
+    "id": "pd59",
     "source": "planeta-digital",
     "name": "HP 15 FD ULTRA 5 125H 16GB RAM 512Gb SSD 15,6\"",
     "specs": "Arquitectura gráfica moderna integrada en los procesadores Intel Core Ultra · Compatible con creación de contenido, edición multimedia y diseño ligero · Soporte para múltiples pantallas externas · Aceleración por IA para aplicaciones compatibles · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
@@ -1122,7 +770,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd92",
+    "id": "pd60",
     "source": "planeta-digital",
     "name": "LENOVO IDEPAD SLIM 5 CORE 7-15U 16GB RAM 512GBSSD 16",
     "specs": "LENOVO IDEPAD SLIM 5 -16IRU9 - 150U · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -1133,7 +781,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd93",
+    "id": "pd61",
     "source": "planeta-digital",
     "name": "HP CORE I7 - 13VA, 12 GB RAM, 512GB SSD, WINDOWS 11, TOUCH 15.6PULG",
     "specs": "Especificaciones técnicas · Procesador: Procesador Intel Core i7-1355U de 3,70 GHz (hasta 5,0 GHz) · Memoria RAM: 12GB RAM · Disco: 512GB SSD · Tarjeta de video integrada: Gráficos Intel Iris Xe · Sistema operativo: Windows 11 home",
@@ -1144,7 +792,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd94",
+    "id": "pd62",
     "source": "planeta-digital",
     "name": "ASUS ZENBOOK I5-13VA 8GB RAM 512GB SSD OLED 14\"",
     "specs": "ASUS ZENBOOK 14X OLED Q410V · ESPECIFICACIONES TECNICAS:",
@@ -1155,7 +803,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd95",
+    "id": "pd63",
     "source": "planeta-digital",
     "name": "DELL 16 CORE 5- 16GB RAM 512 GB SSD TOUCH 16 \"",
     "specs": "Intel Core 5-120U · Gráficos: Intel Iris Xe integrados · Memoria RAM: 16GB DDR5-5200 (2 slots, hasta 64GB) · Almacenamiento: 512GB SSD M.2 PCIe 4.0 · Pantalla: 16″ FHD+ IPS 300nits antirreflejo · Puertos: 1×USB-C 3.2 Gen2, 1×Thunderbolt 4, 2×USB-A 3.2 Gen1, HDMI 2.1, RJ-45, combo audio",
@@ -1166,953 +814,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd96",
-    "source": "planeta-gamer",
-    "name": "LENOVO LOQ GAMING, RYZEN 5-7235HS, NVIDIA 4050 , 12GB RAM, 512GB SSD 15,6 \"",
-    "specs": "Marca: Lenovo · Serie y modelo: LOQ 83JC00GKUS · Color: Gris · Tipo: Laptop Gaming · Marca: AMD · Línea: Ryzen 5",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
-    "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-ryzen-5-7235hs-nvidia-4050-16gb-ram-512gb-ssd-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd97",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS GAMING, 16GB RAM, 512GB SSD, Intel Core i5-13420H RTX 4050, T.Video 6GB",
-    "specs": "HP VICTUS 15-0032DX · Especificaciones técnicas · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm.",
-    "price": 110,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81T5GijquOL._AC_SX466.jpg?v=1738350210",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81T5GijquOL._AC_SX466.jpg?v=1738350210",
-    "url": "https://planetadigitalec.com/products/hp-victus-gaming-16gb-ram-512gb-ssd-intel-core-i5-13420h-rtx-4050-t-video-6gb",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd98",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS RYZEN 5 8645HS, 16GB RAM, 512GB SSD, VIDEO RTX 4050 6GB 15.6''",
-    "specs": "15-FB2082WM · ESPECIFICACIONES TECNICAS :",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XtjSj8REL._AC_SX679.jpg?v=1716931826",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XtjSj8REL._AC_SX679.jpg?v=1716931826",
-    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-5-8645hs-16gb-ram-512gb-ssd-video-rtx-4050-6gb-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd99",
-    "source": "planeta-gamer",
-    "name": "Acer Nitro V15, I7-13th, Nvidia 4050 6GB, 16GB, 512GB SSD, 15.6Pulg",
-    "specs": "Acer Nitro ANV15-51-789J Especificaciones tecnicas: · Pantalla: 15.6\" IPS (1920 x 1080p) · Procesador: Intel Core i7-13620H (hasta 4.90 GHz, 10 cores) · Memoria RAM: 16 GB DDR5 · Memoria de almacenamiento: 512G B SSD PCIe NVMe M.2 (2X256GB) · Gráficos: NVIDIA GeForce RTX 4050 8 GB GDDR6",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_2_960x_4a19f5a0-70d7-449a-a34f-e02f7eb4fa05.webp?v=1740593882",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_2_960x_4a19f5a0-70d7-449a-a34f-e02f7eb4fa05.webp?v=1740593882",
-    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i7-13th-nvidia-4050-8gb-16gb-512gb-ssd-15-6pulg",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd100",
-    "source": "planeta-gamer",
-    "name": "DELL PRO 14 PLUS ULTRA 7 265U 32GB RAM 512GB SSD 14\"",
-    "specs": "Basada en arquitectura Intel Xe-LPG · Compatible con DirectX 12 Ultimate · Aceleración por IA integrada · Ideal para edición de fotografías, diseño gráfico, multimedia y gaming ligero · Soporta múltiples monitores de alta resolución · Acelera funciones de inteligencia artificial",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/31PtZDgX2CL._AC_SX466.jpg?v=1782936936",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/31PtZDgX2CL._AC_SX466.jpg?v=1782936936",
-    "url": "https://planetadigitalec.com/products/dell-pro-14-plus-ultra-7-265u-32gb-ram-513gb-ssd-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd101",
-    "source": "planeta-gamer",
-    "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4050 6GB, 15,6pulg",
-    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
-    "url": "https://planetadigitalec.com/products/msi-cyborg-i7-13va-32gb-ram-512gb-ssd-nvidia-4050-6gb-15-6pulg",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd102",
-    "source": "planeta-gamer",
-    "name": "Lenovo LOQ Gaming, Ryzen 7-7840HS, Nvidia 4050 6GB, 16GB Ram, 512GB",
-    "specs": "USB-C 3.2 Gen 2 (10Gbps, DisplayPort™ 1.4, 140W power delivery) · Headphone / mic combo · USB-A 2.0 · Ethernet (RJ45) · 2x USB-A 3.2 Gen 2 (10Gbps) · HDMI 2.1",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/Laptop-Lenovo-Loq-15aph8-82xt001nus-008345-3_png_73826b94-d732-4d18-9f9a-a49e621dd8fa.webp?v=1730231304",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/Laptop-Lenovo-Loq-15aph8-82xt001nus-008345-3_png_73826b94-d732-4d18-9f9a-a49e621dd8fa.webp?v=1730231304",
-    "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-laptop-ryzen-7-7840hs-nvidia-4050-8gb-16gb-ram-512gb",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd103",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS RYZEN 7 7445 HS 16GB RAM 512GB SSD RTX 4050 15,6 \"",
-    "specs": "HP VICTUS 15FB3093DX · ESPECIFICACIONES TECNICAS · Procesador: AMD Ryzen™ 7 7445HS (alto rendimiento, ideal para gaming, edición y multitarea exigente) · Núcleos / Hilos: 8 núcleos / 16 hilos · Memoria RAM: 16 GB DDR5 SODIMM SDRAM (alta velocidad para juegos, productividad y creación de contenido) · Almacenamiento: 512 GB SSD NVMe PCIe® (arranque rápido y tiempos de carga reducidos)",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-3.jpg?v=1780771116",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-3.jpg?v=1780771116",
-    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-7-7445-hs-16gb-ram-512gb-ssd-rtx-4050-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd104",
-    "source": "planeta-gamer",
-    "name": "MSI KATANA 15 I7 13VA 512GB SSD 16GB RAM , RTX 4050 15,6''",
-    "specs": "Katana 15-B13Vfk · Especificaciones técnicas · Procesador: Intel Core i7-13620H (Frecuencia hasta 4.60 GHz, 24MB de caché, 10 núcleos, 16 hilos). · Memoria RAM: 16 GB DDR4 · Disco: 512 GB SSD M.2 · Tarjeta de video dedicada: NVIDIA GeForce RTX 4050 6GB",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71q1tX7SB3L._AC_SL1500.jpg?v=1759175804",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71q1tX7SB3L._AC_SL1500.jpg?v=1759175804",
-    "url": "https://planetadigitalec.com/products/msi-katana-15-b13v-intel-core-i7-13-va-1tb-ssd-32gb-t-video-6gb-gaming-15-6-copia",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd105",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF F16 CORE 5 16GB RAM 512GB SSD RTX 4050 15,6\"",
-    "specs": "MODELO: ASUS TUF Gaming F16 FX607VU · ESPECIFICACIONES TECNICAS · MEMORIA RAM: 16 GB DDR5-5600 MHz SO-DIMM, doble canal, ampliable hasta 64 GB . · ALMACENAMIENTO: 512 GB SSD M.2 NVMe PCIe 4.0. Rápido arranque de Windows y carga de juegos/programas. · 🎮 TECNOLOGÍAS: • Ray Tracing • DLSS • NVIDIA Reflex • MUX Switch • Advanced Optimus · PANTALLA: 16 pulgadas, WUXGA 1920 × 1200 , relación 16:10, IPS-level, antirreflejo, 144 Hz , G-SYNC y tiempo de respuesta de 7 ms. Cobertura NTSC 45%.",
-    "price": 120,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466_141094df-ca0c-4ef2-8626-d6b7d5f1f4e6.jpg?v=1790806117",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466_141094df-ca0c-4ef2-8626-d6b7d5f1f4e6.jpg?v=1790806117",
-    "url": "https://planetadigitalec.com/products/asus-tuf-f16-core-5-16gb-ram-512gb-ssd-rtx-4050-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd106",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF A16 RYZEN 7 - 7445HS 16GB RAM 512GB SSD RTX 4050 16\"",
-    "specs": "ASUS TUF A16 FA607N · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd107",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO V15 I7-13VA 16GB RAM 512GB SSD RTX 4060 GAMING - 15.6",
-    "specs": "ACER NITRO V15 ANV15-51 · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i7-13620H de 13ª generación, 10 núcleos, 16 hilos, 24 MB de caché, hasta 4.90 GHz · Memoria RAM: 16GB DDR5 · Almacenamiento: 512GB SSD PCIe NVMe 4.0 M.2 · Tarjeta gráfica: NVIDIA® GeForce RTX™ 4060 con 8GB GDDR6 dedicados",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466.jpg?v=1750102609",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466.jpg?v=1750102609",
-    "url": "https://planetadigitalec.com/products/acer-nitro-v-i7-13va-16gb-ram-512gb-ssd-rtx-4060-gaming-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd108",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO VI5 I5-13VA 16GB RAM 512GB SSD RXT 5050 15.6''",
-    "specs": "ACER NITRO VI5 - ANV15-52 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466_63d0afb9-ddc1-4c8a-b2ec-c7ee9ceebba5.jpg?v=1770661956",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466_63d0afb9-ddc1-4c8a-b2ec-c7ee9ceebba5.jpg?v=1770661956",
-    "url": "https://planetadigitalec.com/products/acer-nitro-vi5-13va-16gb-ram-512gb-ssd-rxt-5050-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd109",
-    "source": "planeta-gamer",
-    "name": "LENOVO LOQ RYZEN 7-8000HS 16GB RAM 512GB SSD RTX 4050 WINDOWS 11 - 15.6",
-    "specs": "LENOVO LOQ RYZEN 7 - 8845 HS · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81oevc8aUkL._AC_SY355.jpg?v=1742336865",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81oevc8aUkL._AC_SY355.jpg?v=1742336865",
-    "url": "https://planetadigitalec.com/products/lenovo-loq-ryzen-7-8000hs-16gb-ram-512gb-ssd-rtx-4050-windows-11-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd110",
-    "source": "planeta-gamer",
-    "name": "ASUS VIVOBOOK PRO ULTRA 9 16GB RAM 512Gb SSD RTX 6GB OLED 15.6\"",
-    "specs": "15N6506MJ - 185H · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61e9lwZE90L._AC_SX466.jpg?v=1738263041",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61e9lwZE90L._AC_SX466.jpg?v=1738263041",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-pro-ultra-9-24gb-ram-2tb-ssd-rtx-6gb-oled-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd111",
-    "source": "planeta-gamer",
-    "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4060 8GB, 15,6pulg",
-    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
-    "price": 130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
-    "url": "https://planetadigitalec.com/products/msi-cyborg-i7-13va-16gb-ram-512gb-ssd-nvidia-4060-8gb-15-6pulg",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd112",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO V16 CORE 7 240H 16GB RAM 512GB SSD RTX 5050 16",
-    "specs": "10 núcleos / 16 hilos. · Frecuencia máxima de hasta 5.2 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura híbrida: 6 núcleos de rendimiento (P-cores) y 4 núcleos de eficiencia (E-cores). · Buen rendimiento para juegos modernos, programación, edición de video y multitarea exigente. · Permite ejecutar aplicaciones pesadas y trabajar con varios programas simultáneamente.",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71bemAPYnxL._AC_SX466.jpg?v=1792786303",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71bemAPYnxL._AC_SX466.jpg?v=1792786303",
-    "url": "https://planetadigitalec.com/products/acer-nitro-v16-core-7-240h-16gb-ram-512gb-ssd-rtx-5050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd113",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS RYZEN AI 7 350 16GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "Wi-Fi 6E · Bluetooth® 5.3 · 1 × USB-C (10 Gbps, DisplayPort™ 1.4, HP Sleep & Charge) · 2 × USB-A (5 Gbps) · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614OLGZtdtL._AC_SX466_ae6787c0-8046-4934-950a-6385408a8c3b.jpg?v=1784229534",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614OLGZtdtL._AC_SX466_ae6787c0-8046-4934-950a-6385408a8c3b.jpg?v=1784229534",
-    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-ai-7-350-16gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd114",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF A16 RYZEN 7 170 16GB RAM 512GB SSD RTX 4050 16\"",
-    "specs": "8 núcleos / 16 hilos. · Frecuencia base de 3,2 GHz. · Frecuencia máxima de hasta 4,75 GHz. · 20 MB de caché total. · Arquitectura de alto rendimiento diseñada para portátiles. · Excelente capacidad para ejecutar varias aplicaciones simultáneamente.",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51AkE6wtmTL._AC_SX466.jpg?v=1793218104",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51AkE6wtmTL._AC_SX466.jpg?v=1793218104",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-7-170-16gb-ram-512gb-ssd-rtx-4050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd115",
-    "source": "planeta-gamer",
-    "name": "DELL ALIENWARE 15 RYZEN 5 220 16GB RAM 512GB SSD RTX 4050 15,3\"",
-    "specs": "6 núcleos / 12 hilos · Frecuencia máxima de hasta 4.9 GHz · 22 MB de caché total · TDP de 28 W · Gráficos integrados AMD Radeon 740M · 16 GB DDR5",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H9l9lZDAL._AC_SX466.jpg?v=1790017923",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H9l9lZDAL._AC_SX466.jpg?v=1790017923",
-    "url": "https://planetadigitalec.com/products/dell-alienware-15-ryzen-5-220-16gb-ram-512gb-ssd-rtx-4050-15-3",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd116",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF F16 I7 13VA 16GB RAM 512GB SSD RTX 4050 15,6\"",
-    "specs": "Procesador: Intel® Core™ i7-13620H de 13.ª generación (alto rendimiento para gaming, edición y multitarea) · Núcleos / Hilos: 10 núcleos (6 de rendimiento + 4 de eficiencia) / 16 hilos · Frecuencia Máxima: Hasta 4.90 GHz · Memoria Caché: 24 MB Intel Smart Cache · Memoria RAM: 16 GB DDR5 · Almacenamiento: 512 GB SSD M.2 NVMe PCIe 4.0",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466.jpg?v=1785791569",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466.jpg?v=1785791569",
-    "url": "https://planetadigitalec.com/products/asus-tuf-f16-i7-13vav16gb-ram-512gb-ssd-rtx-4050-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd117",
-    "source": "planeta-gamer",
-    "name": "LENOVO LOQ I5 13VA 16GB RAM 512Gb SSD RTX 5050 15,6\"",
-    "specs": "Arquitectura NVIDIA Blackwell · Ray Tracing de última generación para gráficos ultra realistas · NVIDIA DLSS 4 con generación de fotogramas mediante IA · NVIDIA Reflex para menor latencia en juegos competitivos · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/LOQ_15IRX10_CT1_01_1.jpg?v=1782938819",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/LOQ_15IRX10_CT1_01_1.jpg?v=1782938819",
-    "url": "https://planetadigitalec.com/products/lenovo-loq-i5-13va-16gb-ram-1tb-ssd-rtx-5050-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd118",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO V15 I7 13VA 512GB SSD 16GB RAM RTX 5050 15,6\"",
-    "specs": "ACER NITRO V15 - ANV15-52 · ESPECIFICACIONES TECNICAS · Memoria RAM: 16 GB DDR5 (fluidez óptima para juegos, trabajo y uso intensivo) · Almacenamiento: 512GB SSD NVMe (arranque rápido, cargas instantáneas y amplio espacio) · Sistema operativo: Windows 11 Home · Pantalla: 15.6” Full HD (1920 × 1080) Panel de alta definición (buena calidad de imagen) Frecuencia optimizada para gaming Relación 16:9 Acabado antirreflejo",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/acer-nitro-v-15-anv15-52-non-fingerprint-with-backlit-on-wp-black-02_10.webp?v=1778274381",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/acer-nitro-v-15-anv15-52-non-fingerprint-with-backlit-on-wp-black-02_10.webp?v=1778274381",
-    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i7-13va-1tb-ssd-16gb-ram-rtx-5050-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd119",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF A15 RYZEN 5 - 7535HS 16GB RAM 1TB SSD RTX 4060 8GB 16\"",
-    "specs": "ASUS TUF A16 FA507N · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-5-7535hs-16gb-ram-512gb-ssd-rtx-4060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd120",
-    "source": "planeta-gamer",
-    "name": "DELL INSPIRON 16 7640 ULTRA 7 24 GB RAM 1 TB SSD RTX 4060 16\"",
-    "specs": "DELL INSPIRON 16 7640 155H · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71gsS9LIKsL._AC_SX466.jpg?v=1769278433",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71gsS9LIKsL._AC_SX466.jpg?v=1769278433",
-    "url": "https://planetadigitalec.com/products/dell-inspiron-16-7640-ultra-7-24-gb-ram-1-tb-ssd-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd121",
-    "source": "planeta-gamer",
-    "name": "MSI KATANA I7 - 14VA 512GB SSD 16GB RAM, NVIDIA 5050 GAMING 15,6\"",
-    "specs": "ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA · AV. CHECOSLOVAQUIA Y SUIZA EDIFICIO SALOME PLANTA BAJA, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10:00 AM A 5:30 PM. TEL 0939137252",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/MSI-KATANA-15-HX-i7-5050-WEB-600x600.png?v=1764794156",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/MSI-KATANA-15-HX-i7-5050-WEB-600x600.png?v=1764794156",
-    "url": "https://planetadigitalec.com/products/msi-katana-15-i7-14va-512gb-ssd-16gb-ram-nvidia-5050-gaming-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd122",
-    "source": "planeta-gamer",
-    "name": "MSI CYBORG I7-13va, 16GB RAM, 1TB SSD, Nvidia 4060 8GB, 15,6pulg",
-    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
-    "price": 140,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
-    "url": "https://planetadigitalec.com/products/msi-cyborg-i7-13va-32gb-ram-1tb-ssd-nvidia-4060-8gb-15-6pulg",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd123",
-    "source": "planeta-gamer",
-    "name": "HP OMEN SLIM ULTRA 5 225H 16GB RAM 1TB SSD RTX 5050 16\"",
-    "specs": "Marca: Intel · Procesador: Intel Core Ultra 5 225H · Generación: Intel Core Ultra Serie 2 — Arrow Lake · Núcleos: 14 núcleos 4 Performance Cores 8 Efficient Cores 2 Low Power Efficient Cores · 4 Performance Cores · 8 Efficient Cores",
-    "price": 150,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-16-Slim-Gaming-Laptop-Intel-Core-Ultra-5-225h-16GB-RAM-1-TB-SSD-Nvidia-5050-Black_3f3481c3-547c-48e9-ad29-17e0227b92a5.43fb.avif?v=1787763116",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-16-Slim-Gaming-Laptop-Intel-Core-Ultra-5-225h-16GB-RAM-1-TB-SSD-Nvidia-5050-Black_3f3481c3-547c-48e9-ad29-17e0227b92a5.43fb.avif?v=1787763116",
-    "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-5-225h-16gb-ram-1-tb-ssd-rtx-5050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd124",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS I7-13VA 32GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 16\"",
-    "specs": "Procesador Intel® Core™ i7 13520H de 13va generación · Windows 11 Home · Unidad de estado sólido PCIe® Gen4 NVMe™ TLC M.2 de 1 TB · 16.1 · NVIDIA® GeForce RTX™ 4060",
-    "price": 150,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
-    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-32gb-ram-1tb-ssd-rtx-4060-windows-11-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd125",
-    "source": "planeta-gamer",
-    "name": "HP OMEN I7 14VA 32GB RAM 512GB SSD RTX 4060 16\"",
-    "specs": "16 núcleos / 24 hilos · Frecuencia base de 2.20 GHz · Frecuencia máxima de hasta 5.2 GHz · 30 MB de caché Intel Smart Cache · Arquitectura híbrida: núcleos de rendimiento (P-cores) y eficiencia (E-cores) · Excelente rendimiento para gaming, multitarea, edición de video y aplicaciones profesionales exigentes.",
-    "price": 150,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81I-GqmwgFL._AC_SX466_483d14e8-9882-441d-bfea-d0a292e6ed5d.jpg?v=1792877975",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81I-GqmwgFL._AC_SX466_483d14e8-9882-441d-bfea-d0a292e6ed5d.jpg?v=1792877975",
-    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-512gb-ssd-rtx-4060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd126",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS I7-13VA, Nvidia 5050 8GB, 15.6Pulg 32GB RAM, 512GB SSD",
-    "specs": "Procesador: Intel Core i7-13620H de 13.ª Generación (10 núcleos, hasta 4.9 GHz) · Memoria RAM: 32GB DDR5 5200 MHz · Almacenamiento: 512GB PCIe 4.0 NVMe M.2 SSD · Pantalla: 15.6\" IPS Full HD (1920 × 1080) · Frecuencia de actualización: 144Hz · Brillo: 300 nits",
-    "price": 150,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
-    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-nvidia-5050-8gb-15-6pulg-32gb-ram-512gb-ssd",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd127",
-    "source": "planeta-gamer",
-    "name": "MSI KATANA A17 RYZEN 9 - 8945HS 32 GB RAM 1TB SSD RTX 4050 - 17",
-    "specs": "MSI KATANA A17 Ai B8VE · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 150,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
-    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32-gb-ram-1tb-ssd-rtx-4050-17",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd128",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG FLOW Z13 I9-13VA 16GB RAM 1TB SSD RTX 4050 - 13.3\"",
-    "specs": "GZ301VU · ESPECIFICACIONES TECNICAS:",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/617sKVfH4qL._UF894_1000_QL80.jpg?v=1753977127",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/617sKVfH4qL._UF894_1000_QL80.jpg?v=1753977127",
-    "url": "https://planetadigitalec.com/products/asus-rog-flow-z13-i9-13va-16gb-ram-1tb-ssd-rtx-4050-13-3-copia",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd129",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO RYZEN 7 260W 16GB RAM 1TB SSD RXT 5060 16''",
-    "specs": "ACER NITRO V16S AI ANV16S-41 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81ozFwh4fGL._AC_SX466_e19c7b57-fa37-4282-a583-adab4ab64275.jpg?v=1772554761",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81ozFwh4fGL._AC_SX466_e19c7b57-fa37-4282-a583-adab4ab64275.jpg?v=1772554761",
-    "url": "https://planetadigitalec.com/products/acer-nitro-ryzen-7-260w-32gb-ram-1tb-ssd-rxt-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd130",
-    "source": "planeta-gamer",
-    "name": "ALIENWARE 16 AURORA CORE 7 16GB RAM 1TB SSD RTX 5050 WINDOWS 11 16\"",
-    "specs": "Procesador: Intel Core 7 240H, 10 núcleos, 16 hilos, hasta 5.2 GHz · Memoria RAM: 16GB DDR5 5600 MT/s · Disco: 1TB SSD PCIe NVMe M.2 · Tarjeta de video: NVIDIA GeForce RTX 5050 8GB GDDR7 · Sistema operativo: Windows 11 Home · Pantalla: 16\" WQXGA (2560 x 1600), 120Hz, 300 nits, 100% sRGB, ComfortView Plus",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71oM7NX7_yL._AC_SX466.jpg?v=1768940959",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71oM7NX7_yL._AC_SX466.jpg?v=1768940959",
-    "url": "https://planetadigitalec.com/products/alienware-16-aurora-core-7-16gb-ram-1tb-ssd-rtx-5050-windows-11-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd131",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO VI6 RYZEN 7 AI 350W 16GB RAM 1 TB SSD RXT 5060 16''",
-    "specs": "ACER NITRO VI6 RYZEN AI 7 350W · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/713iTOC5pvL._AC_SX466.jpg?v=1765391338",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/713iTOC5pvL._AC_SX466.jpg?v=1765391338",
-    "url": "https://planetadigitalec.com/products/acer-nitro-vi6-ryzen-ai-7-350w-16gb-ram-1-tb-ssd-rxt-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd132",
-    "source": "planeta-gamer",
-    "name": "ASUS VIVOBOOK 16X I9-13VA 32GB RAM 1TB SSD RTX 4050 - 16\"",
-    "specs": "ASUS VIVOBOOK 16X · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tCc_B4KeL._AC_SX466.jpg?v=1746814676",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tCc_B4KeL._AC_SX466.jpg?v=1746814676",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-16x-i9-13va-32gb-ram-1tb-ssd-rtx-4050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd133",
-    "source": "planeta-gamer",
-    "name": "HP VICTUS I7 13VA 16GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "13.ª generación Intel. · 10 núcleos (6 de rendimiento + 4 de eficiencia). · 16 hilos de procesamiento. · Frecuencia máxima de hasta 4.90 GHz . · 24 MB de caché Intel Smart Cache. · Excelente rendimiento para gaming, productividad y multitarea.",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/47748c28098b54f53b2a801aa559ab5a-hi.jpg?v=1795560007",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/47748c28098b54f53b2a801aa559ab5a-hi.jpg?v=1795560007",
-    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-16gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd134",
-    "source": "planeta-gamer",
-    "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5050 15,6 \"",
-    "specs": "MSI BYBORG 15 B2RWEKG · ESPECIFICACIONES TECNICAS · Procesador: AMD Ryzen™ 7 7445HS (alto rendimiento, ideal para gaming, streaming y creación de contenido) · Núcleos / Hilos: 8 núcleos / 16 hilos · Memoria RAM: 32 GB DDR5 SODIMM SDRAM (alta velocidad, ideal para multitarea y juegos modernos) · Almacenamiento: 1 TB SSD NVMe PCIe® (arranque rápido y cargas casi instantáneas)",
-    "price": 160,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/mtec_msi_cyborg_15_b2rwekg_laptop_gaming_1.webp?v=1780771932",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/mtec_msi_cyborg_15_b2rwekg_laptop_gaming_1.webp?v=1780771932",
-    "url": "https://planetadigitalec.com/products/msi-cyborg-15-core-7-240h-32gb-ram-1tb-ssd-rtx-5050c15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd135",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 RYZEN 7- 260W 16GB RAM 512Gb SSD RTX 5060 15,6 \"",
-    "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81iyX5WMqCL._AC_SX466.jpg?v=1771517899",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81iyX5WMqCL._AC_SX466.jpg?v=1771517899",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ryzen-7-260w-32gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd136",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO V16 Core 7 240H, Nvidia 5060, 16GB, 1TB",
-    "specs": "Modelo: Acer Gaming Nitro V16 AI ANV16-72 · Memoria RAM: 32 GB DDR5 (altísima velocidad, perfecta para juegos AAA, streaming y edición profesional) · Almacenamiento: 1 TB SSD NVMe (arranque ultra rápido, carga instantánea de juegos y amplio espacio para archivos pesados) · Sistema operativo: Windows 11 Home · Pantalla: · Refrigeración: Sistema avanzado de doble ventilador Acer Nitro (mantiene temperaturas estables en sesiones largas de gaming)",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61AEP51n1eL._AC_SL1500.jpg?v=1779316272",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61AEP51n1eL._AC_SL1500.jpg?v=1779316272",
-    "url": "https://planetadigitalec.com/products/acer-nitro-core-7-240h-nvidia-5060-16gb-1tb",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd137",
-    "source": "planeta-gamer",
-    "name": "MSI KATANA A17 RYZEN 9 - 8000HS 32 GB RAM 1TB SSD RTX 4070 - 17",
-    "specs": "MSI KATANA A17 RYZEN 9 -AiB8VG · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355.jpg?v=1743626211",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355.jpg?v=1743626211",
-    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8000hs-64gb-ram-1tb-ssd-rtx-4070-17-copia",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd138",
-    "source": "planeta-gamer",
-    "name": "MSI KATANA A17 RYZEN 9 8945HS 32GB RAM 1TB SSD RTX 4060 17\"",
-    "specs": "8 núcleos / 16 hilos. · Frecuencia máxima de hasta 5.2 GHz . · 16 MB de caché L3. · Arquitectura Zen 4. · Excelente rendimiento para gaming, multitarea, programación, edición de video y diseño profesional. · 32 GB RAM DDR5.",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/BZ0AD2505150G8ZQW2D.jpg?v=1796422191",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/BZ0AD2505150G8ZQW2D.jpg?v=1796422191",
-    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32gb-ram-1tb-ssd-rtx-4060-17",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd139",
-    "source": "planeta-gamer",
-    "name": "HP OMEN I7 14VA 32GB RAM 1TB SSD RTX 4070 15,6\"",
-    "specs": "20 núcleos y 28 hilos. · Frecuencia base de 1,5 GHz aproximadamente. · Frecuencia máxima de hasta 5,5 GHz con Intel® Turbo Boost. · 33 MB de caché Intel Smart Cache. · Arquitectura híbrida: 8 núcleos de rendimiento y 12 núcleos de eficiencia. · Excelente capacidad para ejecutar videojuegos exigentes y aplicaciones profesionales.",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-OMEN-Gaming-Laptop-Intel-i7-14700HX-32-GB-DDR5-Ram-1-TB-PCle-SSD-16-1-FHD-1920x1080-Nvidia-G-Force-RTX-4070-W11-Pro_fb68afa3-c0ae-4f.avif?v=1793217241",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-OMEN-Gaming-Laptop-Intel-i7-14700HX-32-GB-DDR5-Ram-1-TB-PCle-SSD-16-1-FHD-1920x1080-Nvidia-G-Force-RTX-4070-W11-Pro_fb68afa3-c0ae-4f.avif?v=1793217241",
-    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-1tb-ssd-rtx-4070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd140",
-    "source": "planeta-gamer",
-    "name": "HP OMEN I7 14VA 32GB RAM 1 TB SSD RTX 4070 15,6\"",
-    "specs": "20 núcleos / 28 hilos · 8 núcleos de rendimiento (P-cores) y 12 núcleos de eficiencia (E-cores). · Frecuencia máxima de hasta 5.5 GHz . · 33 MB de caché Intel Smart Cache. · Diseñado para gaming de alto rendimiento, edición de video, programación y multitarea exigente. · Excelente capacidad para ejecutar juegos y aplicaciones profesionales simultáneamente.",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
-    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-1-tb-ssd-rtx-4070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd141",
-    "source": "planeta-gamer",
-    "name": "DELL ALIENWARE 16 AURORA , CORE 7 240H , 16 GB RAM , 1TB SSD RTX 5060 16 \"",
-    "specs": "Marca: Dell Alienware · Serie y modelo: 16 AURORA AC16250 · Color: Azul · Tipo: Laptop Gaming · Marca: Intel · Línea: Core 7",
-    "price": 170,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ALIENWARE.png?v=1773180510",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ALIENWARE.png?v=1773180510",
-    "url": "https://planetadigitalec.com/products/dell-alienware-16-aurora-core-7-240h-16-gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd142",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG FLOW Z13 I9 13VA 16GB RAM 1TB SSD RTX 4060 13,3\"",
-    "specs": "14 núcleos / 20 hilos (6 Performance + 8 Efficient) · Frecuencia máxima de hasta 5.4 GHz · 24 MB de caché Intel Smart Cache · Alto rendimiento para gaming, multitarea, edición y aplicaciones exigentes · 16 GB RAM · Memoria de alto rendimiento para multitarea, gaming y productividad",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/V0F3D2407101BQLDYE5.jpg?v=1795284340",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/V0F3D2407101BQLDYE5.jpg?v=1795284340",
-    "url": "https://planetadigitalec.com/products/asus-rog-flow-z13-i9-13va-16gb-ram-1tb-ssd-rtx-4060-13-3",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd143",
-    "source": "planeta-gamer",
-    "name": "ACER NITRO V15 I9 13VA 32GB RAM, 1TB SSD RTX 5060 15,6\"",
-    "specs": "Hasta 5.40 GHz con Intel® Turbo Boost · 24 MB de Intel® Smart Cache · Arquitectura NVIDIA Blackwell de última generación · Ray Tracing para iluminación y gráficos ultra realistas · DLSS 4 con generación de fotogramas mediante IA · NVIDIA Reflex para menor latencia en juegos competitivos",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-5.jpg?v=1782838747",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-5.jpg?v=1782838747",
-    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i9-13va-32gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd144",
-    "source": "planeta-gamer",
-    "name": "ACER PREDATOR HELIOS NEO 14 ULTRA 9 16GB RAM 1TB SSD RTX 4070 14\"",
-    "specs": "16 núcleos / 22 hilos. · Frecuencia máxima de hasta 5.1 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura Intel Meteor Lake. · Tecnología de fabricación Intel 4. · Incorpora NPU Intel AI Boost para tareas de inteligencia artificial.",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81_BYKUFf_L._AC_SX466.jpg?v=1794064853",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81_BYKUFf_L._AC_SX466.jpg?v=1794064853",
-    "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-14-ultra-9-16gb-ram-1tb-ssd-rtx-4070-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd145",
-    "source": "planeta-gamer",
-    "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "MSI CYBORG 15 · ESPECIFICACIONES TECNICAS · ⚡ Procesador: Intel® Core™ 7 240H (10 Núcleos / 16 Hilos, hasta 5.2 GHz) · 🧠 Memoria RAM: 32GB DDR5 5600 MHz (2×16GB, Expandible hasta 96GB) · 💾 Almacenamiento: 1TB SSD NVMe PCIe Gen4 · 🎮 Tarjeta Gráfica: NVIDIA GeForce RTX 5060 Laptop 8GB GDDR7",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71AwQ2OES5L._AC_SX466.jpg?v=1786032113",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71AwQ2OES5L._AC_SX466.jpg?v=1786032113",
-    "url": "https://planetadigitalec.com/products/msi-cyborg-15-core-7-240h-32gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd146",
-    "source": "planeta-gamer",
-    "name": "ASUS V16 CORE 7 16GB RAM 1TB SSD RTX 5070 16\"",
-    "specs": "Wi-Fi 6 · Bluetooth 5.3 · 1 × USB-C 3.2 Gen 1 · 2 × USB-A 3.2 Gen 1 · 1 × USB 2.0 · 1 × HDMI",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_v16_v3607vh_rp058-1-scaled.webp?v=1783544288",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_v16_v3607vh_rp058-1-scaled.webp?v=1783544288",
-    "url": "https://planetadigitalec.com/products/asus-v16-core-7-16gb-ram-1tb-ssd-rtx-5070-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd147",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF A17 RYZEN 9 7940 HS 32GB 1TB SSD RTX 4060 17\"",
-    "specs": "ASUS TUF A17 FA707XV · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/descarga_df36d827-2131-4b8e-b533-c7005f94069a.png?v=1771709432",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/descarga_df36d827-2131-4b8e-b533-c7005f94069a.png?v=1771709432",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a17-ryzen-9-7940-hs-32gb-1tb-ssd-rtx-4060-17",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd148",
-    "source": "planeta-gamer",
-    "name": "MSI CYBORG ULTRA 7 155H 64GB RAM 1TB SSD RTX 4060 15,6\"",
-    "specs": "6 núcleos de rendimiento (Performance) · 8 núcleos de eficiencia (Efficient) · 2 núcleos de ultra baja potencia (Low Power Efficient) · Frecuencia Turbo de hasta 4.8 GHz · 24 MB Intel Smart Cache · Intel AI Boost (NPU) para acelerar tareas de inteligencia artificial con menor consumo energético.",
-    "price": 190,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61bIyfAy6ZL._AC_SX466.jpg?v=1784066512",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61bIyfAy6ZL._AC_SX466.jpg?v=1784066512",
-    "url": "https://planetadigitalec.com/products/msi-cyborg-ultra-7-155h-64gb-ram-1tb-ssd-rtx-4060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd149",
-    "source": "planeta-gamer",
-    "name": "HP OMEN SLIM ULTRA 9 1TB SSD 16GB RAM RTX 5070 15,6\"",
-    "specs": "HP OMEN SLIM 16-AN0119NR · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ Ultra 9 285H (alto rendimiento de nueva generación con IA, ideal para gaming y multitarea pesada) · Núcleos / Hilos: 16 núcleos híbridos (alto rendimiento + eficiencia optimizada) · Memoria RAM: 16 GB DDR5 (alta velocidad, ideal para juegos modernos y trabajo profesional) · Almacenamiento: 1 TB SSD PCIe® Gen4 NVMe (arranque ultra rápido y gran capacidad para juegos y archivos)",
-    "price": 190,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81EQ4Hev9nL._AC_SX466.jpg?v=1778521321",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81EQ4Hev9nL._AC_SX466.jpg?v=1778521321",
-    "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-9-1tb-ssd-16gb-ram-rtx-5070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd150",
-    "source": "planeta-gamer",
-    "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
-    "specs": "ESPECIFICACIONES TECNICAS: · GARANTIA 1 AÑO · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · SOMOS TIENDA FISICA! ¡ENVIAMOS RAPIDO Y SEGURO! TENEMOS MAS LAPTOPS Tenemos local en Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm.",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
-    "url": "https://planetadigitalec.com/products/alienware-m16-ultra-7-32gb-ram-2tb-ssd-rtx-4070-windows-11-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd151",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG ZEPHYRUS G16 ULTRA 9-18H 16GB RAM 1TB SSD RTX 4070 - 16",
-    "specs": "ASUS ROG ZEPHYRUS G16 GU605MI · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ROG-Zephyrus-G16-GU605MI-G16.U94070.png?v=1751666207",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ROG-Zephyrus-G16-GU605MI-G16.U94070.png?v=1751666207",
-    "url": "https://planetadigitalec.com/products/asus-rog-zephyrus-g16-ultra-9-18h-32gb-ram-1tb-ssd-rtx-4070-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd152",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 I7 14VA 32GB RAM 512GB SSD RTX 4070 16\"",
-    "specs": "Base: 2.2 GHz · Turbo Máximo: Hasta 5.2 GHz · Tamaño: 16 pulgadas · Resolución: WQXGA (2560 × 1600) (en la mayoría de configuraciones del Legion 5 16IRX9 con RTX 4070) · Relación de aspecto: 16:10 · Tasa de refresco: 165 Hz",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81DkuwU9VzL._AC_SX466.jpg?v=1783116929",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81DkuwU9VzL._AC_SX466.jpg?v=1783116929",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i7-14va-32gb-ram-512gb-ssd-rtx-4070-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd153",
-    "source": "planeta-gamer",
-    "name": "HP OMEN RYZEN 9 8940HX 1TB SSD 32GB RAM RTX 5060 16 \"",
-    "specs": "16.0\" 2K (1920 × 1200) · Panel IPS LED · Brillo de 300 nits · Frecuencia variable de 60 Hz a 144 Hz (VRR) · Relación de aspecto 16:10 · Amplios ángulos de visión",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81pIukY57BL._AC_SX466.jpg?v=1780524217",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81pIukY57BL._AC_SX466.jpg?v=1780524217",
-    "url": "https://planetadigitalec.com/products/hp-omen-ryzen-9-8940hx-1tb-ssd-32gb-ram-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd154",
-    "source": "planeta-gamer",
-    "name": "ASUS TUF F16 I7-14VA 32 GB RAM 1 TB SSD VIDEO 8GB RTX 5060 16\"",
-    "specs": "Marca: ASUS TUF · Color: Gris · Tipo: Laptop · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-7.jpg?v=1759514856",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-7.jpg?v=1759514856",
-    "url": "https://planetadigitalec.com/products/asus-tuf-f16-i7-14va-32-gb-ram-1-tb-ssd-video-8gb-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd155",
-    "source": "planeta-gamer",
-    "name": "HP OMEN SLIM ULTRA 7 - 255H 1TB SSD 16GB RAM RTX 5070 15,6\"",
-    "specs": "16 pulgadas · Resolución hasta WQXGA (según configuración) · Panel IPS · Relación 16:10 · Alta tasa de refresco (hasta 240 Hz según versión) · Colores precisos y amplios ángulos de visión",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/1263-portatil-hp-omen-slim-gaming-16-an0013nl-16-intel-core-ultra-7-255h-24gb-1tb-ssd-rtx-5070-freedos.webp?v=1780525214",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/1263-portatil-hp-omen-slim-gaming-16-an0013nl-16-intel-core-ultra-7-255h-24gb-1tb-ssd-rtx-5070-freedos.webp?v=1780525214",
-    "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-7-1tb-ssd-32gb-ram-rtx-5070-15-7",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd156",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION PRO 5 RYZEN 7 8745HX 1TB SSD 32GB RAM RTX 5060 15,6\"",
-    "specs": "LENOVO LEGION PRO 5 16ADR10 · ESPECIFICACIONES TECNICAS · Memoria RAM: 32 GB DDR5 (máxima fluidez para juegos, edición avanzada y trabajo profesional) · Almacenamiento: 1 TB SSD NVMe (velocidad ultra rápida y amplio espacio para archivos y juegos) · Sistema operativo: Windows 11 Home · Refrigeración: Sistema avanzado Legion ColdFront con doble ventilador y disipación eficiente para máximo rendimiento sostenido",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/e3u6nyzagi4b7ma1whiwtqzc69jbq1782687.webp?v=1778276165",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/e3u6nyzagi4b7ma1whiwtqzc69jbq1782687.webp?v=1778276165",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-pro-5-ryzen-7-8745hx-1tb-ssd-32gb-ram-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd157",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 I7-14VA(>Ultra 7 155h) 16GB RAM 1TB SSD RTX 5060 - 16",
-    "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i7-14va-16gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd158",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 PRO RYZEN 9 8945HX 16GB RAM 1TB SSD RTX 5060 16\"",
-    "specs": "LENOVO LEGION 5 PRO 16ADR10 · Rendimiento · Procesador Procesador AMD Ryzen™ 9 8940HX (2,40 GHz hasta 5,30 GHz) · Procesador · Procesador AMD Ryzen™ 9 8940HX (2,40 GHz hasta 5,30 GHz) · Sistema operativo Windows 11 Home 64",
-    "price": 200,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/26917889239_Legion_Pro_5i_10_Whitebacklit_202501030935411751861091459.webp?v=1768235241",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/26917889239_Legion_Pro_5i_10_Whitebacklit_202501030935411751861091459.webp?v=1768235241",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-pro-ryzen-9-8945hx-16gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd159",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 RYZEN 9-9900HX 16GB RAM 1TB SSD RTX 5060 - GAMING 16\"",
-    "specs": "ASUS ROG STRIX G16 RYZEN 9 G614FM · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 210,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-9900hx-32gb-ram-1tb-ssd-rtx-5060-gaming-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd160",
-    "source": "planeta-gamer",
-    "name": "Asus TUF A16, Ryzen 9 270, 32GB, 1TB, Nvidia 5070",
-    "specs": "ESPECIFICACIONES TECNICAS · Procesador: Hasta un AMD Ryzen™ 9 AI 270 (hasta 5.1 GHz, 12 núcleos, 24 hilos) · Memoria RAM: 32GB DDR5-5600MHz · Disco: 1TB SSD PCIe 4.0 M.2 NVMe · Tarjeta de video dedicada: NVIDIA GeForce RTX 5070 8GB GDDR6 · Sistema operativo: Windows 11 Home",
-    "price": 210,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/816rjapP3_L._AC_SX466.jpg?v=1761262490",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/816rjapP3_L._AC_SX466.jpg?v=1761262490",
-    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-9-270-32gb-1tb-nvidia-5070",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd161",
-    "source": "planeta-gamer",
-    "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
-    "specs": "ACER PREDATOR HELIOS NEO ULTRA 9 PHN16S-71 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 210,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
-    "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-16gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd162",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
-    "specs": "Marca: ASUS · Color: Gris · Tipo: Laptop Gaming · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
-    "price": 210,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i7-14va-32gb-ram-2tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd163",
-    "source": "planeta-gamer",
-    "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
-    "specs": "Modelo: MSI Crosshair 16 HX AI 02XW · Procesador: Intel Core Ultra 7 255HX · Núcleos / hilos: 20 núcleos / 20 hilos · Memoria RAM: 16 GB DDR5 · Almacenamiento: 1 TB SSD NVMe · Tarjeta gráfica: NVIDIA GeForce RTX 5070 de 8 GB GDDR7",
-    "price": 210,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
-    "url": "https://planetadigitalec.com/products/msi-crosshair-ultra-7-16gb-ram-1tb-ssd-rtx-5070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd164",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "LENOVO LEGION 5 15IAX10 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 210,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd165",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 I7-14VA 32GB RAM 1TB SSD RTX 5060 - 16",
-    "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 220,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i7-14va-32gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd166",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG ZEPHYRUS G14 RYZEN 9 270 AI - 16GB RAM 1TB SSD RTX 5060 OLED 14''",
-    "specs": "ASUS ROG ZEPHYRUS G14 RYZEN 9 270 AI GA403UM · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 220,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51VUPOEWElL._AC_SX466.jpg?v=1756840596",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51VUPOEWElL._AC_SX466.jpg?v=1756840596",
-    "url": "https://planetadigitalec.com/products/asus-rog-zephyrus-g14-ryzen-9-270i-16gb-ram-1tb-ssd-rtx-5060-oled-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd167",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G18 I9-14VA 16GB RAM 1TB SSD RTX 4060 - 18",
-    "specs": "ASUS ROG STRIX G18 G814JIR · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
-    "price": 220,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_rog_strix_g18_g814jz-g18-4.webp?v=1749845570",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_rog_strix_g18_g814jz-g18-4.webp?v=1749845570",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g18-i9-14va-32gb-ram-1tb-ssd-rtx-4060-18",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd168",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 I7-14VA 32GB RAM 1TB SSD RTX 5060 - 16",
-    "specs": "Marca: ASUS · Color: Gris · Tipo: Laptop Gaming · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
-    "price": 230,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i7-14va-32gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd169",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G18 I9-13VA 16GB RAM 1TB SSD RTX 4070 - 18",
-    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO LOCAL QUITO SECTOR AV . REPUBLICA SALVADOR EDIFICIO DYGOIL DE QUITO, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10 AM A 6 PM. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
-    "price": 230,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SDBROnt5L._AC_SX466.jpg?v=1741729763",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SDBROnt5L._AC_SX466.jpg?v=1741729763",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g18-i9-13va-32gb-ram-1tb-ssd-rtx-4070-18",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd170",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 I9-14VA 32GB RAM 512GB SSD RTX 5060 16\"",
-    "specs": "ASUS ROG STRIX G16 G615JPR · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 230,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51r_9-_K8cL._AC_SY355.jpg?v=1759180770",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51r_9-_K8cL._AC_SY355.jpg?v=1759180770",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i9-14va-32gb-ram-512gb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd171",
-    "source": "planeta-gamer",
-    "name": "ACER PREDATOR HELIOS NEO ULTRA 9 32 GB RAM 1TB SSD RTX 5060 16\"",
-    "specs": "ACER PREDATOR HELIOS NEO ULTRA 9 PHN16S-71 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/PREDATOR.png?v=1765663188",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/PREDATOR.png?v=1765663188",
-    "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-32-gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd172",
-    "source": "planeta-gamer",
-    "name": "ALIENWARE M16 R2 ULTRA 9-18 32GB RAM 1TB SSD RTX 4070 16",
-    "specs": "OPEN BOX LAPTOP DE EXHIBICIÓN · ESPECIFICACIONES TECNICAS: · SOMOS TIENDA FISICA! ¡ENVIAMOS RAPIDO Y SEGURO! TENEMOS MAS LAPTOPS Tenemos local en Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · LOCAL QUITO SECTOR Av REPUBLICA SALVADOR y Moscú Edificio DYGOIL OFICINA 4C.",
-    "price": 240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61W3E-IQqYL._AC_SX466.jpg?v=1738085919",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61W3E-IQqYL._AC_SX466.jpg?v=1738085919",
-    "url": "https://planetadigitalec.com/products/alienware-m16-r2-ultra-9-18-32gb-ram-1tb-ssd-rtx-4070-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd173",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 I9-14VA 16GB RAM 1TB SSD RTX 5070 - 15\"",
-    "specs": "ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i9-14900HX, 24 núcleos (8 P-Cores + 16 E-Cores), 32 hilos, hasta 5.8 GHz, 36 MB Intel® Smart Cache · Memoria RAM: 16GB DDR5-5600 MHz SO-DIMM · Ranuras de memoria: 2 ranuras DDR5 SO-DIMM, compatible con configuración de doble canal · Almacenamiento: 1TB SSD M.2 2242 PCIe 4.0 x4 NVMe · Almacenamiento adicional: Compatible con hasta 2 unidades SSD M.2",
-    "price": 240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i9-14va-16gb-ram-1tb-ssd-rtx-5070-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd174",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 I9-13 VA GEN 16GB RAM 1TB SSD RTX 4070 18 \"",
-    "specs": "ASUS ROG STRIX G16 614J · ESPECIFICACIONES TECNICAS:",
-    "price": 240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81s4FtvWuBL._AC_SL1500_960x_d8743ccb-b73f-41a3-8406-2d979e55aea2.webp?v=1740168709",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81s4FtvWuBL._AC_SL1500_960x_d8743ccb-b73f-41a3-8406-2d979e55aea2.webp?v=1740168709",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i9-13-va-gen-32gb-ram-1tb-ssd-rtx-4070-18",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd175",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 7 ULTRA 7 255H 1TB SSD 32GB RAM RTX 5060 16\"",
-    "specs": "16 pulgadas · Resolución WUXGA (1920 × 1200) o superior según configuración · Panel IPS de alta calidad · Relación 16:10 (más área útil de trabajo) · Alta tasa de refresco (hasta 165 Hz o superior según versión) · Antirreflejo",
-    "price": 250,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/513vx4M7P0L._AC_SX466.jpg?v=1780438776",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/513vx4M7P0L._AC_SX466.jpg?v=1780438776",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-7-ultra-7-255h-1tb-ssd-32gb-ram-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd176",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
-    "specs": "LENOVO LEGION 5 15IAX10 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 250,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6-copy",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd177",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 ULTRA 9 32GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "Wi-Fi 7 · Bluetooth 5.4 · 2 × USB-C (USB 3.2 Gen 2 / DisplayPort / Power Delivery) · 4 × USB-A 3.2 Gen 1 · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet 2.5 Gb",
-    "price": 250,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51iVQ3NOF8L._AC_SX466.jpg?v=1784586682",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51iVQ3NOF8L._AC_SX466.jpg?v=1784586682",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-9-32gb-ram-1tb-ssd-rtx-5060-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd178",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 RYZEN 9 8940HX 16GB RAM 1TB SSD RTX 5070TI 16 \"",
-    "specs": "ASUS ROG STRIX G16 G615LR-MS97 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 250,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-8940hx-32gb-ram-1tb-ssd-rtx-5070ti-16-copy",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd179",
-    "source": "planeta-gamer",
-    "name": "ASUS ROG STRIX G16 RYZEN 9 8940HX 32GB RAM 1TB SSD RTX 5070TI 16 \"",
-    "specs": "ASUS ROG STRIX G16 G615LR-MS97 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
-    "price": 260,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
-    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-32gb-ram-1tb-ssd-rtx-5070-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd180",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 I9-14VA 32GB RAM 1TB SSD RTX 5070 - 15\"",
-    "specs": "ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i9-14900HX, 24 núcleos (8 P-Cores + 16 E-Cores), 32 hilos, hasta 5.8 GHz, 36 MB Intel® Smart Cache · Memoria RAM: 32GB DDR5-5600 MHz SO-DIMM · Ranuras de memoria: 2 ranuras DDR5 SO-DIMM, compatible con configuración de doble canal · Almacenamiento: 1TB SSD M.2 2242 PCIe 4.0 x4 NVMe · Almacenamiento adicional: Compatible con hasta 2 unidades SSD M.2",
-    "price": 260,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i9-14va-32gb-ram-1tb-ssd-rtx-5070-15",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd181",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 ULTRA 9 32GB RAM 1TB SSD RTX 5070 15,6\"",
-    "specs": "Wi-Fi 7 · Bluetooth 5.4 · 2 × USB-C (USB 3.2 Gen 2 / DisplayPort / Power Delivery) · 3 × USB-A 3.2 Gen 1 · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet 2.5 Gb",
-    "price": 300,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_SX466.jpg?v=1784586992",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_SX466.jpg?v=1784586992",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-9-16gb-ram-1tb-ssd-rtx-5070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd182",
+    "id": "pd64",
     "source": "planeta-gamer",
     "name": "ASUS XBOX ALLY RYZEN Z2 A 16GB RAM 512GB SSD 7\"",
     "specs": "7\" Full HD (1920 × 1080) · Pantalla táctil multitáctil · Panel IPS · Relación 16:9 · Brillo de hasta 500 nits · Protección Gorilla Glass Victus",
@@ -2123,7 +825,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd183",
+    "id": "pd65",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION GO Z1 EXTREME 16GB RAM 512Gb SSD WINDOWS 11 - 8.8",
     "specs": "LENOVO LEGION GO Z1 EXTREME 8APU1 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
@@ -2134,7 +836,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd184",
+    "id": "pd66",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G17 RYZEN 9 - 7845HX 32GB RAM 1TB SSD SIN TARJETA VIDEO LEER",
     "specs": "ASUS ROG STRIX G713PV OPEN BOX · El equipo no podemos instalar drivers de la tarjeta de video. · ESTADO 8/10 · ESPECIFICACIONES TECNICAS: · Pantalla: 17,3\" 240Hz 3ms WQHD (2560x1440) Pantalla antirreflejo (100% DCI-P3) · Tarjeta gráfica: No GDDR6 con ROG Boost hasta 2420MHz a 140W (2370MHz Boost Clock+50MHz OC, 115W+25W Dynamic Boost)",
@@ -2145,7 +847,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd185",
+    "id": "pd67",
     "source": "planeta-gamer",
     "name": "ASUS ROG FLOW X13 RYZEN 9-7900HS 16GB RAM 512GB SSD TOUCH X360 - 13.3",
     "specs": "X13 GV302XA - 7940HS · Especificaciones técnicas",
@@ -2153,6 +855,952 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XzE5JSLnL._AC_SX679.jpg?v=1719682863",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XzE5JSLnL._AC_SX679.jpg?v=1719682863",
     "url": "https://planetadigitalec.com/products/asus-rog-flow-x13-ryzen-9-7900hs-16gb-ram-512gb-ssd-touch-x360-13-3",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd68",
+    "source": "planeta-gamer",
+    "name": "LENOVO LOQ GAMING, RYZEN 5-7235HS, NVIDIA 4050 , 12GB RAM, 512GB SSD 15,6 \"",
+    "specs": "Marca: Lenovo · Serie y modelo: LOQ 83JC00GKUS · Color: Gris · Tipo: Laptop Gaming · Marca: AMD · Línea: Ryzen 5",
+    "price": 1100,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
+    "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-ryzen-5-7235hs-nvidia-4050-16gb-ram-512gb-ssd-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd69",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS GAMING, 16GB RAM, 512GB SSD, Intel Core i5-13420H RTX 4050, T.Video 6GB",
+    "specs": "HP VICTUS 15-0032DX · Especificaciones técnicas · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm.",
+    "price": 1100,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81T5GijquOL._AC_SX466.jpg?v=1738350210",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81T5GijquOL._AC_SX466.jpg?v=1738350210",
+    "url": "https://planetadigitalec.com/products/hp-victus-gaming-16gb-ram-512gb-ssd-intel-core-i5-13420h-rtx-4050-t-video-6gb",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd70",
+    "source": "planeta-gamer",
+    "name": "Acer Nitro V15, I7-13th, Nvidia 4050 6GB, 16GB, 512GB SSD, 15.6Pulg",
+    "specs": "Acer Nitro ANV15-51-789J Especificaciones tecnicas: · Pantalla: 15.6\" IPS (1920 x 1080p) · Procesador: Intel Core i7-13620H (hasta 4.90 GHz, 10 cores) · Memoria RAM: 16 GB DDR5 · Memoria de almacenamiento: 512G B SSD PCIe NVMe M.2 (2X256GB) · Gráficos: NVIDIA GeForce RTX 4050 8 GB GDDR6",
+    "price": 1160,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_2_960x_4a19f5a0-70d7-449a-a34f-e02f7eb4fa05.webp?v=1740593882",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_2_960x_4a19f5a0-70d7-449a-a34f-e02f7eb4fa05.webp?v=1740593882",
+    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i7-13th-nvidia-4050-8gb-16gb-512gb-ssd-15-6pulg",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd71",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS RYZEN 5 8645HS, 16GB RAM, 512GB SSD, VIDEO RTX 4050 6GB 15.6''",
+    "specs": "15-FB2082WM · ESPECIFICACIONES TECNICAS :",
+    "price": 1180,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XtjSj8REL._AC_SX679.jpg?v=1716931826",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51XtjSj8REL._AC_SX679.jpg?v=1716931826",
+    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-5-8645hs-16gb-ram-512gb-ssd-video-rtx-4050-6gb-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd72",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA 15 I7 13VA 512GB SSD 16GB RAM , RTX 4050 15,6''",
+    "specs": "Katana 15-B13Vfk · Especificaciones técnicas · Procesador: Intel Core i7-13620H (Frecuencia hasta 4.60 GHz, 24MB de caché, 10 núcleos, 16 hilos). · Memoria RAM: 16 GB DDR4 · Disco: 512 GB SSD M.2 · Tarjeta de video dedicada: NVIDIA GeForce RTX 4050 6GB",
+    "price": 1180,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71q1tX7SB3L._AC_SL1500.jpg?v=1759175804",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71q1tX7SB3L._AC_SL1500.jpg?v=1759175804",
+    "url": "https://planetadigitalec.com/products/msi-katana-15-b13v-intel-core-i7-13-va-1tb-ssd-32gb-t-video-6gb-gaming-15-6-copia",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd73",
+    "source": "planeta-gamer",
+    "name": "DELL PRO 14 PLUS ULTRA 7 265U 32GB RAM 512GB SSD 14\"",
+    "specs": "Basada en arquitectura Intel Xe-LPG · Compatible con DirectX 12 Ultimate · Aceleración por IA integrada · Ideal para edición de fotografías, diseño gráfico, multimedia y gaming ligero · Soporta múltiples monitores de alta resolución · Acelera funciones de inteligencia artificial",
+    "price": 1200,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/31PtZDgX2CL._AC_SX466.jpg?v=1782936936",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/31PtZDgX2CL._AC_SX466.jpg?v=1782936936",
+    "url": "https://planetadigitalec.com/products/dell-pro-14-plus-ultra-7-265u-32gb-ram-513gb-ssd-14",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd74",
+    "source": "planeta-gamer",
+    "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4050 6GB, 15,6pulg",
+    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
+    "price": 1200,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
+    "url": "https://planetadigitalec.com/products/msi-cyborg-i7-13va-32gb-ram-512gb-ssd-nvidia-4050-6gb-15-6pulg",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd75",
+    "source": "planeta-gamer",
+    "name": "Lenovo LOQ Gaming, Ryzen 7-7840HS, Nvidia 4050 6GB, 16GB Ram, 512GB",
+    "specs": "USB-C 3.2 Gen 2 (10Gbps, DisplayPort™ 1.4, 140W power delivery) · Headphone / mic combo · USB-A 2.0 · Ethernet (RJ45) · 2x USB-A 3.2 Gen 2 (10Gbps) · HDMI 2.1",
+    "price": 1200,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/Laptop-Lenovo-Loq-15aph8-82xt001nus-008345-3_png_73826b94-d732-4d18-9f9a-a49e621dd8fa.webp?v=1730231304",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/Laptop-Lenovo-Loq-15aph8-82xt001nus-008345-3_png_73826b94-d732-4d18-9f9a-a49e621dd8fa.webp?v=1730231304",
+    "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-laptop-ryzen-7-7840hs-nvidia-4050-8gb-16gb-ram-512gb",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd76",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS RYZEN 7 7445 HS 16GB RAM 512GB SSD RTX 4050 15,6 \"",
+    "specs": "HP VICTUS 15FB3093DX · ESPECIFICACIONES TECNICAS · Procesador: AMD Ryzen™ 7 7445HS (alto rendimiento, ideal para gaming, edición y multitarea exigente) · Núcleos / Hilos: 8 núcleos / 16 hilos · Memoria RAM: 16 GB DDR5 SODIMM SDRAM (alta velocidad para juegos, productividad y creación de contenido) · Almacenamiento: 512 GB SSD NVMe PCIe® (arranque rápido y tiempos de carga reducidos)",
+    "price": 1200,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-3.jpg?v=1780771116",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-3.jpg?v=1780771116",
+    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-7-7445-hs-16gb-ram-512gb-ssd-rtx-4050-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd77",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF F16 CORE 5 16GB RAM 512GB SSD RTX 4050 15,6\"",
+    "specs": "MODELO: ASUS TUF Gaming F16 FX607VU · ESPECIFICACIONES TECNICAS · MEMORIA RAM: 16 GB DDR5-5600 MHz SO-DIMM, doble canal, ampliable hasta 64 GB . · ALMACENAMIENTO: 512 GB SSD M.2 NVMe PCIe 4.0. Rápido arranque de Windows y carga de juegos/programas. · 🎮 TECNOLOGÍAS: • Ray Tracing • DLSS • NVIDIA Reflex • MUX Switch • Advanced Optimus · PANTALLA: 16 pulgadas, WUXGA 1920 × 1200 , relación 16:10, IPS-level, antirreflejo, 144 Hz , G-SYNC y tiempo de respuesta de 7 ms. Cobertura NTSC 45%.",
+    "price": 1200,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466_141094df-ca0c-4ef2-8626-d6b7d5f1f4e6.jpg?v=1790806117",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466_141094df-ca0c-4ef2-8626-d6b7d5f1f4e6.jpg?v=1790806117",
+    "url": "https://planetadigitalec.com/products/asus-tuf-f16-core-5-16gb-ram-512gb-ssd-rtx-4050-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd78",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO V15 I7-13VA 16GB RAM 512GB SSD RTX 4060 GAMING - 15.6",
+    "specs": "ACER NITRO V15 ANV15-51 · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i7-13620H de 13ª generación, 10 núcleos, 16 hilos, 24 MB de caché, hasta 4.90 GHz · Memoria RAM: 16GB DDR5 · Almacenamiento: 512GB SSD PCIe NVMe 4.0 M.2 · Tarjeta gráfica: NVIDIA® GeForce RTX™ 4060 con 8GB GDDR6 dedicados",
+    "price": 1270,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466.jpg?v=1750102609",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466.jpg?v=1750102609",
+    "url": "https://planetadigitalec.com/products/acer-nitro-v-i7-13va-16gb-ram-512gb-ssd-rtx-4060-gaming-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd79",
+    "source": "planeta-gamer",
+    "name": "MSI CYBORG I7-13va, 16GB RAM, 512GB SSD, Nvidia 4060 8GB, 15,6pulg",
+    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
+    "price": 1270,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
+    "url": "https://planetadigitalec.com/products/msi-cyborg-i7-13va-16gb-ram-512gb-ssd-nvidia-4060-8gb-15-6pulg",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd80",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO VI5 I5-13VA 16GB RAM 512GB SSD RXT 5050 15.6''",
+    "specs": "ACER NITRO VI5 - ANV15-52 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1280,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466_63d0afb9-ddc1-4c8a-b2ec-c7ee9ceebba5.jpg?v=1770661956",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61JyxiKucCL._AC_SX466_63d0afb9-ddc1-4c8a-b2ec-c7ee9ceebba5.jpg?v=1770661956",
+    "url": "https://planetadigitalec.com/products/acer-nitro-vi5-13va-16gb-ram-512gb-ssd-rxt-5050-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd81",
+    "source": "planeta-gamer",
+    "name": "ASUS VIVOBOOK PRO ULTRA 9 16GB RAM 512Gb SSD RTX 6GB OLED 15.6\"",
+    "specs": "15N6506MJ - 185H · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1280,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61e9lwZE90L._AC_SX466.jpg?v=1738263041",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61e9lwZE90L._AC_SX466.jpg?v=1738263041",
+    "url": "https://planetadigitalec.com/products/asus-vivobook-pro-ultra-9-24gb-ram-2tb-ssd-rtx-6gb-oled-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd82",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF A16 RYZEN 7 - 7445HS 16GB RAM 512GB SSD RTX 4050 16\"",
+    "specs": "ASUS TUF A16 FA607N · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1300,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
+    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-7-7445hs-16gb-ram-512gb-ssd-rtx-4050-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd83",
+    "source": "planeta-gamer",
+    "name": "LENOVO LOQ RYZEN 7-8000HS 16GB RAM 512GB SSD RTX 4050 WINDOWS 11 - 15.6",
+    "specs": "LENOVO LOQ RYZEN 7 - 8845 HS · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 1300,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81oevc8aUkL._AC_SY355.jpg?v=1742336865",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81oevc8aUkL._AC_SY355.jpg?v=1742336865",
+    "url": "https://planetadigitalec.com/products/lenovo-loq-ryzen-7-8000hs-16gb-ram-512gb-ssd-rtx-4050-windows-11-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd84",
+    "source": "planeta-gamer",
+    "name": "LENOVO LOQ I5 13VA 16GB RAM 512Gb SSD RTX 5050 15,6\"",
+    "specs": "Arquitectura NVIDIA Blackwell · Ray Tracing de última generación para gráficos ultra realistas · NVIDIA DLSS 4 con generación de fotogramas mediante IA · NVIDIA Reflex para menor latencia en juegos competitivos · 15.6 pulgadas · Resolución Full HD (1920 × 1080)",
+    "price": 1320,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/LOQ_15IRX10_CT1_01_1.jpg?v=1782938819",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/LOQ_15IRX10_CT1_01_1.jpg?v=1782938819",
+    "url": "https://planetadigitalec.com/products/lenovo-loq-i5-13va-16gb-ram-1tb-ssd-rtx-5050-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd85",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF A16 RYZEN 7 170 16GB RAM 512GB SSD RTX 4050 16\"",
+    "specs": "8 núcleos / 16 hilos. · Frecuencia base de 3,2 GHz. · Frecuencia máxima de hasta 4,75 GHz. · 20 MB de caché total. · Arquitectura de alto rendimiento diseñada para portátiles. · Excelente capacidad para ejecutar varias aplicaciones simultáneamente.",
+    "price": 1350,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51AkE6wtmTL._AC_SX466.jpg?v=1793218104",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51AkE6wtmTL._AC_SX466.jpg?v=1793218104",
+    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-7-170-16gb-ram-512gb-ssd-rtx-4050-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd86",
+    "source": "planeta-gamer",
+    "name": "DELL ALIENWARE 15 RYZEN 5 220 16GB RAM 512GB SSD RTX 4050 15,3\"",
+    "specs": "6 núcleos / 12 hilos · Frecuencia máxima de hasta 4.9 GHz · 22 MB de caché total · TDP de 28 W · Gráficos integrados AMD Radeon 740M · 16 GB DDR5",
+    "price": 1350,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H9l9lZDAL._AC_SX466.jpg?v=1790017923",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71H9l9lZDAL._AC_SX466.jpg?v=1790017923",
+    "url": "https://planetadigitalec.com/products/dell-alienware-15-ryzen-5-220-16gb-ram-512gb-ssd-rtx-4050-15-3",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd87",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA I7 - 14VA 512GB SSD 16GB RAM, NVIDIA 5050 GAMING 15,6\"",
+    "specs": "ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA · AV. CHECOSLOVAQUIA Y SUIZA EDIFICIO SALOME PLANTA BAJA, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10:00 AM A 5:30 PM. TEL 0939137252",
+    "price": 1350,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/MSI-KATANA-15-HX-i7-5050-WEB-600x600.png?v=1764794156",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/MSI-KATANA-15-HX-i7-5050-WEB-600x600.png?v=1764794156",
+    "url": "https://planetadigitalec.com/products/msi-katana-15-i7-14va-512gb-ssd-16gb-ram-nvidia-5050-gaming-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd88",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF F16 I7 13VA 16GB RAM 512GB SSD RTX 4050 15,6\"",
+    "specs": "Procesador: Intel® Core™ i7-13620H de 13.ª generación (alto rendimiento para gaming, edición y multitarea) · Núcleos / Hilos: 10 núcleos (6 de rendimiento + 4 de eficiencia) / 16 hilos · Frecuencia Máxima: Hasta 4.90 GHz · Memoria Caché: 24 MB Intel Smart Cache · Memoria RAM: 16 GB DDR5 · Almacenamiento: 512 GB SSD M.2 NVMe PCIe 4.0",
+    "price": 1360,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466.jpg?v=1785791569",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71ZEi4fMrzL._AC_SX466.jpg?v=1785791569",
+    "url": "https://planetadigitalec.com/products/asus-tuf-f16-i7-13vav16gb-ram-512gb-ssd-rtx-4050-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd89",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO V16 CORE 7 240H 16GB RAM 512GB SSD RTX 5050 16",
+    "specs": "10 núcleos / 16 hilos. · Frecuencia máxima de hasta 5.2 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura híbrida: 6 núcleos de rendimiento (P-cores) y 4 núcleos de eficiencia (E-cores). · Buen rendimiento para juegos modernos, programación, edición de video y multitarea exigente. · Permite ejecutar aplicaciones pesadas y trabajar con varios programas simultáneamente.",
+    "price": 1370,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71bemAPYnxL._AC_SX466.jpg?v=1792786303",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71bemAPYnxL._AC_SX466.jpg?v=1792786303",
+    "url": "https://planetadigitalec.com/products/acer-nitro-v16-core-7-240h-16gb-ram-512gb-ssd-rtx-5050-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd90",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF A15 RYZEN 5 - 7535HS 16GB RAM 1TB SSD RTX 4060 8GB 16\"",
+    "specs": "ASUS TUF A16 FA507N · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1380,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51FT1Fy-LqL._AC_SL1080_600x600_3ca00deb-f13f-4056-bb5e-d4756a1c87ad.webp?v=1761242322",
+    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-5-7535hs-16gb-ram-512gb-ssd-rtx-4060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd91",
+    "source": "planeta-gamer",
+    "name": "DELL INSPIRON 16 7640 ULTRA 7 24 GB RAM 1 TB SSD RTX 4060 16\"",
+    "specs": "DELL INSPIRON 16 7640 155H · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1380,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71gsS9LIKsL._AC_SX466.jpg?v=1769278433",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71gsS9LIKsL._AC_SX466.jpg?v=1769278433",
+    "url": "https://planetadigitalec.com/products/dell-inspiron-16-7640-ultra-7-24-gb-ram-1-tb-ssd-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd92",
+    "source": "planeta-gamer",
+    "name": "MSI CYBORG I7-13va, 16GB RAM, 1TB SSD, Nvidia 4060 8GB, 15,6pulg",
+    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOPS · Nuestro local está ubicado en el sur de Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
+    "price": 1380,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614ZMzgvyiL.__AC_SY300_SX300_QL70_FMwebp.webp?v=1727560597",
+    "url": "https://planetadigitalec.com/products/msi-cyborg-i7-13va-32gb-ram-1tb-ssd-nvidia-4060-8gb-15-6pulg",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd93",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS RYZEN AI 7 350 16GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "Wi-Fi 6E · Bluetooth® 5.3 · 1 × USB-C (10 Gbps, DisplayPort™ 1.4, HP Sleep & Charge) · 2 × USB-A (5 Gbps) · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet",
+    "price": 1390,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/614OLGZtdtL._AC_SX466_ae6787c0-8046-4934-950a-6385408a8c3b.jpg?v=1784229534",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/614OLGZtdtL._AC_SX466_ae6787c0-8046-4934-950a-6385408a8c3b.jpg?v=1784229534",
+    "url": "https://planetadigitalec.com/products/hp-victus-ryzen-ai-7-350-16gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd94",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO V15 I7 13VA 512GB SSD 16GB RAM RTX 5050 15,6\"",
+    "specs": "ACER NITRO V15 - ANV15-52 · ESPECIFICACIONES TECNICAS · Memoria RAM: 16 GB DDR5 (fluidez óptima para juegos, trabajo y uso intensivo) · Almacenamiento: 512GB SSD NVMe (arranque rápido, cargas instantáneas y amplio espacio) · Sistema operativo: Windows 11 Home · Pantalla: 15.6” Full HD (1920 × 1080) Panel de alta definición (buena calidad de imagen) Frecuencia optimizada para gaming Relación 16:9 Acabado antirreflejo",
+    "price": 1400,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/acer-nitro-v-15-anv15-52-non-fingerprint-with-backlit-on-wp-black-02_10.webp?v=1778274381",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/acer-nitro-v-15-anv15-52-non-fingerprint-with-backlit-on-wp-black-02_10.webp?v=1778274381",
+    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i7-13va-1tb-ssd-16gb-ram-rtx-5050-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd95",
+    "source": "planeta-gamer",
+    "name": "HP OMEN SLIM ULTRA 5 225H 16GB RAM 1TB SSD RTX 5050 16\"",
+    "specs": "Marca: Intel · Procesador: Intel Core Ultra 5 225H · Generación: Intel Core Ultra Serie 2 — Arrow Lake · Núcleos: 14 núcleos 4 Performance Cores 8 Efficient Cores 2 Low Power Efficient Cores · 4 Performance Cores · 8 Efficient Cores",
+    "price": 1430,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-16-Slim-Gaming-Laptop-Intel-Core-Ultra-5-225h-16GB-RAM-1-TB-SSD-Nvidia-5050-Black_3f3481c3-547c-48e9-ad29-17e0227b92a5.43fb.avif?v=1787763116",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-16-Slim-Gaming-Laptop-Intel-Core-Ultra-5-225h-16GB-RAM-1-TB-SSD-Nvidia-5050-Black_3f3481c3-547c-48e9-ad29-17e0227b92a5.43fb.avif?v=1787763116",
+    "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-5-225h-16gb-ram-1-tb-ssd-rtx-5050-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd96",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA A17 RYZEN 9 - 8945HS 32 GB RAM 1TB SSD RTX 4050 - 17",
+    "specs": "MSI KATANA A17 Ai B8VE · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1490,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355_1200x1200_e5ae0e96-a1ca-4914-9c78-4ec1824a2cca.jpg?v=1758911435",
+    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32-gb-ram-1tb-ssd-rtx-4050-17",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd97",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS I7-13VA 32GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 16\"",
+    "specs": "Procesador Intel® Core™ i7 13520H de 13va generación · Windows 11 Home · Unidad de estado sólido PCIe® Gen4 NVMe™ TLC M.2 de 1 TB · 16.1 · NVIDIA® GeForce RTX™ 4060",
+    "price": 1500,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/16-r0073cl_png.webp?v=1743101531",
+    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-32gb-ram-1tb-ssd-rtx-4060-windows-11-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd98",
+    "source": "planeta-gamer",
+    "name": "HP OMEN I7 14VA 32GB RAM 512GB SSD RTX 4060 16\"",
+    "specs": "16 núcleos / 24 hilos · Frecuencia base de 2.20 GHz · Frecuencia máxima de hasta 5.2 GHz · 30 MB de caché Intel Smart Cache · Arquitectura híbrida: núcleos de rendimiento (P-cores) y eficiencia (E-cores) · Excelente rendimiento para gaming, multitarea, edición de video y aplicaciones profesionales exigentes.",
+    "price": 1500,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81I-GqmwgFL._AC_SX466_483d14e8-9882-441d-bfea-d0a292e6ed5d.jpg?v=1792877975",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81I-GqmwgFL._AC_SX466_483d14e8-9882-441d-bfea-d0a292e6ed5d.jpg?v=1792877975",
+    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-512gb-ssd-rtx-4060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd99",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS I7-13VA, Nvidia 5050 8GB, 15.6Pulg 32GB RAM, 512GB SSD",
+    "specs": "Procesador: Intel Core i7-13620H de 13.ª Generación (10 núcleos, hasta 4.9 GHz) · Memoria RAM: 32GB DDR5 5200 MHz · Almacenamiento: 512GB PCIe 4.0 NVMe M.2 SSD · Pantalla: 15.6\" IPS Full HD (1920 × 1080) · Frecuencia de actualización: 144Hz · Brillo: 300 nits",
+    "price": 1500,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/1761668974_1925489.jpg?v=1784669357",
+    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-nvidia-5050-8gb-15-6pulg-32gb-ram-512gb-ssd",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd100",
+    "source": "planeta-gamer",
+    "name": "ALIENWARE 16 AURORA CORE 7 16GB RAM 1TB SSD RTX 5050 WINDOWS 11 16\"",
+    "specs": "Procesador: Intel Core 7 240H, 10 núcleos, 16 hilos, hasta 5.2 GHz · Memoria RAM: 16GB DDR5 5600 MT/s · Disco: 1TB SSD PCIe NVMe M.2 · Tarjeta de video: NVIDIA GeForce RTX 5050 8GB GDDR7 · Sistema operativo: Windows 11 Home · Pantalla: 16\" WQXGA (2560 x 1600), 120Hz, 300 nits, 100% sRGB, ComfortView Plus",
+    "price": 1520,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71oM7NX7_yL._AC_SX466.jpg?v=1768940959",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71oM7NX7_yL._AC_SX466.jpg?v=1768940959",
+    "url": "https://planetadigitalec.com/products/alienware-16-aurora-core-7-16gb-ram-1tb-ssd-rtx-5050-windows-11-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd101",
+    "source": "planeta-gamer",
+    "name": "HP VICTUS I7 13VA 16GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "13.ª generación Intel. · 10 núcleos (6 de rendimiento + 4 de eficiencia). · 16 hilos de procesamiento. · Frecuencia máxima de hasta 4.90 GHz . · 24 MB de caché Intel Smart Cache. · Excelente rendimiento para gaming, productividad y multitarea.",
+    "price": 1530,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/47748c28098b54f53b2a801aa559ab5a-hi.jpg?v=1795560007",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/47748c28098b54f53b2a801aa559ab5a-hi.jpg?v=1795560007",
+    "url": "https://planetadigitalec.com/products/hp-victus-i7-13va-16gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd102",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO RYZEN 7 260W 16GB RAM 1TB SSD RXT 5060 16''",
+    "specs": "ACER NITRO V16S AI ANV16S-41 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1540,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81ozFwh4fGL._AC_SX466_e19c7b57-fa37-4282-a583-adab4ab64275.jpg?v=1772554761",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81ozFwh4fGL._AC_SX466_e19c7b57-fa37-4282-a583-adab4ab64275.jpg?v=1772554761",
+    "url": "https://planetadigitalec.com/products/acer-nitro-ryzen-7-260w-32gb-ram-1tb-ssd-rxt-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd103",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG FLOW Z13 I9-13VA 16GB RAM 1TB SSD RTX 4050 - 13.3\"",
+    "specs": "GZ301VU · ESPECIFICACIONES TECNICAS:",
+    "price": 1550,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/617sKVfH4qL._UF894_1000_QL80.jpg?v=1753977127",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/617sKVfH4qL._UF894_1000_QL80.jpg?v=1753977127",
+    "url": "https://planetadigitalec.com/products/asus-rog-flow-z13-i9-13va-16gb-ram-1tb-ssd-rtx-4050-13-3-copia",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd104",
+    "source": "planeta-gamer",
+    "name": "ASUS VIVOBOOK 16X I9-13VA 32GB RAM 1TB SSD RTX 4050 - 16\"",
+    "specs": "ASUS VIVOBOOK 16X · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 1550,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tCc_B4KeL._AC_SX466.jpg?v=1746814676",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tCc_B4KeL._AC_SX466.jpg?v=1746814676",
+    "url": "https://planetadigitalec.com/products/asus-vivobook-16x-i9-13va-32gb-ram-1tb-ssd-rtx-4050-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd105",
+    "source": "planeta-gamer",
+    "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5050 15,6 \"",
+    "specs": "MSI BYBORG 15 B2RWEKG · ESPECIFICACIONES TECNICAS · Procesador: AMD Ryzen™ 7 7445HS (alto rendimiento, ideal para gaming, streaming y creación de contenido) · Núcleos / Hilos: 8 núcleos / 16 hilos · Memoria RAM: 32 GB DDR5 SODIMM SDRAM (alta velocidad, ideal para multitarea y juegos modernos) · Almacenamiento: 1 TB SSD NVMe PCIe® (arranque rápido y cargas casi instantáneas)",
+    "price": 1550,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/mtec_msi_cyborg_15_b2rwekg_laptop_gaming_1.webp?v=1780771932",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/mtec_msi_cyborg_15_b2rwekg_laptop_gaming_1.webp?v=1780771932",
+    "url": "https://planetadigitalec.com/products/msi-cyborg-15-core-7-240h-32gb-ram-1tb-ssd-rtx-5050c15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd106",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO VI6 RYZEN 7 AI 350W 16GB RAM 1 TB SSD RXT 5060 16''",
+    "specs": "ACER NITRO VI6 RYZEN AI 7 350W · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1570,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/713iTOC5pvL._AC_SX466.jpg?v=1765391338",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/713iTOC5pvL._AC_SX466.jpg?v=1765391338",
+    "url": "https://planetadigitalec.com/products/acer-nitro-vi6-ryzen-ai-7-350w-16gb-ram-1-tb-ssd-rxt-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd107",
+    "source": "planeta-gamer",
+    "name": "HP OMEN I7 14VA 32GB RAM 1TB SSD RTX 4070 15,6\"",
+    "specs": "20 núcleos y 28 hilos. · Frecuencia base de 1,5 GHz aproximadamente. · Frecuencia máxima de hasta 5,5 GHz con Intel® Turbo Boost. · 33 MB de caché Intel Smart Cache. · Arquitectura híbrida: 8 núcleos de rendimiento y 12 núcleos de eficiencia. · Excelente capacidad para ejecutar videojuegos exigentes y aplicaciones profesionales.",
+    "price": 1630,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-OMEN-Gaming-Laptop-Intel-i7-14700HX-32-GB-DDR5-Ram-1-TB-PCle-SSD-16-1-FHD-1920x1080-Nvidia-G-Force-RTX-4070-W11-Pro_fb68afa3-c0ae-4f.avif?v=1793217241",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/HP-OMEN-Gaming-Laptop-Intel-i7-14700HX-32-GB-DDR5-Ram-1-TB-PCle-SSD-16-1-FHD-1920x1080-Nvidia-G-Force-RTX-4070-W11-Pro_fb68afa3-c0ae-4f.avif?v=1793217241",
+    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-1tb-ssd-rtx-4070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd108",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA A17 RYZEN 9 - 8000HS 32 GB RAM 1TB SSD RTX 4070 - 17",
+    "specs": "MSI KATANA A17 RYZEN 9 -AiB8VG · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 1640,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355.jpg?v=1743626211",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71Zcl_FFsSL._AC_SY355.jpg?v=1743626211",
+    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8000hs-64gb-ram-1tb-ssd-rtx-4070-17-copia",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd109",
+    "source": "planeta-gamer",
+    "name": "DELL ALIENWARE 16 AURORA , CORE 7 240H , 16 GB RAM , 1TB SSD RTX 5060 16 \"",
+    "specs": "Marca: Dell Alienware · Serie y modelo: 16 AURORA AC16250 · Color: Azul · Tipo: Laptop Gaming · Marca: Intel · Línea: Core 7",
+    "price": 1650,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ALIENWARE.png?v=1773180510",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ALIENWARE.png?v=1773180510",
+    "url": "https://planetadigitalec.com/products/dell-alienware-16-aurora-core-7-240h-16-gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd110",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO V16 Core 7 240H, Nvidia 5060, 16GB, 1TB",
+    "specs": "Modelo: Acer Gaming Nitro V16 AI ANV16-72 · Memoria RAM: 32 GB DDR5 (altísima velocidad, perfecta para juegos AAA, streaming y edición profesional) · Almacenamiento: 1 TB SSD NVMe (arranque ultra rápido, carga instantánea de juegos y amplio espacio para archivos pesados) · Sistema operativo: Windows 11 Home · Pantalla: · Refrigeración: Sistema avanzado de doble ventilador Acer Nitro (mantiene temperaturas estables en sesiones largas de gaming)",
+    "price": 1660,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61AEP51n1eL._AC_SL1500.jpg?v=1779316272",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61AEP51n1eL._AC_SL1500.jpg?v=1779316272",
+    "url": "https://planetadigitalec.com/products/acer-nitro-core-7-240h-nvidia-5060-16gb-1tb",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd111",
+    "source": "planeta-gamer",
+    "name": "MSI KATANA A17 RYZEN 9 8945HS 32GB RAM 1TB SSD RTX 4060 17\"",
+    "specs": "8 núcleos / 16 hilos. · Frecuencia máxima de hasta 5.2 GHz . · 16 MB de caché L3. · Arquitectura Zen 4. · Excelente rendimiento para gaming, multitarea, programación, edición de video y diseño profesional. · 32 GB RAM DDR5.",
+    "price": 1660,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/BZ0AD2505150G8ZQW2D.jpg?v=1796422191",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/BZ0AD2505150G8ZQW2D.jpg?v=1796422191",
+    "url": "https://planetadigitalec.com/products/msi-katana-a17-ryzen-9-8945hs-32gb-ram-1tb-ssd-rtx-4060-17",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd112",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 RYZEN 7- 260W 16GB RAM 512Gb SSD RTX 5060 15,6 \"",
+    "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1700,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81iyX5WMqCL._AC_SX466.jpg?v=1771517899",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81iyX5WMqCL._AC_SX466.jpg?v=1771517899",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ryzen-7-260w-32gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd113",
+    "source": "planeta-gamer",
+    "name": "HP OMEN I7 14VA 32GB RAM 1 TB SSD RTX 4070 15,6\"",
+    "specs": "20 núcleos / 28 hilos · 8 núcleos de rendimiento (P-cores) y 12 núcleos de eficiencia (E-cores). · Frecuencia máxima de hasta 5.5 GHz . · 33 MB de caché Intel Smart Cache. · Diseñado para gaming de alto rendimiento, edición de video, programación y multitarea exigente. · Excelente capacidad para ejecutar juegos y aplicaciones profesionales simultáneamente.",
+    "price": 1700,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SN67JXSRL._AC_SX466.jpg?v=1792878380",
+    "url": "https://planetadigitalec.com/products/hp-omen-i7-14va-32gb-ram-1-tb-ssd-rtx-4070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd114",
+    "source": "planeta-gamer",
+    "name": "ACER NITRO V15 I9 13VA 32GB RAM, 1TB SSD RTX 5060 15,6\"",
+    "specs": "Hasta 5.40 GHz con Intel® Turbo Boost · 24 MB de Intel® Smart Cache · Arquitectura NVIDIA Blackwell de última generación · Ray Tracing para iluminación y gráficos ultra realistas · DLSS 4 con generación de fotogramas mediante IA · NVIDIA Reflex para menor latencia en juegos competitivos",
+    "price": 1750,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-5.jpg?v=1782838747",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-5.jpg?v=1782838747",
+    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i9-13va-32gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd115",
+    "source": "planeta-gamer",
+    "name": "MSI CYBORG 15 CORE 7 240H 32GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "MSI CYBORG 15 · ESPECIFICACIONES TECNICAS · ⚡ Procesador: Intel® Core™ 7 240H (10 Núcleos / 16 Hilos, hasta 5.2 GHz) · 🧠 Memoria RAM: 32GB DDR5 5600 MHz (2×16GB, Expandible hasta 96GB) · 💾 Almacenamiento: 1TB SSD NVMe PCIe Gen4 · 🎮 Tarjeta Gráfica: NVIDIA GeForce RTX 5060 Laptop 8GB GDDR7",
+    "price": 1780,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71AwQ2OES5L._AC_SX466.jpg?v=1786032113",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71AwQ2OES5L._AC_SX466.jpg?v=1786032113",
+    "url": "https://planetadigitalec.com/products/msi-cyborg-15-core-7-240h-32gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd116",
+    "source": "planeta-gamer",
+    "name": "ASUS V16 CORE 7 16GB RAM 1TB SSD RTX 5070 16\"",
+    "specs": "Wi-Fi 6 · Bluetooth 5.3 · 1 × USB-C 3.2 Gen 1 · 2 × USB-A 3.2 Gen 1 · 1 × USB 2.0 · 1 × HDMI",
+    "price": 1780,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_v16_v3607vh_rp058-1-scaled.webp?v=1783544288",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_v16_v3607vh_rp058-1-scaled.webp?v=1783544288",
+    "url": "https://planetadigitalec.com/products/asus-v16-core-7-16gb-ram-1tb-ssd-rtx-5070-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd117",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF A17 RYZEN 9 7940 HS 32GB 1TB SSD RTX 4060 17\"",
+    "specs": "ASUS TUF A17 FA707XV · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 1780,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/descarga_df36d827-2131-4b8e-b533-c7005f94069a.png?v=1771709432",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/descarga_df36d827-2131-4b8e-b533-c7005f94069a.png?v=1771709432",
+    "url": "https://planetadigitalec.com/products/asus-tuf-a17-ryzen-9-7940-hs-32gb-1tb-ssd-rtx-4060-17",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd118",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG FLOW Z13 I9 13VA 16GB RAM 1TB SSD RTX 4060 13,3\"",
+    "specs": "14 núcleos / 20 hilos (6 Performance + 8 Efficient) · Frecuencia máxima de hasta 5.4 GHz · 24 MB de caché Intel Smart Cache · Alto rendimiento para gaming, multitarea, edición y aplicaciones exigentes · 16 GB RAM · Memoria de alto rendimiento para multitarea, gaming y productividad",
+    "price": 1800,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/V0F3D2407101BQLDYE5.jpg?v=1795284340",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/V0F3D2407101BQLDYE5.jpg?v=1795284340",
+    "url": "https://planetadigitalec.com/products/asus-rog-flow-z13-i9-13va-16gb-ram-1tb-ssd-rtx-4060-13-3",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd119",
+    "source": "planeta-gamer",
+    "name": "ACER PREDATOR HELIOS NEO 14 ULTRA 9 16GB RAM 1TB SSD RTX 4070 14\"",
+    "specs": "16 núcleos / 22 hilos. · Frecuencia máxima de hasta 5.1 GHz. · 24 MB de caché Intel Smart Cache. · Arquitectura Intel Meteor Lake. · Tecnología de fabricación Intel 4. · Incorpora NPU Intel AI Boost para tareas de inteligencia artificial.",
+    "price": 1800,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81_BYKUFf_L._AC_SX466.jpg?v=1794064853",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81_BYKUFf_L._AC_SX466.jpg?v=1794064853",
+    "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-14-ultra-9-16gb-ram-1tb-ssd-rtx-4070-14",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd120",
+    "source": "planeta-gamer",
+    "name": "HP OMEN SLIM ULTRA 9 1TB SSD 16GB RAM RTX 5070 15,6\"",
+    "specs": "HP OMEN SLIM 16-AN0119NR · ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ Ultra 9 285H (alto rendimiento de nueva generación con IA, ideal para gaming y multitarea pesada) · Núcleos / Hilos: 16 núcleos híbridos (alto rendimiento + eficiencia optimizada) · Memoria RAM: 16 GB DDR5 (alta velocidad, ideal para juegos modernos y trabajo profesional) · Almacenamiento: 1 TB SSD PCIe® Gen4 NVMe (arranque ultra rápido y gran capacidad para juegos y archivos)",
+    "price": 1860,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81EQ4Hev9nL._AC_SX466.jpg?v=1778521321",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81EQ4Hev9nL._AC_SX466.jpg?v=1778521321",
+    "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-9-1tb-ssd-16gb-ram-rtx-5070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd121",
+    "source": "planeta-gamer",
+    "name": "MSI CYBORG ULTRA 7 155H 64GB RAM 1TB SSD RTX 4060 15,6\"",
+    "specs": "6 núcleos de rendimiento (Performance) · 8 núcleos de eficiencia (Efficient) · 2 núcleos de ultra baja potencia (Low Power Efficient) · Frecuencia Turbo de hasta 4.8 GHz · 24 MB Intel Smart Cache · Intel AI Boost (NPU) para acelerar tareas de inteligencia artificial con menor consumo energético.",
+    "price": 1900,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61bIyfAy6ZL._AC_SX466.jpg?v=1784066512",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61bIyfAy6ZL._AC_SX466.jpg?v=1784066512",
+    "url": "https://planetadigitalec.com/products/msi-cyborg-ultra-7-155h-64gb-ram-1tb-ssd-rtx-4060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd122",
+    "source": "planeta-gamer",
+    "name": "HP OMEN RYZEN 9 8940HX 1TB SSD 32GB RAM RTX 5060 16 \"",
+    "specs": "16.0\" 2K (1920 × 1200) · Panel IPS LED · Brillo de 300 nits · Frecuencia variable de 60 Hz a 144 Hz (VRR) · Relación de aspecto 16:10 · Amplios ángulos de visión",
+    "price": 1950,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81pIukY57BL._AC_SX466.jpg?v=1780524217",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81pIukY57BL._AC_SX466.jpg?v=1780524217",
+    "url": "https://planetadigitalec.com/products/hp-omen-ryzen-9-8940hx-1tb-ssd-32gb-ram-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd123",
+    "source": "planeta-gamer",
+    "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
+    "specs": "ESPECIFICACIONES TECNICAS: · GARANTIA 1 AÑO · Tamaño del área de visualización de la pantalla con pie ‎16 pulgadas · SOMOS TIENDA FISICA! ¡ENVIAMOS RAPIDO Y SEGURO! TENEMOS MAS LAPTOPS Tenemos local en Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm.",
+    "price": 1980,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51LG1--C0HL._AC_SX355.jpg?v=1737578181",
+    "url": "https://planetadigitalec.com/products/alienware-m16-ultra-7-32gb-ram-2tb-ssd-rtx-4070-windows-11-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd124",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 I7-14VA(>Ultra 7 155h) 16GB RAM 1TB SSD RTX 5060 - 16",
+    "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 1990,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i7-14va-16gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd125",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG ZEPHYRUS G16 ULTRA 9-18H 16GB RAM 1TB SSD RTX 4070 - 16",
+    "specs": "ASUS ROG ZEPHYRUS G16 GU605MI · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ROG-Zephyrus-G16-GU605MI-G16.U94070.png?v=1751666207",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ROG-Zephyrus-G16-GU605MI-G16.U94070.png?v=1751666207",
+    "url": "https://planetadigitalec.com/products/asus-rog-zephyrus-g16-ultra-9-18h-32gb-ram-1tb-ssd-rtx-4070-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd126",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 I7 14VA 32GB RAM 512GB SSD RTX 4070 16\"",
+    "specs": "Base: 2.2 GHz · Turbo Máximo: Hasta 5.2 GHz · Tamaño: 16 pulgadas · Resolución: WQXGA (2560 × 1600) (en la mayoría de configuraciones del Legion 5 16IRX9 con RTX 4070) · Relación de aspecto: 16:10 · Tasa de refresco: 165 Hz",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81DkuwU9VzL._AC_SX466.jpg?v=1783116929",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81DkuwU9VzL._AC_SX466.jpg?v=1783116929",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i7-14va-32gb-ram-512gb-ssd-rtx-4070-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd127",
+    "source": "planeta-gamer",
+    "name": "ASUS TUF F16 I7-14VA 32 GB RAM 1 TB SSD VIDEO 8GB RTX 5060 16\"",
+    "specs": "Marca: ASUS TUF · Color: Gris · Tipo: Laptop · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-7.jpg?v=1759514856",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/FOTOS-WEB-7.jpg?v=1759514856",
+    "url": "https://planetadigitalec.com/products/asus-tuf-f16-i7-14va-32-gb-ram-1-tb-ssd-video-8gb-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd128",
+    "source": "planeta-gamer",
+    "name": "HP OMEN SLIM ULTRA 7 - 255H 1TB SSD 16GB RAM RTX 5070 15,6\"",
+    "specs": "16 pulgadas · Resolución hasta WQXGA (según configuración) · Panel IPS · Relación 16:10 · Alta tasa de refresco (hasta 240 Hz según versión) · Colores precisos y amplios ángulos de visión",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/1263-portatil-hp-omen-slim-gaming-16-an0013nl-16-intel-core-ultra-7-255h-24gb-1tb-ssd-rtx-5070-freedos.webp?v=1780525214",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/1263-portatil-hp-omen-slim-gaming-16-an0013nl-16-intel-core-ultra-7-255h-24gb-1tb-ssd-rtx-5070-freedos.webp?v=1780525214",
+    "url": "https://planetadigitalec.com/products/hp-omen-slim-ultra-7-1tb-ssd-32gb-ram-rtx-5070-15-7",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd129",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION PRO 5 RYZEN 7 8745HX 1TB SSD 32GB RAM RTX 5060 15,6\"",
+    "specs": "LENOVO LEGION PRO 5 16ADR10 · ESPECIFICACIONES TECNICAS · Memoria RAM: 32 GB DDR5 (máxima fluidez para juegos, edición avanzada y trabajo profesional) · Almacenamiento: 1 TB SSD NVMe (velocidad ultra rápida y amplio espacio para archivos y juegos) · Sistema operativo: Windows 11 Home · Refrigeración: Sistema avanzado Legion ColdFront con doble ventilador y disipación eficiente para máximo rendimiento sostenido",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/e3u6nyzagi4b7ma1whiwtqzc69jbq1782687.webp?v=1778276165",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/e3u6nyzagi4b7ma1whiwtqzc69jbq1782687.webp?v=1778276165",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-pro-5-ryzen-7-8745hx-1tb-ssd-32gb-ram-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd130",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 PRO RYZEN 9 8945HX 16GB RAM 1TB SSD RTX 5060 16\"",
+    "specs": "LENOVO LEGION 5 PRO 16ADR10 · Rendimiento · Procesador Procesador AMD Ryzen™ 9 8940HX (2,40 GHz hasta 5,30 GHz) · Procesador · Procesador AMD Ryzen™ 9 8940HX (2,40 GHz hasta 5,30 GHz) · Sistema operativo Windows 11 Home 64",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/26917889239_Legion_Pro_5i_10_Whitebacklit_202501030935411751861091459.webp?v=1768235241",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/26917889239_Legion_Pro_5i_10_Whitebacklit_202501030935411751861091459.webp?v=1768235241",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-pro-ryzen-9-8945hx-16gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd131",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
+    "specs": "Marca: ASUS · Color: Gris · Tipo: Laptop Gaming · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
+    "price": 2020,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i7-14va-32gb-ram-2tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd132",
+    "source": "planeta-gamer",
+    "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
+    "specs": "ACER PREDATOR HELIOS NEO ULTRA 9 PHN16S-71 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2050,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
+    "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-16gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd133",
+    "source": "planeta-gamer",
+    "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
+    "specs": "Modelo: MSI Crosshair 16 HX AI 02XW · Procesador: Intel Core Ultra 7 255HX · Núcleos / hilos: 20 núcleos / 20 hilos · Memoria RAM: 16 GB DDR5 · Almacenamiento: 1 TB SSD NVMe · Tarjeta gráfica: NVIDIA GeForce RTX 5070 de 8 GB GDDR7",
+    "price": 2050,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
+    "url": "https://planetadigitalec.com/products/msi-crosshair-ultra-7-16gb-ram-1tb-ssd-rtx-5070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd134",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 RYZEN 9-9900HX 16GB RAM 1TB SSD RTX 5060 - GAMING 16\"",
+    "specs": "ASUS ROG STRIX G16 RYZEN 9 G614FM · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 2100,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81XFcdKLirL._AC_SX466.jpg?v=1775847800",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-9900hx-32gb-ram-1tb-ssd-rtx-5060-gaming-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd135",
+    "source": "planeta-gamer",
+    "name": "Asus TUF A16, Ryzen 9 270, 32GB, 1TB, Nvidia 5070",
+    "specs": "ESPECIFICACIONES TECNICAS · Procesador: Hasta un AMD Ryzen™ 9 AI 270 (hasta 5.1 GHz, 12 núcleos, 24 hilos) · Memoria RAM: 32GB DDR5-5600MHz · Disco: 1TB SSD PCIe 4.0 M.2 NVMe · Tarjeta de video dedicada: NVIDIA GeForce RTX 5070 8GB GDDR6 · Sistema operativo: Windows 11 Home",
+    "price": 2100,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/816rjapP3_L._AC_SX466.jpg?v=1761262490",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/816rjapP3_L._AC_SX466.jpg?v=1761262490",
+    "url": "https://planetadigitalec.com/products/asus-tuf-a16-ryzen-9-270-32gb-1tb-nvidia-5070",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd136",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "LENOVO LEGION 5 15IAX10 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2100,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd137",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G18 I9-14VA 16GB RAM 1TB SSD RTX 4060 - 18",
+    "specs": "ASUS ROG STRIX G18 G814JIR · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 2150,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_rog_strix_g18_g814jz-g18-4.webp?v=1749845570",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/NomadaWare_laptop_asus_rog_strix_g18_g814jz-g18-4.webp?v=1749845570",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g18-i9-14va-32gb-ram-1tb-ssd-rtx-4060-18",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd138",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 I7-14VA 32GB RAM 1TB SSD RTX 5060 - 16",
+    "specs": "LENOVO LEGION 5 · ESPECIFICACIONES TECNICAS: · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · Somos importadores directos.",
+    "price": 2170,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81MvVnN8FPL._AC_SY355.jpg?v=1758043873",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i7-14va-32gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd139",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG ZEPHYRUS G14 RYZEN 9 270 AI - 16GB RAM 1TB SSD RTX 5060 OLED 14''",
+    "specs": "ASUS ROG ZEPHYRUS G14 RYZEN 9 270 AI GA403UM · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2200,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51VUPOEWElL._AC_SX466.jpg?v=1756840596",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51VUPOEWElL._AC_SX466.jpg?v=1756840596",
+    "url": "https://planetadigitalec.com/products/asus-rog-zephyrus-g14-ryzen-9-270i-16gb-ram-1tb-ssd-rtx-5060-oled-14",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd140",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 I7-14VA 32GB RAM 1TB SSD RTX 5060 - 16",
+    "specs": "Marca: ASUS · Color: Gris · Tipo: Laptop Gaming · Marca: Intel · Línea: Core i7 · Modelo: 14650HX",
+    "price": 2250,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/rog2.png?v=1757609817",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i7-14va-32gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd141",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 I9-14VA 32GB RAM 512GB SSD RTX 5060 16\"",
+    "specs": "ASUS ROG STRIX G16 G615JPR · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2250,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51r_9-_K8cL._AC_SY355.jpg?v=1759180770",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51r_9-_K8cL._AC_SY355.jpg?v=1759180770",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i9-14va-32gb-ram-512gb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd142",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G18 I9-13VA 16GB RAM 1TB SSD RTX 4070 - 18",
+    "specs": "¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO LOCAL QUITO SECTOR AV . REPUBLICA SALVADOR EDIFICIO DYGOIL DE QUITO, ATENDEMOS ININTERRUMPIDAMENTE DE LUNES A SÁBADO DE 10 AM A 6 PM. · Somos importadores directos. · Entregamos a domicilio en Quito y Valles el mismo día de la compra.",
+    "price": 2270,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SDBROnt5L._AC_SX466.jpg?v=1741729763",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61SDBROnt5L._AC_SX466.jpg?v=1741729763",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g18-i9-13va-32gb-ram-1tb-ssd-rtx-4070-18",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd143",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 I9-14VA 16GB RAM 1TB SSD RTX 5070 - 15\"",
+    "specs": "ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i9-14900HX, 24 núcleos (8 P-Cores + 16 E-Cores), 32 hilos, hasta 5.8 GHz, 36 MB Intel® Smart Cache · Memoria RAM: 16GB DDR5-5600 MHz SO-DIMM · Ranuras de memoria: 2 ranuras DDR5 SO-DIMM, compatible con configuración de doble canal · Almacenamiento: 1TB SSD M.2 2242 PCIe 4.0 x4 NVMe · Almacenamiento adicional: Compatible con hasta 2 unidades SSD M.2",
+    "price": 2360,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i9-14va-16gb-ram-1tb-ssd-rtx-5070-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd144",
+    "source": "planeta-gamer",
+    "name": "ACER PREDATOR HELIOS NEO ULTRA 9 32 GB RAM 1TB SSD RTX 5060 16\"",
+    "specs": "ACER PREDATOR HELIOS NEO ULTRA 9 PHN16S-71 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2400,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/PREDATOR.png?v=1765663188",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/PREDATOR.png?v=1765663188",
+    "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-32-gb-ram-1tb-ssd-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd145",
+    "source": "planeta-gamer",
+    "name": "ALIENWARE M16 R2 ULTRA 9-18 32GB RAM 1TB SSD RTX 4070 16",
+    "specs": "OPEN BOX LAPTOP DE EXHIBICIÓN · ESPECIFICACIONES TECNICAS: · SOMOS TIENDA FISICA! ¡ENVIAMOS RAPIDO Y SEGURO! TENEMOS MAS LAPTOPS Tenemos local en Quito, atendemos ininterrumpidamente de lunes a sábado de 10 am a 6 pm. · LOCAL QUITO SECTOR Av REPUBLICA SALVADOR y Moscú Edificio DYGOIL OFICINA 4C.",
+    "price": 2400,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61W3E-IQqYL._AC_SX466.jpg?v=1738085919",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61W3E-IQqYL._AC_SX466.jpg?v=1738085919",
+    "url": "https://planetadigitalec.com/products/alienware-m16-r2-ultra-9-18-32gb-ram-1tb-ssd-rtx-4070-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd146",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 I9-13 VA GEN 16GB RAM 1TB SSD RTX 4070 18 \"",
+    "specs": "ASUS ROG STRIX G16 614J · ESPECIFICACIONES TECNICAS:",
+    "price": 2400,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81s4FtvWuBL._AC_SL1500_960x_d8743ccb-b73f-41a3-8406-2d979e55aea2.webp?v=1740168709",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81s4FtvWuBL._AC_SL1500_960x_d8743ccb-b73f-41a3-8406-2d979e55aea2.webp?v=1740168709",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-i9-13-va-gen-32gb-ram-1tb-ssd-rtx-4070-18",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd147",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 7 ULTRA 7 255H 1TB SSD 32GB RAM RTX 5060 16\"",
+    "specs": "16 pulgadas · Resolución WUXGA (1920 × 1200) o superior según configuración · Panel IPS de alta calidad · Relación 16:10 (más área útil de trabajo) · Alta tasa de refresco (hasta 165 Hz o superior según versión) · Antirreflejo",
+    "price": 2450,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/513vx4M7P0L._AC_SX466.jpg?v=1780438776",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/513vx4M7P0L._AC_SX466.jpg?v=1780438776",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-7-ultra-7-255h-1tb-ssd-32gb-ram-rtx-5060-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd148",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
+    "specs": "LENOVO LEGION 5 15IAX10 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2500,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6-copy",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd149",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 ULTRA 9 32GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "Wi-Fi 7 · Bluetooth 5.4 · 2 × USB-C (USB 3.2 Gen 2 / DisplayPort / Power Delivery) · 4 × USB-A 3.2 Gen 1 · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet 2.5 Gb",
+    "price": 2500,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51iVQ3NOF8L._AC_SX466.jpg?v=1784586682",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51iVQ3NOF8L._AC_SX466.jpg?v=1784586682",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-9-32gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd150",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 RYZEN 9 8940HX 16GB RAM 1TB SSD RTX 5070TI 16 \"",
+    "specs": "ASUS ROG STRIX G16 G615LR-MS97 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2500,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-8940hx-32gb-ram-1tb-ssd-rtx-5070ti-16-copy",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd151",
+    "source": "planeta-gamer",
+    "name": "ASUS ROG STRIX G16 RYZEN 9 8940HX 32GB RAM 1TB SSD RTX 5070TI 16 \"",
+    "specs": "ASUS ROG STRIX G16 G615LR-MS97 · ESPECIFICACIONES TECNICAS · ¡SOMOS TIENDA FISICA! · ¡ENVIAMOS RAPIDO Y SEGURO! · TENEMOS MAS LAPTOP · NUESTRO LOCAL ESTÁ UBICADO EN QUITO SECTOR LA CAROLINA",
+    "price": 2600,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
+    "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-32gb-ram-1tb-ssd-rtx-5070-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd152",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 I9-14VA 32GB RAM 1TB SSD RTX 5070 - 15\"",
+    "specs": "ESPECIFICACIONES TECNICAS · Procesador: Intel® Core™ i9-14900HX, 24 núcleos (8 P-Cores + 16 E-Cores), 32 hilos, hasta 5.8 GHz, 36 MB Intel® Smart Cache · Memoria RAM: 32GB DDR5-5600 MHz SO-DIMM · Ranuras de memoria: 2 ranuras DDR5 SO-DIMM, compatible con configuración de doble canal · Almacenamiento: 1TB SSD M.2 2242 PCIe 4.0 x4 NVMe · Almacenamiento adicional: Compatible con hasta 2 unidades SSD M.2",
+    "price": 2600,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_UL495_SR435_495.jpg?v=1762984386",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-i9-14va-32gb-ram-1tb-ssd-rtx-5070-15",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd153",
+    "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 ULTRA 9 32GB RAM 1TB SSD RTX 5070 15,6\"",
+    "specs": "Wi-Fi 7 · Bluetooth 5.4 · 2 × USB-C (USB 3.2 Gen 2 / DisplayPort / Power Delivery) · 3 × USB-A 3.2 Gen 1 · 1 × HDMI 2.1 · 1 × RJ-45 Ethernet 2.5 Gb",
+    "price": 2950,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_SX466.jpg?v=1784586992",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/81yfRs3F-9L._AC_SX466.jpg?v=1784586992",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-9-16gb-ram-1tb-ssd-rtx-5070-15-6",
     "badge": "Precio bajo"
   },
   {
