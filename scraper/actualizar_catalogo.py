@@ -10,10 +10,12 @@ Reglas de precios (Contado / Efectivo / Transferencia):
 - Portátiles y Laptops Gaming PlanetaDigitalEC: precio + $80
 - Televisores Mundotek: precio más bajo + $80
 
-Fuentes estrictas de 6 especificaciones técnicas:
-- Laptops / Gaming: https://laptopmedia.com/es/specs/
-- Televisores: https://www.displayspecifications.com/es
-- Celulares: https://www.gsmarena.com/
+Jerarquía de 6 especificaciones técnicas por tarjeta:
+- Prioridad 1: Página del producto en la tienda (Pinsoft, PlanetaDigitalEC, Mundotek, Alta Gama).
+- Prioridad 2 (solo campos faltantes):
+    * Laptops / Gaming -> https://laptopmedia.com/es/specs/
+    * Televisores      -> https://www.displayspecifications.com/es
+    * Celulares        -> https://www.gsmarena.com/
 """
 
 from __future__ import annotations
@@ -190,13 +192,13 @@ def fetch_json(session: requests.Session, url: str) -> dict[str, Any] | None:
 
 
 def format_six_specs(ordered_keys: list[str], data: dict[str, str]) -> str:
-    """Garantiza exactamente 6 tarjetas/ítems técnicos en formato 'Clave: Valor'."""
+    """Garantiza exactamente 6 tarjetas técnicas en formato 'Clave: Valor'."""
     items = [f"{k}: {clean_text(data.get(k) or 'Estándar de fábrica')}" for k in ordered_keys[:6]]
     return " · ".join(items)
 
 
 # ---------------------------------------------------------------------------
-# 1. CELULARES -> https://www.gsmarena.com/ (6 SPECS)
+# 1. CELULARES -> Prioridad 1: Página producto | Prioridad 2: GSMArena
 # ---------------------------------------------------------------------------
 
 def normalize_phone_query(title: str) -> str:
@@ -245,6 +247,7 @@ def extract_lowest_ram_storage(text: str) -> tuple[str, str]:
 
 
 def scrape_phone_product_page(session: requests.Session, prod_url: str, title: str) -> dict[str, str]:
+    """Prioridad 1: Extrae todas las fichas posibles desde la página del producto en la tienda."""
     ram_t, storage_t = extract_lowest_ram_storage(title)
     specs = {
         "Pantalla": "",
@@ -259,7 +262,50 @@ def scrape_phone_product_page(session: requests.Session, prod_url: str, title: s
     if not soup:
         return specs
 
-    full_text = clean_text(soup.get_text(" ", strip=True))
+    blocks = soup.select(
+        ".woocommerce-product-details__short-description, "
+        "#tab-description, "
+        ".woocommerce-Tabs-panel--description, "
+        "table.woocommerce-product-attributes tr, "
+        ".elementor-widget-text-editor"
+    )
+    lines: list[str] = []
+    for blk in blocks:
+        for el in blk.select("li, p, tr"):
+            txt = clean_text(el.get_text(" ", strip=True))
+            if txt and txt not in lines:
+                lines.append(txt)
+
+    full_text = " | ".join(lines) if lines else clean_text(soup.get_text(" ", strip=True))
+
+    for line in lines:
+        low = line.lower()
+        if not specs["Pantalla"] and any(k in low for k in ("pantalla", "display")):
+            val = re.sub(r"^[^:]+:\s*", "", line).strip()
+            if 3 <= len(val) <= 75:
+                specs["Pantalla"] = val
+        if any(k in low for k in ("almacenamiento", "memoria interna", "rom")):
+            _, low_st = extract_lowest_ram_storage(line)
+            if low_st:
+                specs["Almacenamiento"] = low_st
+        if "ram" in low:
+            low_rm, _ = extract_lowest_ram_storage(line)
+            if low_rm:
+                specs["RAM"] = low_rm
+        if not specs["Batería"] and any(k in low for k in ("batería", "bateria", "mah")):
+            m_bat = re.search(r"(\d(?:[.,]\d{3}|\d{3,4})\s*mAh)", line, re.IGNORECASE)
+            if m_bat:
+                specs["Batería"] = m_bat.group(1).replace(".", "")
+        if not specs["Cámara"] and any(k in low for k in ("cámara principal", "cámara trasera", "cámara:", "camara:", "cámara")):
+            if "frontal" not in low and "selfie" not in low:
+                m_cam = re.findall(r"\d+(?:\.\d+)?\s*MP", line, re.IGNORECASE)
+                if m_cam:
+                    specs["Cámara"] = " + ".join(m_cam[:3])
+        if not specs["Dimensiones"] and "dimension" in low:
+            m_dim = re.search(r"(\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*mm)", line, re.IGNORECASE)
+            if m_dim:
+                specs["Dimensiones"] = m_dim.group(1)
+
     if not specs["Pantalla"]:
         m = re.search(r"(\d\.\d{1,2}\s*(?:pulgadas|[\"″])(?:\s*(?:AMOLED|OLED|IPS|LCD|HD\+|FHD\+))?)", full_text, re.IGNORECASE)
         if m:
@@ -284,6 +330,7 @@ def scrape_phone_product_page(session: requests.Session, prod_url: str, title: s
 
 
 def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[str, str]:
+    """Prioridad 2: Completa desde GSMArena solo los campos que no estaban en la tienda."""
     query = normalize_phone_query(phone_title)
     cache_key = f"gsm:{query.lower()}"
     if not query:
@@ -363,20 +410,22 @@ def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[st
 
 
 def build_phone_specs_string(session: requests.Session, title: str, prod_url: str) -> str:
-    store_specs = scrape_phone_product_page(session, prod_url, title)
-    gsm_specs = fetch_gsmarena_specs(session, title)
     keys = ["Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones"]
-    merged = {}
-    for k in keys:
-        if k in ("Almacenamiento", "RAM") and store_specs.get(k):
-            merged[k] = store_specs[k]
-        else:
-            merged[k] = gsm_specs.get(k) or store_specs.get(k) or ""
+    # Prioridad 1: Página del producto
+    merged = scrape_phone_product_page(session, prod_url, title)
+
+    # Prioridad 2: GSMArena solo si falta al menos una especificación
+    if not all(merged.get(k) for k in keys):
+        gsm_specs = fetch_gsmarena_specs(session, title)
+        for k in keys:
+            if not merged.get(k) and gsm_specs.get(k):
+                merged[k] = gsm_specs[k]
+
     return format_six_specs(keys, merged)
 
 
 # ---------------------------------------------------------------------------
-# 2. LAPTOPS -> https://laptopmedia.com/es/specs/ (6 SPECS)
+# 2. LAPTOPS -> Prioridad 1: Página producto | Prioridad 2: LaptopMedia
 # ---------------------------------------------------------------------------
 
 def normalize_laptop_query(title: str) -> str:
@@ -438,7 +487,25 @@ def extract_laptop_specs_from_text(text: str) -> dict[str, str]:
     return specs
 
 
+def scrape_laptop_product_page(session: requests.Session, prod_url: str, title: str, initial_text: str = "") -> dict[str, str]:
+    """Prioridad 1: Extrae especificaciones desde el texto/página del producto en la tienda."""
+    combined = f"{title} {initial_text}".strip()
+    if len(initial_text) < 40 and prod_url:
+        time.sleep(DELAY_SECONDS)
+        soup = fetch_soup(session, prod_url)
+        if soup:
+            lines = [
+                clean_text(el.get_text(" ", strip=True))
+                for el in soup.select("li, p, tr, td")
+                if not PROMO_NOISE.search(el.get_text(" ", strip=True))
+            ]
+            combined = f"{title} {' '.join(lines)}"
+
+    return extract_laptop_specs_from_text(combined)
+
+
 def fetch_laptopmedia_specs(session: requests.Session, laptop_title: str) -> dict[str, str]:
+    """Prioridad 2: Completa desde LaptopMedia solo los campos que no estaban en la tienda."""
     query = normalize_laptop_query(laptop_title)
     cache_key = f"lm:{query.lower()}"
     if not query:
@@ -511,23 +578,25 @@ def fetch_laptopmedia_specs(session: requests.Session, laptop_title: str) -> dic
 def build_laptop_specs_string(
     session: requests.Session,
     title: str,
+    prod_url: str,
     local_text: str = "",
 ) -> str:
-    local_specs = extract_laptop_specs_from_text(f"{title} {local_text}")
-    lm_specs = fetch_laptopmedia_specs(session, title)
     keys = ["Procesador", "Gráficos", "RAM", "Almacenamiento", "Pantalla", "Peso / Batería"]
-    merged = {}
-    for k in keys:
-        # Prioriza la configuración exacta publicada por la tienda en CPU/RAM/SSD y completa con LaptopMedia
-        if k in ("Procesador", "RAM", "Almacenamiento") and local_specs.get(k):
-            merged[k] = local_specs[k]
-        else:
-            merged[k] = lm_specs.get(k) or local_specs.get(k) or ""
+    # Prioridad 1: Página del producto
+    merged = scrape_laptop_product_page(session, prod_url, title, local_text)
+
+    # Prioridad 2: LaptopMedia solo para los campos que quedaron vacíos
+    if not all(merged.get(k) for k in keys):
+        lm_specs = fetch_laptopmedia_specs(session, title)
+        for k in keys:
+            if not merged.get(k) and lm_specs.get(k):
+                merged[k] = lm_specs[k]
+
     return format_six_specs(keys, merged)
 
 
 # ---------------------------------------------------------------------------
-# 3. TELEVISORES -> https://www.displayspecifications.com/es (6 SPECS)
+# 3. TELEVISORES -> Prioridad 1: Página producto | Prioridad 2: DisplaySpecifications
 # ---------------------------------------------------------------------------
 
 def normalize_tv_query(title: str) -> str:
@@ -576,6 +645,7 @@ def extract_tv_specs_from_text(text: str) -> dict[str, str]:
 
 
 def fetch_displayspecifications_specs(session: requests.Session, tv_title: str) -> dict[str, str]:
+    """Prioridad 2: Completa desde DisplaySpecifications solo los campos faltantes."""
     query = normalize_tv_query(tv_title)
     cache_key = f"ds:{query.lower()}"
     if not query:
@@ -642,13 +712,20 @@ def fetch_displayspecifications_specs(session: requests.Session, tv_title: str) 
 
 
 def build_tv_specs_string(session: requests.Session, title: str, prod_url: str) -> str:
+    keys = ["Pantalla", "Resolución", "Panel / Tasa", "HDR", "Audio", "Conectividad"]
+    # Prioridad 1: Página del producto
     time.sleep(DELAY_SECONDS)
     page_soup = fetch_soup(session, prod_url)
     page_text = clean_text(page_soup.get_text(" ", strip=True)) if page_soup else ""
-    local_specs = extract_tv_specs_from_text(f"{title} {page_text}")
-    ds_specs = fetch_displayspecifications_specs(session, title)
-    keys = ["Pantalla", "Resolución", "Panel / Tasa", "HDR", "Audio", "Conectividad"]
-    merged = {k: ds_specs.get(k) or local_specs.get(k) or "" for k in keys}
+    merged = extract_tv_specs_from_text(f"{title} {page_text}")
+
+    # Prioridad 2: DisplaySpecifications solo si falta algún campo
+    if not all(merged.get(k) for k in keys):
+        ds_specs = fetch_displayspecifications_specs(session, title)
+        for k in keys:
+            if not merged.get(k) and ds_specs.get(k):
+                merged[k] = ds_specs[k]
+
     return format_six_specs(keys, merged)
 
 
@@ -718,8 +795,8 @@ def scrape_shopify_collection(
             img_url = images[0].get("src", "") if images else ""
             clean_body = clean_html_text_without_promo(body_html)
 
-            print(f"  -> Laptop ({source_tag}): {title} | Enriqueciendo desde LaptopMedia...")
-            specs = build_laptop_specs_string(session, title, clean_body)
+            print(f"  -> Laptop ({source_tag}): {title} | Pri.1 Tienda -> Pri.2 LaptopMedia")
+            specs = build_laptop_specs_string(session, title, prod_url, clean_body)
 
             results.append(
                 {
@@ -815,10 +892,10 @@ def scrape_woocommerce_category(
                     img_url = urljoin(page_url, img_url)
 
                 if category_type == "phone":
-                    print(f"  -> Celular ({source_tag}): {title} | Enriqueciendo desde GSMArena...")
+                    print(f"  -> Celular ({source_tag}): {title} | Pri.1 Tienda -> Pri.2 GSMArena")
                     specs_text = build_phone_specs_string(session, title, prod_url)
                 else:
-                    print(f"  -> TV ({source_tag}): {title} | Enriqueciendo desde DisplaySpecifications...")
+                    print(f"  -> TV ({source_tag}): {title} | Pri.1 Tienda -> Pri.2 DisplaySpecifications")
                     specs_text = build_tv_specs_string(session, title, prod_url)
 
                 items.append(
@@ -890,8 +967,8 @@ def scrape_pinsoft(
                 raw_img = img_el.get("data-src") or img_el.get("src") or ""
                 img_url = urljoin(list_url, raw_img)
 
-            print(f"  -> Laptop (pinsoft): {title} | Enriqueciendo desde LaptopMedia...")
-            specs_text = build_laptop_specs_string(session, title, title)
+            print(f"  -> Laptop (pinsoft): {title} | Pri.1 Tienda -> Pri.2 LaptopMedia")
+            specs_text = build_laptop_specs_string(session, title, prod_url, "")
 
             items.append(
                 {
@@ -950,7 +1027,7 @@ def main() -> None:
     existing_products = load_existing_catalog(output_path)
     session = requests.Session()
 
-    # 1. Pinsoft - Portátiles (+15% IVA + $80) -> LaptopMedia
+    # 1. Pinsoft - Portátiles (+15% IVA + $80) -> Pri.1 Tienda | Pri.2 LaptopMedia
     pinsoft_items = scrape_pinsoft(
         session,
         urls=[
@@ -963,7 +1040,7 @@ def main() -> None:
         extra_fee=PINSOFT_EXTRA_MARKUP,
     )
 
-    # 2. PlanetaDigitalEC - Portátiles estándar (+$80) -> LaptopMedia
+    # 2. PlanetaDigitalEC - Portátiles estándar (+$80) -> Pri.1 Tienda | Pri.2 LaptopMedia
     pd_standard_raw = scrape_shopify_collection(
         session,
         base_url="https://planetadigitalec.com",
@@ -981,7 +1058,7 @@ def main() -> None:
     if pd_standard:
         pd_standard[0]["badge"] = "#1 más económico"
 
-    # 3. PlanetaDigitalEC - Laptops Gaming (+$80) -> LaptopMedia
+    # 3. PlanetaDigitalEC - Laptops Gaming (+$80) -> Pri.1 Tienda | Pri.2 LaptopMedia
     pd_gamer = scrape_shopify_collection(
         session,
         base_url="https://planetadigitalec.com",
@@ -1007,7 +1084,7 @@ def main() -> None:
         for idx, item in enumerate(pd_gamer, start=len(pd_standard) + 1):
             item["id"] = f"pd{idx}"
 
-    # 4. Mundotek - Celulares (+$50) -> GSMArena
+    # 4. Mundotek - Celulares (+$50) -> Pri.1 Tienda | Pri.2 GSMArena
     mundotek_phones = scrape_woocommerce_category(
         session,
         category_urls=[
@@ -1022,7 +1099,7 @@ def main() -> None:
         extra_fee=PHONE_EXTRA_MARKUP,
     )
 
-    # 5. Alta Gama Store - Celulares (+$50) -> GSMArena
+    # 5. Alta Gama Store - Celulares (+$50) -> Pri.1 Tienda | Pri.2 GSMArena
     altagama_phones = scrape_woocommerce_category(
         session,
         category_urls=["https://altagamastore.ec/categoria-producto/celulares/"],
@@ -1034,7 +1111,7 @@ def main() -> None:
         extra_fee=PHONE_EXTRA_MARKUP,
     )
 
-    # 6. Mundotek - Televisores (+$80) -> DisplaySpecifications
+    # 6. Mundotek - Televisores (+$80) -> Pri.1 Tienda | Pri.2 DisplaySpecifications
     mundotek_tvs = scrape_woocommerce_category(
         session,
         category_urls=[
