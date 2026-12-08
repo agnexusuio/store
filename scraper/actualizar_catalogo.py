@@ -3,10 +3,12 @@
 Actualizador automático de catálogo para agnexusuio.store.
 Ubicación: scraper/actualizar_catalogo.py
 Genera: js/catalog-data.js en la raíz del repositorio.
-- Toma el precio más bajo de cada celular y le suma +$50.
-- Toma las especificaciones de la variante base (más económica).
-- Abre la página individual de cada celular (Mundotek / Alta Gama) y cruza con GSMArena
-  para completar las 6 especificaciones: Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones.
+
+Reglas de precios (Contado / Efectivo / Transferencia):
+- Celulares (Mundotek y Alta Gama Store): precio más bajo + $50
+- Portátiles Pinsoft: (precio * 1.15 IVA) + $80
+- Portátiles y Laptops Gaming PlanetaDigitalEC: precio + $80
+- Televisores Mundotek: precio más bajo + $80
 """
 
 from __future__ import annotations
@@ -46,12 +48,38 @@ TIMEOUT = 25
 DELAY_SECONDS = 0.45
 GSMARENA_DELAY = 1.5
 
-PRICE_MARKUP = 1.00
-PHONE_EXTRA_MARKUP = 50.0  # +$50 para celulares
+# Reglas exactas de precios por proveedor
+PHONE_TAX_MULTIPLIER = 1.00
+PHONE_EXTRA_MARKUP = 50.0          # Celulares (Mundotek y Alta Gama): +$50
+
+PINSOFT_TAX_MULTIPLIER = 1.15      # Pinsoft: +15% IVA
+PINSOFT_EXTRA_MARKUP = 80.0        # Pinsoft: +$80
+
+PLANETA_TAX_MULTIPLIER = 1.00      # PlanetaDigitalEC: sin IVA extra
+PLANETA_EXTRA_MARKUP = 80.0        # PlanetaDigitalEC (Portátiles y Gaming): +$80
+
+TV_TAX_MULTIPLIER = 1.00           # Televisores Mundotek: sin IVA extra
+TV_EXTRA_MARKUP = 80.0             # Televisores Mundotek: +$80
+
 ROUND_TO_TENS = True
 
 EXCLUDED_KEYWORDS = re.compile(
-    r"\b(kit\s+fotogr[aá]fico|funda|case|cargador|cable|aud[ií]fonos|mouse|teclado|mochila|adaptador)\b",
+    r"\b("
+    r"kit\s+fotogr[aá]fico|funda|case|cargador|cable|aud[ií]fonos|mouse|teclado|mochila|adaptador|"
+    r"trizad[oa]|rot[oa]|quebrad[oa]|golpead[oa]|dañad[oa]|danad[oa]|"
+    r"usad[oa]|seminuev[oa]|reacondicionad[oa]|refurbished|open\s*box|exhibici[oó]n"
+    r")\b",
+    re.IGNORECASE,
+)
+
+PROMO_NOISE = re.compile(
+    r"("
+    r"especificaciones\s*t[eé]cnicas|somos\s+tienda\s+f[ií]sica|enviamos\s+r[aá]pido|"
+    r"tenemos\s+m[aá]s\s+laptop|nuestro\s+local\s+est[aá]|sector\s+la\s+carolina|"
+    r"quito\s+sector|garant[ií]a\s+1\s+mes|env[ií]os\s+a\s+todo\s+el\s+pa[ií]s|"
+    r"pregunta\s+por\s+disponibilidad|cont[aá]ctanos|whatsapp|precio\s+en\s+efectivo|"
+    r"aceptamos\s+todas\s+las\s+tarjetas|horarios\s+de\s+atenci[oó]n"
+    r")",
     re.IGNORECASE,
 )
 
@@ -70,7 +98,6 @@ def parse_price(raw: Any) -> float | None:
         return val if val > 0 else None
 
     text = clean_text(str(raw))
-    # Captura números completos con o sin separadores de miles (ej: 1000.00, 1,000.00, 1.000,00)
     match = re.search(r"(\d[\d.,]*\d|\d+)", text)
     if not match:
         return None
@@ -89,7 +116,6 @@ def parse_price(raw: Any) -> float | None:
             num_str = num_str.replace(",", "")
     elif "." in num_str:
         parts = num_str.split(".")
-        # Si tiene exactamente 3 dígitos después del punto (ej. 1.000), es separador de miles
         if len(parts) > 1 and all(len(p) == 3 for p in parts[1:]):
             num_str = num_str.replace(".", "")
 
@@ -99,12 +125,8 @@ def parse_price(raw: Any) -> float | None:
     except ValueError:
         return None
 
+
 def extract_lowest_woo_price(card: BeautifulSoup) -> float | None:
-    """
-    Obtiene el precio MÁS BAJO de una tarjeta WooCommerce:
-    - Si hay precio en oferta (<ins>), toma el menor dentro de <ins>.
-    - Si es un rango ($180,00 - $210,00), toma el menor de todos los montos ($180,00).
-    """
     ins_amounts = card.select(".price ins .amount, .price ins bdi")
     if ins_amounts:
         vals = [parse_price(el.get_text(" ", strip=True)) for el in ins_amounts]
@@ -112,7 +134,6 @@ def extract_lowest_woo_price(card: BeautifulSoup) -> float | None:
         if valid:
             return min(valid)
 
-    # Excluir precios tachados (<del>) si existen
     price_container = card.select_one(".price")
     if not price_container:
         return None
@@ -128,15 +149,15 @@ def extract_lowest_woo_price(card: BeautifulSoup) -> float | None:
     return min(prices) if prices else None
 
 
-def final_price(base_price: float, extra_fee: float = 0.0) -> int | float:
-    adjusted = (base_price * PRICE_MARKUP) + extra_fee
+def final_price(base_price: float, multiplier: float = 1.0, extra_fee: float = 0.0) -> int | float:
+    adjusted = (base_price * multiplier) + extra_fee
     if ROUND_TO_TENS:
         return int(math.ceil(adjusted / 10.0) * 10)
     return round(adjusted, 2)
 
 
-def is_valid_product(title: str, url: str = "") -> bool:
-    combined = f"{title} {url}"
+def is_valid_product(title: str, url: str = "", extra_text: str = "") -> bool:
+    combined = f"{title} {url} {extra_text}"
     return not bool(EXCLUDED_KEYWORDS.search(combined))
 
 
@@ -182,11 +203,6 @@ def normalize_phone_query(title: str) -> str:
 
 
 def extract_lowest_ram_storage(text: str) -> tuple[str, str]:
-    """
-    Si un texto menciona varias capacidades (ej. '4GB / 8GB RAM' o '128GB / 256GB'),
-    devuelve SIEMPRE la capacidad más baja para que corresponda al precio base.
-    """
-    # Pares tipo 4/128GB o 6/128 GB
     pairs = re.findall(r"\b(\d{1,2})\s*/\s*(\d{2,4})\s*GB\b", text, re.IGNORECASE)
     if pairs:
         lowest_pair = min(pairs, key=lambda p: (int(p[1]), int(p[0])))
@@ -219,10 +235,6 @@ def extract_lowest_ram_storage(text: str) -> tuple[str, str]:
 
 
 def scrape_phone_product_page(session: requests.Session, prod_url: str, title: str) -> dict[str, str]:
-    """
-    Abre la página individual del celular en Mundotek o Alta Gama Store
-    y extrae sus características desde la descripción, lista o tabla de atributos.
-    """
     ram_t, storage_t = extract_lowest_ram_storage(title)
     specs = {
         "Pantalla": "",
@@ -238,7 +250,6 @@ def scrape_phone_product_page(session: requests.Session, prod_url: str, title: s
     if not soup:
         return specs
 
-    # Revisar etiquetas y bloques de descripción corta, pestaña descripción y tabla WooCommerce
     blocks = soup.select(
         ".woocommerce-product-details__short-description, "
         "#tab-description, "
@@ -256,7 +267,6 @@ def scrape_phone_product_page(session: requests.Session, prod_url: str, title: s
 
     full_text = " | ".join(lines) if lines else clean_text(soup.get_text(" ", strip=True))
 
-    # 1. Buscar pares clave: valor explícitos en las líneas de la página
     for line in lines:
         low = line.lower()
         if not specs["Pantalla"] and any(k in low for k in ("pantalla", "display")):
@@ -298,7 +308,6 @@ def scrape_phone_product_page(session: requests.Session, prod_url: str, title: s
             if m_dim:
                 specs["Dimensiones"] = m_dim.group(1)
 
-    # 2. Búsqueda por patrones en todo el texto si algún campo siguió vacío
     if not specs["Pantalla"]:
         m = re.search(r"(\d\.\d{1,2}\s*(?:pulgadas|[\"″])(?:\s*(?:AMOLED|OLED|IPS|LCD|HD\+|FHD\+))?)", full_text, re.IGNORECASE)
         if m:
@@ -330,19 +339,16 @@ def scrape_phone_product_page(session: requests.Session, prod_url: str, title: s
 
 
 def parse_gsmarena_spec_table(soup: BeautifulSoup) -> dict[str, str]:
-    """Extrae las 6 especificaciones de GSMArena tomando la variante BASE (más baja)."""
     def spec_text(data_spec: str) -> str:
         el = soup.select_one(f"[data-spec='{data_spec}']")
         return clean_text(el.get_text(" ", strip=True)) if el else ""
 
-    # 1. Pantalla
     disp_size = spec_text("displaysize")
     disp_type = spec_text("displaytype")
     size_short = disp_size.split(",")[0].strip() if disp_size else ""
     type_short = disp_type.split(",")[0].strip() if disp_type else ""
     pantalla = " · ".join(p for p in [size_short, type_short] if p) or disp_size or disp_type
 
-    # 2 y 3. Almacenamiento y RAM (variante más baja)
     internal_raw = spec_text("internalmemory")
     almacenamiento = ""
     ram = ""
@@ -350,7 +356,6 @@ def parse_gsmarena_spec_table(soup: BeautifulSoup) -> dict[str, str]:
     if internal_raw:
         combos = re.findall(r"(\d+)\s*(GB|TB)\s+(\d+)\s*GB\s*RAM", internal_raw, re.IGNORECASE)
         if combos:
-            # Ordenar por almacenamiento ascendente y luego RAM ascendente
             lowest = min(
                 combos,
                 key=lambda c: (int(c[0]) * (1024 if c[1].upper() == "TB" else 1), int(c[2])),
@@ -362,12 +367,10 @@ def parse_gsmarena_spec_table(soup: BeautifulSoup) -> dict[str, str]:
             almacenamiento = s_low or internal_raw.split(",")[0].strip()
             ram = r_low
 
-    # 4. Batería
     bat_raw = spec_text("batsize")
     bat_match = re.search(r"(\d{3,5}\s*mAh)", bat_raw, re.IGNORECASE)
     bateria = bat_match.group(1) if bat_match else (bat_raw.split(",")[0].strip() if bat_raw else "")
 
-    # 5. Cámara
     cam_raw = spec_text("cam1modules")
     if cam_raw:
         mp_list = re.findall(r"\d+(?:\.\d+)?\s*MP", cam_raw, re.IGNORECASE)
@@ -375,7 +378,6 @@ def parse_gsmarena_spec_table(soup: BeautifulSoup) -> dict[str, str]:
     else:
         camara = ""
 
-    # 6. Dimensiones
     dim_raw = spec_text("dimensions")
     dim_match = re.search(r"(\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*mm)", dim_raw, re.IGNORECASE)
     dimensiones = dim_match.group(1) if dim_match else (dim_raw.split("(")[0].strip() if dim_raw else "")
@@ -433,16 +435,12 @@ def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[st
     GSMARENA_CACHE[cache_key] = parsed
     return parsed
 
+
 def build_phone_specs_string(
     session: requests.Session,
     title: str,
     prod_url: str,
-    previous_by_url: dict[str, dict[str, Any]],
 ) -> str:
-    """
-    Garantiza SIEMPRE las 6 especificaciones clave en cada celular:
-    Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones.
-    """
     store_specs = scrape_phone_product_page(session, prod_url, title)
     gsm_specs = fetch_gsmarena_specs(session, title)
 
@@ -456,60 +454,40 @@ def build_phone_specs_string(
             merged[key] = gsm_specs.get(key) or store_specs.get(key) or "Consultar detalle"
 
     return " · ".join(f"{k}: {merged[k]}" for k in ordered_keys)
-    """
-    1. Abre la página individual del celular en la tienda (Mundotek / Alta Gama) y saca sus fichas.
-    2. Consulta GSMArena para completar o enriquecer las 6 especificaciones clave
-       (especialmente Dimensiones y Pantalla detallada), manteniendo la capacidad más baja.
-    """
-    store_specs = scrape_phone_product_page(session, prod_url, title)
-    gsm_specs = fetch_gsmarena_specs(session, title)
-
-    merged: dict[str, str] = {}
-    ordered_keys = ["Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones"]
-
-    for key in ordered_keys:
-        # Para Almacenamiento y RAM priorizar el dato de la tienda/título base si existe
-        if key in ("Almacenamiento", "RAM") and store_specs.get(key):
-            merged[key] = store_specs[key]
-        else:
-            merged[key] = gsm_specs.get(key) or store_specs.get(key) or ""
-
-    parts = [f"{k}: {merged[k]}" for k in ordered_keys if merged.get(k)]
-
-    if len(parts) < 6 and prod_url in previous_by_url:
-        prev_specs = str(previous_by_url[prod_url].get("specs", ""))
-        if prev_specs.count(":") > len(parts):
-            return prev_specs
-
-    return " · ".join(parts) if parts else title
 
 
 # ---------------------------------------------------------------------------
-# SCRAPERS DE PROVEEDORES
+# EXTRACCIÓN LIMPIA DE SPECS PARA COMPUTADORAS
 # ---------------------------------------------------------------------------
 
 def extract_specs_from_html(html_fragment: str, fallback_title: str = "") -> str:
     if not html_fragment:
         return fallback_title
+
     soup = BeautifulSoup(html_fragment, "html.parser")
-    bullets = [clean_text(li.get_text(" ", strip=True)) for li in soup.select("li")]
-    bullets = [b for b in bullets if 3 <= len(b) <= 180]
-    if bullets:
-        return " · ".join(bullets[:6])
+    raw_items: list[str] = []
 
-    lines = [
-        clean_text(p.get_text(" ", strip=True))
-        for p in soup.select("p, tr, div")
-    ]
-    lines = [ln for ln in lines if 4 <= len(ln) <= 160]
-    dedup: list[str] = []
-    for ln in lines:
-        if ln not in dedup:
-            dedup.append(ln)
-        if len(dedup) >= 6:
-            break
-    return " · ".join(dedup) if dedup else fallback_title
+    for el in soup.select("li, p, tr, div"):
+        if el.name == "div" and el.find(["p", "li", "div", "table"]):
+            continue
+        txt = clean_text(el.get_text(" ", strip=True))
+        if not txt or len(txt) < 4 or len(txt) > 140:
+            continue
+        if PROMO_NOISE.search(txt):
+            continue
+        if txt.lower() == fallback_title.lower():
+            continue
+        if txt not in raw_items:
+            raw_items.append(txt)
 
+    if raw_items:
+        return " · ".join(raw_items[:6])
+    return fallback_title
+
+
+# ---------------------------------------------------------------------------
+# SCRAPERS DE PROVEEDORES
+# ---------------------------------------------------------------------------
 
 def scrape_shopify_collection(
     session: requests.Session,
@@ -520,6 +498,8 @@ def scrape_shopify_collection(
     start_index: int = 1,
     max_price: float | None = None,
     min_price: float | None = None,
+    tax_multiplier: float = 1.0,
+    extra_fee: float = 0.0,
 ) -> list[dict[str, Any]]:
     results: list[dict[str, Any]] = []
     seen_urls: set[str] = set()
@@ -547,15 +527,17 @@ def scrape_shopify_collection(
                 continue
 
             title = clean_text(prod.get("title", ""))
+            body_html = prod.get("body_html", "") or ""
             handle = prod.get("handle", "")
             prod_url = f"{base_url.rstrip('/')}/products/{handle}" if handle else base_url
-            if prod_url in seen_urls or not is_valid_product(title, prod_url):
+
+            if prod_url in seen_urls or not is_valid_product(title, prod_url, body_html):
                 continue
             seen_urls.add(prod_url)
 
             images = prod.get("images") or []
             img_url = images[0].get("src", "") if images else ""
-            specs = extract_specs_from_html(prod.get("body_html", ""), fallback_title=title)
+            specs = extract_specs_from_html(body_html, fallback_title=title)
 
             results.append(
                 {
@@ -563,7 +545,7 @@ def scrape_shopify_collection(
                     "source": source_tag,
                     "name": title,
                     "specs": specs,
-                    "price": final_price(raw_price, extra_fee=0.0),
+                    "price": final_price(raw_price, multiplier=tax_multiplier, extra_fee=extra_fee),
                     "image": img_url,
                     "image_remote": img_url,
                     "url": prod_url,
@@ -592,13 +574,12 @@ def scrape_woocommerce_category(
     id_prefix: str,
     max_pages: int = 8,
     max_price: float | None = None,
+    tax_multiplier: float = 1.0,
     extra_fee: float = 0.0,
     enrich_phone_specs: bool = False,
-    previous_by_url: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     seen_urls: set[str] = set()
     items: list[dict[str, Any]] = []
-    prev_map = previous_by_url or {}
 
     for base_cat_url in category_urls:
         for page in range(1, max_pages + 1):
@@ -631,7 +612,6 @@ def scrape_woocommerce_category(
                 if not is_valid_product(title, prod_url):
                     continue
 
-                # Toma SIEMPRE el precio más bajo (oferta o inicio de rango)
                 raw_price = extract_lowest_woo_price(card)
                 if raw_price is None:
                     continue
@@ -653,8 +633,8 @@ def scrape_woocommerce_category(
                     img_url = urljoin(page_url, img_url)
 
                 if enrich_phone_specs:
-                    print(f"  -> Abriendo página y ficha técnica: {title} (${raw_price} + ${extra_fee})")
-                    specs_text = build_phone_specs_string(session, title, prod_url, prev_map)
+                    print(f"  -> Celular: {title} | Base: ${raw_price} -> Contado: ${final_price(raw_price, tax_multiplier, extra_fee)}")
+                    specs_text = build_phone_specs_string(session, title, prod_url)
                 else:
                     specs_text = title
 
@@ -664,7 +644,7 @@ def scrape_woocommerce_category(
                         "source": source_tag,
                         "name": title,
                         "specs": specs_text,
-                        "price": final_price(raw_price, extra_fee=extra_fee),
+                        "price": final_price(raw_price, multiplier=tax_multiplier, extra_fee=extra_fee),
                         "image": img_url,
                         "image_remote": img_url,
                         "url": prod_url,
@@ -689,6 +669,8 @@ def scrape_pinsoft(
     session: requests.Session,
     urls: list[str],
     max_price: float = 700.0,
+    tax_multiplier: float = 1.15,
+    extra_fee: float = 80.0,
 ) -> list[dict[str, Any]]:
     seen_urls: set[str] = set()
     items: list[dict[str, Any]] = []
@@ -731,7 +713,7 @@ def scrape_pinsoft(
                     "source": "pinsoft",
                     "name": title,
                     "specs": title,
-                    "price": final_price(raw_price, extra_fee=0.0),
+                    "price": final_price(raw_price, multiplier=tax_multiplier, extra_fee=extra_fee),
                     "image": img_url,
                     "image_remote": img_url,
                     "url": prod_url,
@@ -780,10 +762,9 @@ def main() -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     existing_products = load_existing_catalog(output_path)
-    previous_by_url = {p["url"]: p for p in existing_products if p.get("url")}
     session = requests.Session()
 
-    # 1. Pinsoft (Laptops oficina / estudio)
+    # 1. Pinsoft - Portátiles (+15% IVA + $80)
     pinsoft_items = scrape_pinsoft(
         session,
         urls=[
@@ -792,9 +773,11 @@ def main() -> None:
             "https://www.pinsoft.ec/laptops/c-34.html",
         ],
         max_price=700.0,
+        tax_multiplier=PINSOFT_TAX_MULTIPLIER,
+        extra_fee=PINSOFT_EXTRA_MARKUP,
     )
 
-    # 2. Planeta Digital - Laptops estándar (<= $750 y no gaming)
+    # 2. PlanetaDigitalEC - Portátiles estándar (+$80)
     pd_standard_raw = scrape_shopify_collection(
         session,
         base_url="https://planetadigitalec.com",
@@ -803,6 +786,8 @@ def main() -> None:
         id_prefix="pd",
         start_index=1,
         max_price=750.0,
+        tax_multiplier=PLANETA_TAX_MULTIPLIER,
+        extra_fee=PLANETA_EXTRA_MARKUP,
     )
     pd_standard = [p for p in pd_standard_raw if not is_gaming_laptop(p)]
     for idx, item in enumerate(pd_standard, start=1):
@@ -810,7 +795,7 @@ def main() -> None:
     if pd_standard:
         pd_standard[0]["badge"] = "#1 más económico"
 
-    # 3. Planeta Digital - Laptops Gamers
+    # 3. PlanetaDigitalEC - Laptops Gaming (+$80)
     pd_gamer = scrape_shopify_collection(
         session,
         base_url="https://planetadigitalec.com",
@@ -818,6 +803,8 @@ def main() -> None:
         source_tag="planeta-gamer",
         id_prefix="pd",
         start_index=len(pd_standard) + 1,
+        tax_multiplier=PLANETA_TAX_MULTIPLIER,
+        extra_fee=PLANETA_EXTRA_MARKUP,
     )
     if not pd_gamer:
         all_pd = scrape_shopify_collection(
@@ -827,12 +814,14 @@ def main() -> None:
             source_tag="planeta-gamer",
             id_prefix="pd",
             start_index=len(pd_standard) + 1,
+            tax_multiplier=PLANETA_TAX_MULTIPLIER,
+            extra_fee=PLANETA_EXTRA_MARKUP,
         )
         pd_gamer = [p for p in all_pd if is_gaming_laptop(p)]
         for idx, item in enumerate(pd_gamer, start=len(pd_standard) + 1):
             item["id"] = f"pd{idx}"
 
-   # 4. Mundotek Celulares (precio más bajo + $50 + ficha de página + GSMArena)
+    # 4. Mundotek - Celulares (+$50 y 6 especificaciones)
     mundotek_phones = scrape_woocommerce_category(
         session,
         category_urls=[
@@ -842,24 +831,24 @@ def main() -> None:
         source_tag="mundotek",
         id_prefix="m",
         max_price=700.0,
+        tax_multiplier=PHONE_TAX_MULTIPLIER,
         extra_fee=PHONE_EXTRA_MARKUP,
         enrich_phone_specs=True,
-        previous_by_url=previous_by_url,
     )
 
-    # 5. Alta Gama Store Celulares (precio más bajo + $50 + ficha de página + GSMArena)
+    # 5. Alta Gama Store - Celulares (+$50 y 6 especificaciones)
     altagama_phones = scrape_woocommerce_category(
         session,
         category_urls=["https://altagamastore.ec/categoria-producto/celulares/"],
         source_tag="alta-gama",
         id_prefix="ag",
         max_price=700.0,
+        tax_multiplier=PHONE_TAX_MULTIPLIER,
         extra_fee=PHONE_EXTRA_MARKUP,
         enrich_phone_specs=True,
-        previous_by_url=previous_by_url,
     )
 
-    # 6. Mundotek Televisores
+    # 6. Mundotek - Televisores (+$80)
     mundotek_tvs = scrape_woocommerce_category(
         session,
         category_urls=[
@@ -869,7 +858,8 @@ def main() -> None:
         source_tag="mundotek-tv",
         id_prefix="t",
         max_price=700.0,
-        extra_fee=0.0,
+        tax_multiplier=TV_TAX_MULTIPLIER,
+        extra_fee=TV_EXTRA_MARKUP,
         enrich_phone_specs=False,
     )
 
