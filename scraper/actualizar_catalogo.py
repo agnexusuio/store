@@ -3,9 +3,10 @@
 Actualizador automático de catálogo para agnexusuio.store.
 Ubicación: scraper/actualizar_catalogo.py
 Genera: js/catalog-data.js en la raíz del repositorio.
-- Suma +$50 al precio de consulta de celulares (mundotek y alta-gama).
-- Enriquecimiento automático de celulares con 6 especificaciones desde GSMArena:
-  Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones.
+- Toma el precio más bajo de cada celular y le suma +$50.
+- Toma las especificaciones de la variante base (más económica).
+- Abre la página individual de cada celular (Mundotek / Alta Gama) y cruza con GSMArena
+  para completar las 6 especificaciones: Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones.
 """
 
 from __future__ import annotations
@@ -42,8 +43,8 @@ GSMARENA_HEADERS = {
 }
 
 TIMEOUT = 25
-DELAY_SECONDS = 0.4
-GSMARENA_DELAY = 1.6
+DELAY_SECONDS = 0.45
+GSMARENA_DELAY = 1.5
 
 PRICE_MARKUP = 1.00
 PHONE_EXTRA_MARKUP = 50.0  # +$50 para celulares
@@ -54,7 +55,6 @@ EXCLUDED_KEYWORDS = re.compile(
     re.IGNORECASE,
 )
 
-# Caché en memoria para no consultar dos veces el mismo modelo en GSMArena
 GSMARENA_CACHE: dict[str, dict[str, str]] = {}
 
 
@@ -94,6 +94,35 @@ def parse_price(raw: Any) -> float | None:
         return None
 
 
+def extract_lowest_woo_price(card: BeautifulSoup) -> float | None:
+    """
+    Obtiene el precio MÁS BAJO de una tarjeta WooCommerce:
+    - Si hay precio en oferta (<ins>), toma el menor dentro de <ins>.
+    - Si es un rango ($180,00 - $210,00), toma el menor de todos los montos ($180,00).
+    """
+    ins_amounts = card.select(".price ins .amount, .price ins bdi")
+    if ins_amounts:
+        vals = [parse_price(el.get_text(" ", strip=True)) for el in ins_amounts]
+        valid = [v for v in vals if v is not None]
+        if valid:
+            return min(valid)
+
+    # Excluir precios tachados (<del>) si existen
+    price_container = card.select_one(".price")
+    if not price_container:
+        return None
+
+    prices: list[float] = []
+    for amt in price_container.select(".amount, bdi"):
+        if amt.find_parent("del"):
+            continue
+        val = parse_price(amt.get_text(" ", strip=True))
+        if val is not None:
+            prices.append(val)
+
+    return min(prices) if prices else None
+
+
 def final_price(base_price: float, extra_fee: float = 0.0) -> int | float:
     adjusted = (base_price * PRICE_MARKUP) + extra_fee
     if ROUND_TO_TENS:
@@ -131,17 +160,12 @@ def fetch_json(session: requests.Session, url: str) -> dict[str, Any] | None:
 
 
 # ---------------------------------------------------------------------------
-# ENRIQUECIMIENTO DE CELULARES DESDE GSMARENA
+# EXTRACCIÓN DE CARACTERÍSTICAS DE CELULARES (TIENDA + GSMARENA)
 # ---------------------------------------------------------------------------
 
 def normalize_phone_query(title: str) -> str:
-    """
-    Limpia el título comercial de la tienda para buscar el modelo exacto en GSMArena.
-    Ej: 'Celular Samsung Galaxy A55 5G 8GB RAM 256GB Azul' -> 'Samsung Galaxy A55 5G'
-    """
     q = clean_text(title)
     q = re.sub(r"^(celular|smartphone|tel[eé]fono)\s+", "", q, flags=re.IGNORECASE)
-    # Cortar capacidades de memoria, colores o extras comerciales
     q = re.split(
         r"\b(?:\d+\s*(?:gb|tb)|ram\b|rom\b|dual\s*sim|negro|blanco|azul|verde|gris|plata|dorado|morado|violeta|rosa|titanio|black|white|blue|green|gray|silver|gold)\b",
         q,
@@ -152,29 +176,156 @@ def normalize_phone_query(title: str) -> str:
     return clean_text(q)
 
 
-def extract_ram_storage_from_title(title: str) -> tuple[str, str]:
-    """Extrae RAM y Almacenamiento si vienen explícitos en el título de la tienda."""
-    ram_match = re.search(r"\b(\d{1,2})\s*GB\s*(?:de\s*)?RAM\b", title, re.IGNORECASE)
-    if not ram_match:
-        pair_match = re.search(r"\b(\d{1,2})\s*/\s*(\d{2,4})\s*GB\b", title, re.IGNORECASE)
-        if pair_match:
-            return f"{pair_match.group(1)} GB", f"{pair_match.group(2)} GB"
+def extract_lowest_ram_storage(text: str) -> tuple[str, str]:
+    """
+    Si un texto menciona varias capacidades (ej. '4GB / 8GB RAM' o '128GB / 256GB'),
+    devuelve SIEMPRE la capacidad más baja para que corresponda al precio base.
+    """
+    # Pares tipo 4/128GB o 6/128 GB
+    pairs = re.findall(r"\b(\d{1,2})\s*/\s*(\d{2,4})\s*GB\b", text, re.IGNORECASE)
+    if pairs:
+        lowest_pair = min(pairs, key=lambda p: (int(p[1]), int(p[0])))
+        return f"{lowest_pair[0]} GB", f"{lowest_pair[1]} GB"
 
-    all_gb = re.findall(r"\b(\d{1,4})\s*(GB|TB)\b", title, re.IGNORECASE)
-    ram_val = f"{ram_match.group(1)} GB" if ram_match else ""
-    storage_val = ""
-    for num_s, unit_s in all_gb:
+    ram_matches = [int(m) for m in re.findall(r"\b(\d{1,2})\s*GB\s*(?:de\s*)?RAM\b", text, re.IGNORECASE)]
+    ram_val = f"{min(ram_matches)} GB" if ram_matches else ""
+
+    all_mem = re.findall(r"\b(\d{1,4})\s*(GB|TB)\b", text, re.IGNORECASE)
+    storage_candidates: list[int] = []
+    ram_candidates: list[int] = []
+
+    for num_s, unit_s in all_mem:
         num = int(num_s)
-        unit = unit_s.upper()
-        if unit == "TB" or num >= 64:
-            storage_val = f"{num} {unit}"
-        elif not ram_val and num in (2, 3, 4, 6, 8, 12, 16, 24):
-            ram_val = f"{num} GB"
+        gb_equiv = num * 1024 if unit_s.upper() == "TB" else num
+        if gb_equiv >= 32:
+            storage_candidates.append(gb_equiv)
+        elif num in (2, 3, 4, 6, 8, 12, 16):
+            ram_candidates.append(num)
+
+    if not ram_val and ram_candidates:
+        ram_val = f"{min(ram_candidates)} GB"
+
+    storage_val = ""
+    if storage_candidates:
+        min_gb = min(storage_candidates)
+        storage_val = f"{min_gb // 1024} TB" if min_gb >= 1024 else f"{min_gb} GB"
+
     return ram_val, storage_val
 
 
-def parse_gsmarena_spec_table(soup: BeautifulSoup, title_hint: str = "") -> dict[str, str]:
-    """Extrae Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones de la ficha GSMArena."""
+def scrape_phone_product_page(session: requests.Session, prod_url: str, title: str) -> dict[str, str]:
+    """
+    Abre la página individual del celular en Mundotek o Alta Gama Store
+    y extrae sus características desde la descripción, lista o tabla de atributos.
+    """
+    ram_t, storage_t = extract_lowest_ram_storage(title)
+    specs = {
+        "Pantalla": "",
+        "Almacenamiento": storage_t,
+        "RAM": ram_t,
+        "Batería": "",
+        "Cámara": "",
+        "Dimensiones": "",
+    }
+
+    time.sleep(DELAY_SECONDS)
+    soup = fetch_soup(session, prod_url)
+    if not soup:
+        return specs
+
+    # Revisar etiquetas y bloques de descripción corta, pestaña descripción y tabla WooCommerce
+    blocks = soup.select(
+        ".woocommerce-product-details__short-description, "
+        "#tab-description, "
+        ".woocommerce-Tabs-panel--description, "
+        "table.woocommerce-product-attributes tr, "
+        ".elementor-widget-text-editor"
+    )
+
+    lines: list[str] = []
+    for blk in blocks:
+        for li_or_p in blk.select("li, p, tr"):
+            txt = clean_text(li_or_p.get_text(" ", strip=True))
+            if txt and txt not in lines:
+                lines.append(txt)
+
+    full_text = " | ".join(lines) if lines else clean_text(soup.get_text(" ", strip=True))
+
+    # 1. Buscar pares clave: valor explícitos en las líneas de la página
+    for line in lines:
+        low = line.lower()
+        if not specs["Pantalla"] and any(k in low for k in ("pantalla", "display")):
+            val = re.sub(r"^[^:]+:\s*", "", line).strip()
+            if 3 <= len(val) <= 75:
+                specs["Pantalla"] = val
+
+        if any(k in low for k in ("almacenamiento", "memoria interna", "rom")):
+            _, low_st = extract_lowest_ram_storage(line)
+            if low_st:
+                specs["Almacenamiento"] = low_st
+            elif not specs["Almacenamiento"]:
+                val = re.sub(r"^[^:]+:\s*", "", line).strip()
+                if 2 <= len(val) <= 45:
+                    specs["Almacenamiento"] = val
+
+        if "ram" in low:
+            low_rm, _ = extract_lowest_ram_storage(line)
+            if low_rm:
+                specs["RAM"] = low_rm
+            elif not specs["RAM"]:
+                val = re.sub(r"^[^:]+:\s*", "", line).strip()
+                if 2 <= len(val) <= 35:
+                    specs["RAM"] = val
+
+        if not specs["Batería"] and any(k in low for k in ("batería", "bateria", "mah")):
+            m_bat = re.search(r"(\d(?:[.,]\d{3}|\d{3,4})\s*mAh)", line, re.IGNORECASE)
+            if m_bat:
+                specs["Batería"] = m_bat.group(1).replace(".", "")
+
+        if not specs["Cámara"] and any(k in low for k in ("cámara principal", "cámara trasera", "cámara:", "camara:", "cámara")):
+            if "frontal" not in low and "selfie" not in low:
+                m_cam = re.findall(r"\d+(?:\.\d+)?\s*MP", line, re.IGNORECASE)
+                if m_cam:
+                    specs["Cámara"] = " + ".join(m_cam[:3])
+
+        if not specs["Dimensiones"] and "dimension" in low:
+            m_dim = re.search(r"(\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*mm)", line, re.IGNORECASE)
+            if m_dim:
+                specs["Dimensiones"] = m_dim.group(1)
+
+    # 2. Búsqueda por patrones en todo el texto si algún campo siguió vacío
+    if not specs["Pantalla"]:
+        m = re.search(r"(\d\.\d{1,2}\s*(?:pulgadas|[\"″])(?:\s*(?:AMOLED|OLED|IPS|LCD|HD\+|FHD\+))?)", full_text, re.IGNORECASE)
+        if m:
+            specs["Pantalla"] = m.group(1)
+
+    if not specs["Almacenamiento"] or not specs["RAM"]:
+        r_fb, s_fb = extract_lowest_ram_storage(full_text)
+        if not specs["RAM"] and r_fb:
+            specs["RAM"] = r_fb
+        if not specs["Almacenamiento"] and s_fb:
+            specs["Almacenamiento"] = s_fb
+
+    if not specs["Batería"]:
+        m = re.search(r"(\d(?:[.,]\d{3}|\d{3,4})\s*mAh)", full_text, re.IGNORECASE)
+        if m:
+            specs["Batería"] = m.group(1).replace(".", "")
+
+    if not specs["Cámara"]:
+        m = re.search(r"(\d{2,3}\s*MP)", full_text, re.IGNORECASE)
+        if m:
+            specs["Cámara"] = m.group(1)
+
+    if not specs["Dimensiones"]:
+        m = re.search(r"(\d{2,3}(?:\.\d+)?\s*x\s*\d{2,3}(?:\.\d+)?\s*x\s*\d{1,2}(?:\.\d+)?\s*mm)", full_text, re.IGNORECASE)
+        if m:
+            specs["Dimensiones"] = m.group(1)
+
+    return specs
+
+
+def parse_gsmarena_spec_table(soup: BeautifulSoup) -> dict[str, str]:
+    """Extrae las 6 especificaciones de GSMArena tomando la variante BASE (más baja)."""
     def spec_text(data_spec: str) -> str:
         el = soup.select_one(f"[data-spec='{data_spec}']")
         return clean_text(el.get_text(" ", strip=True)) if el else ""
@@ -186,33 +337,32 @@ def parse_gsmarena_spec_table(soup: BeautifulSoup, title_hint: str = "") -> dict
     type_short = disp_type.split(",")[0].strip() if disp_type else ""
     pantalla = " · ".join(p for p in [size_short, type_short] if p) or disp_size or disp_type
 
-    # 2 y 3. Almacenamiento y RAM
+    # 2 y 3. Almacenamiento y RAM (variante más baja)
     internal_raw = spec_text("internalmemory")
-    ram_hint, storage_hint = extract_ram_storage_from_title(title_hint)
-
-    almacenamiento = storage_hint
-    ram = ram_hint
+    almacenamiento = ""
+    ram = ""
 
     if internal_raw:
-        # Ej: "128GB 6GB RAM, 256GB 8GB RAM, 512GB 12GB RAM"
-        combos = re.findall(r"(\d+\s*(?:GB|TB))\s+(\d+\s*GB)\s*RAM", internal_raw, re.IGNORECASE)
+        combos = re.findall(r"(\d+)\s*(GB|TB)\s+(\d+)\s*GB\s*RAM", internal_raw, re.IGNORECASE)
         if combos:
-            if not almacenamiento:
-                storages = list(dict.fromkeys(c[0].upper().replace(" ", "") for c in combos))
-                almacenamiento = " / ".join(storages)
-            if not ram:
-                rams = list(dict.fromkeys(c[1].upper().replace(" ", "") for c in combos))
-                ram = " / ".join(rams)
+            # Ordenar por almacenamiento ascendente y luego RAM ascendente
+            lowest = min(
+                combos,
+                key=lambda c: (int(c[0]) * (1024 if c[1].upper() == "TB" else 1), int(c[2])),
+            )
+            almacenamiento = f"{lowest[0]} {lowest[1].upper()}"
+            ram = f"{lowest[2]} GB"
         else:
-            if not almacenamiento:
-                almacenamiento = internal_raw.split(",")[0].strip()
+            r_low, s_low = extract_lowest_ram_storage(internal_raw)
+            almacenamiento = s_low or internal_raw.split(",")[0].strip()
+            ram = r_low
 
     # 4. Batería
     bat_raw = spec_text("batsize")
     bat_match = re.search(r"(\d{3,5}\s*mAh)", bat_raw, re.IGNORECASE)
     bateria = bat_match.group(1) if bat_match else (bat_raw.split(",")[0].strip() if bat_raw else "")
 
-    # 5. Cámara principal
+    # 5. Cámara
     cam_raw = spec_text("cam1modules")
     if cam_raw:
         mp_list = re.findall(r"\d+(?:\.\d+)?\s*MP", cam_raw, re.IGNORECASE)
@@ -252,7 +402,6 @@ def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[st
 
     first_link = search_soup.select_one("div.makers ul li a[href$='.php']")
     if not first_link:
-        # Intento con las primeras 3 palabras si el nombre tenía demasiados tokens
         short_q = " ".join(query.split()[:3])
         if short_q and short_q.lower() != cache_key:
             time.sleep(GSMARENA_DELAY)
@@ -275,44 +424,9 @@ def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[st
         GSMARENA_CACHE[cache_key] = {}
         return {}
 
-    parsed = parse_gsmarena_spec_table(device_soup, title_hint=phone_title)
+    parsed = parse_gsmarena_spec_table(device_soup)
     GSMARENA_CACHE[cache_key] = parsed
     return parsed
-
-
-def fetch_store_phone_fallback(session: requests.Session, prod_url: str, title: str) -> dict[str, str]:
-    """Respaldo si GSMArena no responde: extrae las 6 fichas desde la página del proveedor."""
-    ram_t, storage_t = extract_ram_storage_from_title(title)
-    specs = {
-        "Pantalla": "",
-        "Almacenamiento": storage_t,
-        "RAM": ram_t,
-        "Batería": "",
-        "Cámara": "",
-        "Dimensiones": "",
-    }
-    soup = fetch_soup(session, prod_url)
-    if not soup:
-        return specs
-
-    page_text = clean_text(soup.get_text(" ", strip=True))
-    if not specs["Pantalla"]:
-        m = re.search(r"(\d\.\d{1,2}\s*(?:pulgadas|[\"″]))", page_text, re.IGNORECASE)
-        if m:
-            specs["Pantalla"] = m.group(1)
-    if not specs["Batería"]:
-        m = re.search(r"(\d{4,5}\s*mAh)", page_text, re.IGNORECASE)
-        if m:
-            specs["Batería"] = m.group(1)
-    if not specs["Cámara"]:
-        m = re.search(r"(\d{2,3}\s*MP)", page_text, re.IGNORECASE)
-        if m:
-            specs["Cámara"] = m.group(1)
-    if not specs["Dimensiones"]:
-        m = re.search(r"(\d{2,3}(?:\.\d+)?\s*x\s*\d{2,3}(?:\.\d+)?\s*x\s*\d{1,2}(?:\.\d+)?\s*mm)", page_text, re.IGNORECASE)
-        if m:
-            specs["Dimensiones"] = m.group(1)
-    return specs
 
 
 def build_phone_specs_string(
@@ -322,26 +436,28 @@ def build_phone_specs_string(
     previous_by_url: dict[str, dict[str, Any]],
 ) -> str:
     """
-    Combina GSMArena + datos previos + respaldo de tienda para garantizar
-    las 6 especificaciones clave en cada celular.
+    1. Abre la página individual del celular en la tienda (Mundotek / Alta Gama) y saca sus fichas.
+    2. Consulta GSMArena para completar o enriquecer las 6 especificaciones clave
+       (especialmente Dimensiones y Pantalla detallada), manteniendo la capacidad más baja.
     """
-    gsm = fetch_gsmarena_specs(session, title)
+    store_specs = scrape_phone_product_page(session, prod_url, title)
+    gsm_specs = fetch_gsmarena_specs(session, title)
 
-    # Si faltó algún campo en GSMArena, completar con respaldo de tienda
-    if not all(gsm.get(k) for k in ("Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones")):
-        fallback = fetch_store_phone_fallback(session, prod_url, title)
-        for key, val in fallback.items():
-            if not gsm.get(key) and val:
-                gsm[key] = val
-
+    merged: dict[str, str] = {}
     ordered_keys = ["Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones"]
-    parts = [f"{k}: {gsm[k]}" for k in ordered_keys if gsm.get(k)]
 
-    # Si aún quedan menos de 6 (por ejemplo, si GSMArena no listó dimensiones de un modelo local),
-    # verificar si en el catálogo previo ya existían las 6 fichas completas
+    for key in ordered_keys:
+        # Para Almacenamiento y RAM priorizar el dato de la tienda/título base si existe
+        if key in ("Almacenamiento", "RAM") and store_specs.get(key):
+            merged[key] = store_specs[key]
+        else:
+            merged[key] = gsm_specs.get(key) or store_specs.get(key) or ""
+
+    parts = [f"{k}: {merged[k]}" for k in ordered_keys if merged.get(k)]
+
     if len(parts) < 6 and prod_url in previous_by_url:
         prev_specs = str(previous_by_url[prod_url].get("specs", ""))
-        if prev_specs.count(":") >= len(parts):
+        if prev_specs.count(":") > len(parts):
             return prev_specs
 
     return " · ".join(parts) if parts else title
@@ -456,7 +572,7 @@ def scrape_woocommerce_category(
     max_pages: int = 8,
     max_price: float | None = None,
     extra_fee: float = 0.0,
-    enrich_gsmarena: bool = False,
+    enrich_phone_specs: bool = False,
     previous_by_url: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     seen_urls: set[str] = set()
@@ -482,10 +598,8 @@ def scrape_woocommerce_category(
             for card in cards:
                 link_el = card.select_one("a.woocommerce-LoopProduct-link, a[href*='/producto/']")
                 title_el = card.select_one(".woocommerce-loop-product__title, h2, h3")
-                price_el = card.select_one(".price ins .amount, .price .amount, .price bdi")
-                img_el = card.select_one("img")
 
-                if not link_el or not title_el or not price_el:
+                if not link_el or not title_el:
                     continue
 
                 prod_url = urljoin(page_url, link_el.get("href", "").strip())
@@ -496,7 +610,8 @@ def scrape_woocommerce_category(
                 if not is_valid_product(title, prod_url):
                     continue
 
-                raw_price = parse_price(price_el.get_text(" ", strip=True))
+                # Toma SIEMPRE el precio más bajo (oferta o inicio de rango)
+                raw_price = extract_lowest_woo_price(card)
                 if raw_price is None:
                     continue
                 if max_price is not None and raw_price > max_price:
@@ -505,6 +620,7 @@ def scrape_woocommerce_category(
                 seen_urls.add(prod_url)
                 new_in_page += 1
 
+                img_el = card.select_one("img")
                 img_url = ""
                 if img_el:
                     img_url = (
@@ -515,8 +631,8 @@ def scrape_woocommerce_category(
                     )
                     img_url = urljoin(page_url, img_url)
 
-                if enrich_gsmarena:
-                    print(f"  -> Consultando ficha técnica: {title}")
+                if enrich_phone_specs:
+                    print(f"  -> Abriendo página y ficha técnica: {title} (${raw_price} + ${extra_fee})")
                     specs_text = build_phone_specs_string(session, title, prod_url, prev_map)
                 else:
                     specs_text = title
@@ -673,7 +789,7 @@ def main() -> None:
     if pd_standard:
         pd_standard[0]["badge"] = "#1 más económico"
 
-    # 3. Planeta Digital - Laptops Gamers (source = "planeta-gamer")
+    # 3. Planeta Digital - Laptops Gamers
     pd_gamer = scrape_shopify_collection(
         session,
         base_url="https://planetadigitalec.com",
@@ -695,7 +811,7 @@ def main() -> None:
         for idx, item in enumerate(pd_gamer, start=len(pd_standard) + 1):
             item["id"] = f"pd{idx}"
 
-    # 4. Mundotek Celulares (+$50 y 6 especificaciones de GSMArena)
+    # 4. Mundotek Celulares (precio más bajo + $50 + ficha de página + GSMArena)
     mundotek_phones = scrape_woocommerce_category(
         session,
         category_urls=["https://mundotek.com.ec/categoria-producto/celulares/"],
@@ -703,11 +819,11 @@ def main() -> None:
         id_prefix="m",
         max_price=700.0,
         extra_fee=PHONE_EXTRA_MARKUP,
-        enrich_gsmarena=True,
+        enrich_phone_specs=True,
         previous_by_url=previous_by_url,
     )
 
-    # 5. Alta Gama Store Celulares (+$50 y 6 especificaciones de GSMArena)
+    # 5. Alta Gama Store Celulares (precio más bajo + $50 + ficha de página + GSMArena)
     altagama_phones = scrape_woocommerce_category(
         session,
         category_urls=["https://altagamastore.ec/categoria-producto/celulares/"],
@@ -715,11 +831,11 @@ def main() -> None:
         id_prefix="ag",
         max_price=700.0,
         extra_fee=PHONE_EXTRA_MARKUP,
-        enrich_gsmarena=True,
+        enrich_phone_specs=True,
         previous_by_url=previous_by_url,
     )
 
-    # 6. Mundotek Televisores (sin recargo de celulares)
+    # 6. Mundotek Televisores
     mundotek_tvs = scrape_woocommerce_category(
         session,
         category_urls=[
@@ -730,7 +846,7 @@ def main() -> None:
         id_prefix="t",
         max_price=700.0,
         extra_fee=0.0,
-        enrich_gsmarena=False,
+        enrich_phone_specs=False,
     )
 
     by_source_new = {
