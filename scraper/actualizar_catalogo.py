@@ -428,13 +428,29 @@ def fetch_gsmarena_specs(session: requests.Session, phone_title: str) -> dict[st
     GSMARENA_CACHE[cache_key] = parsed
     return parsed
 
-
 def build_phone_specs_string(
     session: requests.Session,
     title: str,
     prod_url: str,
     previous_by_url: dict[str, dict[str, Any]],
 ) -> str:
+    """
+    Garantiza SIEMPRE las 6 especificaciones clave en cada celular:
+    Pantalla, Almacenamiento, RAM, Batería, Cámara y Dimensiones.
+    """
+    store_specs = scrape_phone_product_page(session, prod_url, title)
+    gsm_specs = fetch_gsmarena_specs(session, title)
+
+    ordered_keys = ["Pantalla", "Almacenamiento", "RAM", "Batería", "Cámara", "Dimensiones"]
+    merged: dict[str, str] = {}
+
+    for key in ordered_keys:
+        if key in ("Almacenamiento", "RAM") and store_specs.get(key):
+            merged[key] = store_specs[key]
+        else:
+            merged[key] = gsm_specs.get(key) or store_specs.get(key) or "Consultar detalle"
+
+    return " · ".join(f"{k}: {merged[k]}" for k in ordered_keys)
     """
     1. Abre la página individual del celular en la tienda (Mundotek / Alta Gama) y saca sus fichas.
     2. Consulta GSMArena para completar o enriquecer las 6 especificaciones clave
@@ -811,10 +827,13 @@ def main() -> None:
         for idx, item in enumerate(pd_gamer, start=len(pd_standard) + 1):
             item["id"] = f"pd{idx}"
 
-    # 4. Mundotek Celulares (precio más bajo + $50 + ficha de página + GSMArena)
+   # 4. Mundotek Celulares (precio más bajo + $50 + ficha de página + GSMArena)
     mundotek_phones = scrape_woocommerce_category(
         session,
-        category_urls=["https://mundotek.com.ec/categoria-producto/celulares/"],
+        category_urls=[
+            "https://mundotek.com.ec/product-category/telefonos-al-mejor-precio/?orderby=price",
+            "https://mundotek.com.ec/categoria-producto/celulares/",
+        ],
         source_tag="mundotek",
         id_prefix="m",
         max_price=700.0,
