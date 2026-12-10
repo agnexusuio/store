@@ -343,23 +343,23 @@ window.catalogProducts = [
   {
     "id": "pd21",
     "source": "planeta-digital",
-    "name": "LENOVO THINKBOOK CORE 5 16GB RAM 512GB SSD 15,6\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 780,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71R2GMUYfeL._AC_SX466.jpg?v=1793734600",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71R2GMUYfeL._AC_SX466.jpg?v=1793734600",
-    "url": "https://planetadigitalec.com/products/lenovo-thinkbook-core-5-16gb-ram-512gb-ssd-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd22",
-    "source": "planeta-digital",
     "name": "HP PROBOOK 440 ULTRA 5 16GB RAM 512GB SSD WINDOWS 11 - 14 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 14 \" · Peso / Batería: Estándar de fábrica",
     "price": 780,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61mzMNULUML._AC_SX466.jpg?v=1746737986",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61mzMNULUML._AC_SX466.jpg?v=1746737986",
     "url": "https://planetadigitalec.com/products/hp-probook-440-ultra-5-16gb-ram-512gb-ssd-windows-11-14-ultra-5-16gb-ram-512gb-ssd-windows-11-14",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd22",
+    "source": "planeta-digital",
+    "name": "LENOVO THINKBOOK CORE 5 16GB RAM 512GB SSD 15,6\"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
+    "price": 780,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71R2GMUYfeL._AC_SX466.jpg?v=1793734600",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71R2GMUYfeL._AC_SX466.jpg?v=1793734600",
+    "url": "https://planetadigitalec.com/products/lenovo-thinkbook-core-5-16gb-ram-512gb-ssd-15-6",
     "badge": "Precio bajo"
   },
   {
@@ -961,7 +961,7 @@ window.catalogProducts = [
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 RYZEN 9 8940HX 16GB RAM 1TB SSD RTX 5070TI 16 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5070TI · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 \" · Peso / Batería: Estándar de fábrica",
-    "price": 2580,
+    "price": 2680,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51CvCT146YL._AC_SX466.jpg?v=1772557661",
     "url": "https://planetadigitalec.com/products/asus-rog-strix-g16-ryzen-9-8940hx-32gb-ram-1tb-ssd-rtx-5070ti-16-copy",
@@ -1025,17 +1025,6 @@ window.catalogProducts = [
   {
     "id": "m5",
     "source": "mundotek",
-    "name": "Honor Play 10 ram4+4 GB-128GB",
-    "specs": "Pantalla: IPS LCD de 6.74 pulgadas con resolución HD+ y tasa de refresco de 90 Hz. · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
-    "price": 190,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/07/honor-play-10.jpg",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/07/honor-play-10.jpg",
-    "url": "https://mundotek.com.ec/producto/honor-play-10-ram44-gb-128gb/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "m6",
-    "source": "mundotek",
     "name": "Tecno Spark Go 3 Ram4+4GB-128GB",
     "specs": "Pantalla: 6.74″ IPS LCD, resolución HD+ 120 Hz. · Almacenamiento: 64 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
     "price": 200,
@@ -1045,7 +1034,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m7",
+    "id": "m6",
     "source": "mundotek",
     "name": "Samsung A07 Ram 4GB-6GB/ 128GB",
     "specs": "Pantalla: Tamaño de pantalla 6.7″ · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
@@ -1056,7 +1045,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m8",
+    "id": "m7",
     "source": "mundotek",
     "name": "TCL L10+",
     "specs": "Pantalla: 6.22″ HD+ · Almacenamiento: 32 GB · RAM: 3 GB · Batería: 4000mAh · Cámara: 13MP · Dimensiones: Estándar de fábrica",
@@ -1067,7 +1056,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m9",
+    "id": "m8",
     "source": "mundotek",
     "name": "Tecno Spark 9 Pro",
     "specs": "Pantalla: Otras funciones de pantalla – Refresh rate 90 Hz · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: Estándar de fábrica · Dimensiones: Estándar de fábrica",
@@ -1078,7 +1067,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m10",
+    "id": "m9",
     "source": "mundotek",
     "name": "Infinix Smart 20 Ram 4 +4 GB -128GB-256GB",
     "specs": "Pantalla: Pantalla 6.78¨ · Almacenamiento: 64 GB · RAM: 4 GB · Batería: 5200 mAh · Cámara: 8 MP · Dimensiones: 167.7 x 78.8 x 7.7 mm",
@@ -1089,7 +1078,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m11",
+    "id": "m10",
     "source": "mundotek",
     "name": "TELEFONO LOGIC Mobility L67 ULTRA KIT",
     "specs": "Pantalla: Pantalla Principal 6.7″ HD+ Incell, tasa de refresco de 120 Hz · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5,000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
@@ -1100,7 +1089,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m12",
+    "id": "m11",
     "source": "mundotek",
     "name": "ZTE Nubia V80 Max Ram 4+10 GB-256GB",
     "specs": "Pantalla: 6.9 pulgadas con alta tasa de refresco · Almacenamiento: 256 GB · RAM: Estándar de fábrica · Batería: 6000 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
@@ -1111,7 +1100,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m13",
+    "id": "m12",
     "source": "mundotek",
     "name": "Honor X5c Plus Ram 4GB- 256GB",
     "specs": "Pantalla: 6.74″, 720 x 1600 pixels · Almacenamiento: 256 GB · RAM: 4 GB · Batería: 5130 mAh · Cámara: 50MP + 0.08MP · Dimensiones: Estándar de fábrica",
@@ -1122,7 +1111,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m14",
+    "id": "m13",
     "source": "mundotek",
     "name": "honor Play 20a RAM 4GB-128GB",
     "specs": "Pantalla: Mostrar Pantalla LCD TFT HD+ de 6,9 ​​pulgadas, 720 × 1600, hasta 90 Hz · Almacenamiento: 1 TB · RAM: 4 GB · Batería: 6000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
@@ -1133,7 +1122,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m15",
+    "id": "m14",
     "source": "mundotek",
     "name": "Motorola G17 Ram 4GB- 256GB",
     "specs": "Pantalla: Pantalla Lcd Ltps / Full Hd+ (1080 X 2400) / 60 Hz · Almacenamiento: 256 GB · RAM: 4 GB · Batería: 5200 Mah · Cámara: 50 Mp + 5 Mp · Dimensiones: Estándar de fábrica",
@@ -1144,7 +1133,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m16",
+    "id": "m15",
     "source": "mundotek",
     "name": "SAMSUNG GALAXY A17 Ram 8GB-4gb /128GB-256GB",
     "specs": "Pantalla: 169.1mm/164.5mm · Almacenamiento: 2 TB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 50MP + 5MP + 2MP · Dimensiones: Estándar de fábrica",
@@ -1155,7 +1144,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m17",
+    "id": "m16",
     "source": "mundotek",
     "name": "Realme Narzo 30 (5G)",
     "specs": "Pantalla: Estándar de fábrica · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 16 MP · Dimensiones: Estándar de fábrica",
@@ -1166,7 +1155,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m18",
+    "id": "m17",
     "source": "mundotek",
     "name": "Xiaomi Redmi 15c Ram 8gb / 256gb",
     "specs": "Pantalla: 6.9″, 720 x 1600 pixels · Almacenamiento: 256 GB · RAM: 8 GB · Batería: 6000 mAh · Cámara: 50MP · Dimensiones: Estándar de fábrica",
@@ -1177,7 +1166,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m19",
+    "id": "m18",
     "source": "mundotek",
     "name": "Infinix Hot 70 Ram 4+4 GB-256GB",
     "specs": "Pantalla: 6.78 pulgadas · Almacenamiento: 256 GB · RAM: 4 GB · Batería: 5600 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
@@ -1188,7 +1177,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m20",
+    "id": "m19",
     "source": "mundotek",
     "name": "Celular Honor X6E Ram 4+4 GB -256GB",
     "specs": "Pantalla: Pantalla y diseño · Almacenamiento: 256 GB · RAM: 4 GB · Batería: Estándar de fábrica · Cámara: 50 Mp · Dimensiones: Estándar de fábrica",
@@ -1199,7 +1188,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m21",
+    "id": "m20",
     "source": "mundotek",
     "name": "XIAOMI Redmi 17 Ram 6GB-256GB",
     "specs": "Pantalla: Estándar de fábrica · Almacenamiento: 256 GB · RAM: 6 GB · Batería: 7500 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
@@ -1210,7 +1199,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m22",
+    "id": "m21",
     "source": "mundotek",
     "name": "Xiaomi Mi 10 lite 128gb 6gb Ram 5G",
     "specs": "Pantalla: Pantalla 6.57″, 1080 x 2400 pixels · Almacenamiento: 128 GB · RAM: 6 GB · Batería: 4160 mAh · Cámara: 48 MP + 8 MP + 2 MP · Dimensiones: Estándar de fábrica",
@@ -1221,7 +1210,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m23",
+    "id": "m22",
     "source": "mundotek",
     "name": "OPPO A5 5G Ram 8GB/ 256GB",
     "specs": "Pantalla: Relación de Pantalla · Almacenamiento: 256 GB · RAM: 8 GB · Batería: 5860 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
@@ -1232,7 +1221,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m24",
+    "id": "m23",
     "source": "mundotek",
     "name": "Oukitel WP53 Pro 4G 8+16GB 256GB 6.52″ Negro",
     "specs": "Pantalla: Estándar de fábrica · Almacenamiento: 256 GB · RAM: 8 GB · Batería: 11000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
@@ -1240,6 +1229,17 @@ window.catalogProducts = [
     "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/112-oukitel-wp53-4g-8gb-128gb.jpg",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/112-oukitel-wp53-4g-8gb-128gb.jpg",
     "url": "https://mundotek.com.ec/producto/oukitel-wp53-4g-8gb-128gb-6-52-negro/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m24",
+    "source": "mundotek",
+    "name": "Samsung Galaxy A37 5G Ram 6GB- 8GB/128GB-256GB",
+    "specs": "Pantalla: 6.7″, 1080 x 2340 pixels | Super AMOLED con Gorilla Glass Victus · Almacenamiento: 128 GB · RAM: 6 GB · Batería: 5000 mAh · Cámara: 50MP + 8MP + 5MP · Dimensiones: Estándar de fábrica",
+    "price": 350,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/a37.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/a37.webp",
+    "url": "https://mundotek.com.ec/producto/samsung-galaxy-a37-5g-ram-8gb-256gb/",
     "badge": "Precio bajo"
   },
   {
