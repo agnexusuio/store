@@ -134,8 +134,8 @@ window.catalogProducts = [
   {
     "id": "pd2",
     "source": "planeta-digital",
-    "name": "HP 15 INTEL 200 4GB RAM 128GB SSD 15,6\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: Intel UHD Graphics · RAM: 4GB RAM · Almacenamiento: 128GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
+    "name": "HP INTEL N200 4GB RAM 128GB SSD 15,6\"",
+    "specs": "Procesador: INTEL N200 4GB RAM 128GB SSD 15 · Gráficos: Intel UHD Graphics · RAM: 4GB RAM · Almacenamiento: 128GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 380,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/f0050123-0f6d-426d-adbf-795802bc5f74.ce05477936a0350f585f3b1bedcf1bba.avif?v=1790019631",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/f0050123-0f6d-426d-adbf-795802bc5f74.ce05477936a0350f585f3b1bedcf1bba.avif?v=1790019631",
@@ -222,6 +222,17 @@ window.catalogProducts = [
   {
     "id": "pd10",
     "source": "planeta-digital",
+    "name": "HP I5-13VA 8GB RAM 512GB SSD 11 15,6\"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: Intel UHD Graphics · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 74 pulgadas · Peso / Batería: Estándar de fábrica",
+    "price": 680,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/612KwwQKUGL._AC_SX355.jpg?v=1744841525",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/612KwwQKUGL._AC_SX355.jpg?v=1744841525",
+    "url": "https://planetadigitalec.com/products/hp-i5-13va-16gb-ram-512gb-ssd-windows-11",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd11",
+    "source": "planeta-digital",
     "name": "ASUS VIVOBOOK GO RYZEN 5 40 8GB RAM 512GB SSD 15,6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 610M · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 680,
@@ -231,7 +242,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd11",
+    "id": "pd12",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK FLIP RYZEN 5 AI 220W 8GB RAM 512GB SSD 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 740M · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -239,17 +250,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61IFZawdmdL._AC_SX466.jpg?v=1756748995",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61IFZawdmdL._AC_SX466.jpg?v=1756748995",
     "url": "https://planetadigitalec.com/products/hp-omnibook-flip-ryzen-5-220w-ai-8gb-ram-512gb-ssd-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd12",
-    "source": "planeta-digital",
-    "name": "HP I5-13VA 8GB RAM 512GB SSD 11 15,6\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: Intel UHD Graphics · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 74 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 700,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/612KwwQKUGL._AC_SX355.jpg?v=1744841525",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/612KwwQKUGL._AC_SX355.jpg?v=1744841525",
-    "url": "https://planetadigitalec.com/products/hp-i5-13va-16gb-ram-512gb-ssd-windows-11",
     "badge": "Precio bajo"
   },
   {
@@ -1069,17 +1069,6 @@ window.catalogProducts = [
   {
     "id": "m6",
     "source": "mundotek",
-    "name": "Samsung A07 Ram 4GB-6GB/ 128GB",
-    "specs": "Pantalla: Tamaño de pantalla 6.7″ · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
-    "price": 200,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/a07.webp",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/a07.webp",
-    "url": "https://mundotek.com.ec/producto/samsung-a07-ram-4gb-128gb/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "m7",
-    "source": "mundotek",
     "name": "TCL L10+",
     "specs": "Pantalla: 6.22″ HD+ · Almacenamiento: 32 GB · RAM: 3 GB · Batería: 4000mAh · Cámara: 13MP · Dimensiones: Estándar de fábrica",
     "price": 200,
@@ -1089,7 +1078,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m8",
+    "id": "m7",
     "source": "mundotek",
     "name": "Tecno Spark 9 Pro",
     "specs": "Pantalla: Otras funciones de pantalla – Refresh rate 90 Hz · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: Estándar de fábrica · Dimensiones: Estándar de fábrica",
@@ -1100,7 +1089,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m9",
+    "id": "m8",
     "source": "mundotek",
     "name": "Infinix Smart 20 Ram 4 +4 GB -128GB-256GB",
     "specs": "Pantalla: Pantalla 6.78¨ · Almacenamiento: 64 GB · RAM: 4 GB · Batería: 5200 mAh · Cámara: 8 MP · Dimensiones: 167.7 x 78.8 x 7.7 mm",
@@ -1111,7 +1100,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m10",
+    "id": "m9",
     "source": "mundotek",
     "name": "TELEFONO LOGIC Mobility L67 ULTRA KIT",
     "specs": "Pantalla: Pantalla Principal 6.7″ HD+ Incell, tasa de refresco de 120 Hz · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5,000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
@@ -1119,6 +1108,17 @@ window.catalogProducts = [
     "image": "https://mundotek.com.ec/wp-content/uploads/2026/12/l67.jpg",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/12/l67.jpg",
     "url": "https://mundotek.com.ec/producto/telefono-logic-mobility-l67-ultra-kit/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m10",
+    "source": "mundotek",
+    "name": "Samsung A07 Ram 4GB-6GB/ 128GB",
+    "specs": "Pantalla: Tamaño de pantalla 6.7″ · Almacenamiento: 128 GB · RAM: 4 GB · Batería: 5000 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
+    "price": 220,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/02/a07.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/02/a07.webp",
+    "url": "https://mundotek.com.ec/producto/samsung-a07-ram-4gb-128gb/",
     "badge": "Precio bajo"
   },
   {
