@@ -222,23 +222,23 @@ window.catalogProducts = [
   {
     "id": "pd10",
     "source": "planeta-digital",
+    "name": "ASUS VIVOBOOK GO RYZEN 5 40 8GB RAM 512GB SSD 15,6\"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 610M · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
+    "price": 660,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
+    "url": "https://planetadigitalec.com/products/asus-vivobook-go-ryzen-5-40-8gb-ram-512gb-ssd-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd11",
+    "source": "planeta-digital",
     "name": "HP I5-13VA 8GB RAM 512GB SSD 11 15,6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Intel UHD Graphics · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 74 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 680,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/612KwwQKUGL._AC_SX355.jpg?v=1744841525",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/612KwwQKUGL._AC_SX355.jpg?v=1744841525",
     "url": "https://planetadigitalec.com/products/hp-i5-13va-16gb-ram-512gb-ssd-windows-11",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd11",
-    "source": "planeta-digital",
-    "name": "ASUS VIVOBOOK GO RYZEN 5 40 8GB RAM 512GB SSD 15,6\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 610M · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 680,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61fOw4tlvZL._AC_SX466__1.jpg?v=1794869373",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-go-ryzen-5-40-8gb-ram-512gb-ssd-15-6",
     "badge": "Precio bajo"
   },
   {
@@ -838,6 +838,17 @@ window.catalogProducts = [
   {
     "id": "pd66",
     "source": "planeta-gamer",
+    "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
+    "specs": "Procesador: Intel Core Ultra 7 255HX · Gráficos: RTX 5070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
+    "price": 2080,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
+    "url": "https://planetadigitalec.com/products/msi-crosshair-ultra-7-16gb-ram-1tb-ssd-rtx-5070-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd67",
+    "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
     "price": 2100,
@@ -847,7 +858,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd67",
+    "id": "pd68",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -855,17 +866,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
     "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-16gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd68",
-    "source": "planeta-gamer",
-    "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
-    "specs": "Procesador: Intel Core Ultra 7 255HX · Gráficos: RTX 5070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 2130,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
-    "url": "https://planetadigitalec.com/products/msi-crosshair-ultra-7-16gb-ram-1tb-ssd-rtx-5070-15-6",
     "badge": "Precio bajo"
   },
   {
