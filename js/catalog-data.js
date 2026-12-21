@@ -343,6 +343,17 @@ window.catalogProducts = [
   {
     "id": "pd21",
     "source": "planeta-digital",
+    "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 760M · RAM: 8 GB RAM · Almacenamiento: 512 GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
+    "price": 760,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
+    "url": "https://planetadigitalec.com/products/lenovo-yoga-7-ryzen-5-8000hs-8-gb-ram-512-gb-ssd-touch-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd22",
+    "source": "planeta-digital",
     "name": "Asus Vivobook Core 5-14va (>i7-13va) 12GB, 512GB, 15.6Pulg",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 12GB · Almacenamiento: 512GB · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
     "price": 780,
@@ -352,7 +363,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd22",
+    "id": "pd23",
     "source": "planeta-digital",
     "name": "HP PROBOOK 440 ULTRA 5 16GB RAM 512GB SSD WINDOWS 11 - 14 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 14 \" · Peso / Batería: Estándar de fábrica",
@@ -363,7 +374,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd23",
+    "id": "pd24",
     "source": "planeta-digital",
     "name": "LENOVO THINKBOOK CORE 5 16GB RAM 512GB SSD 15,6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -374,7 +385,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd24",
+    "id": "pd25",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK 5 FLIP 14, CORE 5-120U, 8GB, 512GB 14 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Intel UHD Graphics · RAM: 8GB · Almacenamiento: 512GB · Pantalla: 14 \" · Peso / Batería: Estándar de fábrica",
@@ -385,7 +396,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd25",
+    "id": "pd26",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK S16 i5-13va 8 GB RAM 512GB SSD FLIP 16'' táctil WUXGA",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 8 GB RAM · Almacenamiento: 512GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
@@ -396,7 +407,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd26",
+    "id": "pd27",
     "source": "planeta-digital",
     "name": "ASUS VIVOBOOK 16 SNAPDRAGON 16GB RAM 512Gb SSD 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512Gb SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -407,7 +418,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd27",
+    "id": "pd28",
     "source": "planeta-digital",
     "name": "HP OMNIBOOK RYZEN AI 5 330W 16GB RAM 512 GB SSD TOUCH 15.6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 16GB RAM · Almacenamiento: 512 GB SSD · Pantalla: 15.6\" · Peso / Batería: Estándar de fábrica",
@@ -415,17 +426,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a27c4bef-0058-45a1-b5a4-b6e5ad796fa9.79d1d60625b1b9c7311f5c3f3878f7f2.avif?v=1790018877",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a27c4bef-0058-45a1-b5a4-b6e5ad796fa9.79d1d60625b1b9c7311f5c3f3878f7f2.avif?v=1790018877",
     "url": "https://planetadigitalec.com/products/hp-omnibook-ryzen-al-5-330w-16gb-ram-512-gb-ssd-touch-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd28",
-    "source": "planeta-digital",
-    "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 760M · RAM: 8 GB RAM · Almacenamiento: 512 GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
-    "price": 800,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
-    "url": "https://planetadigitalec.com/products/lenovo-yoga-7-ryzen-5-8000hs-8-gb-ram-512-gb-ssd-touch-16",
     "badge": "Precio bajo"
   },
   {
