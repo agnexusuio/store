@@ -310,6 +310,17 @@ window.catalogProducts = [
   {
     "id": "pd18",
     "source": "planeta-digital",
+    "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 760M · RAM: 8 GB RAM · Almacenamiento: 512 GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
+    "price": 750,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
+    "url": "https://planetadigitalec.com/products/lenovo-yoga-7-ryzen-5-8000hs-8-gb-ram-512-gb-ssd-touch-16",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd19",
+    "source": "planeta-digital",
     "name": "NINTENDO SWITCH 2 256GB",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: Estándar de fábrica · Almacenamiento: 256GB · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
     "price": 760,
@@ -319,7 +330,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd19",
+    "id": "pd20",
     "source": "planeta-digital",
     "name": "ASUS XBOX ALLY RYZEN Z2 A 16GB RAM 512GB SSD 7\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: 40 Wh",
@@ -330,7 +341,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd20",
+    "id": "pd21",
     "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8GB RAM 512GB SSD TOUCH 14",
     "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 760M · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 14 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -338,17 +349,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61seKcKLvUL._AC_SX466.jpg?v=1740260209",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61seKcKLvUL._AC_SX466.jpg?v=1740260209",
     "url": "https://planetadigitalec.com/products/lenovo-yoga-7-ryzen-5-8000hs-8gb-ram-1tb-ssd-touch-14",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd21",
-    "source": "planeta-digital",
-    "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8 GB RAM 512 GB SSD TOUCH 16",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 760M · RAM: 8 GB RAM · Almacenamiento: 512 GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
-    "price": 760,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71iG119zgkL._AC_SX466.jpg?v=1754927242",
-    "url": "https://planetadigitalec.com/products/lenovo-yoga-7-ryzen-5-8000hs-8-gb-ram-512-gb-ssd-touch-16",
     "badge": "Precio bajo"
   },
   {
@@ -860,6 +860,17 @@ window.catalogProducts = [
   {
     "id": "pd68",
     "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
+    "price": 2080,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd69",
+    "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
     "price": 2100,
@@ -869,7 +880,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd69",
+    "id": "pd70",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -877,17 +888,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/60369.jpg?v=1765663188",
     "url": "https://planetadigitalec.com/products/acer-predator-helios-neo-ultra-9-16gb-ram-1tb-ssd-rtx-5060-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd70",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 2180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6",
     "badge": "Precio bajo"
   },
   {
