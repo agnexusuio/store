@@ -332,17 +332,6 @@ window.catalogProducts = [
   {
     "id": "pd20",
     "source": "planeta-digital",
-    "name": "ASUS XBOX ALLY RYZEN Z2 A 16GB RAM 512GB SSD 7\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: 40 Wh",
-    "price": 760,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/615hR4p5yEL._AC_SX466.jpg?v=1780777554",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/615hR4p5yEL._AC_SX466.jpg?v=1780777554",
-    "url": "https://planetadigitalec.com/products/asus-xbox-ally-ryzen-z2-a-16gb-ram-512gb-ssd-7",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd21",
-    "source": "planeta-digital",
     "name": "LENOVO YOGA 7 RYZEN 5 - 8000HS 8GB RAM 512GB SSD TOUCH 14",
     "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon 760M · RAM: 8GB RAM · Almacenamiento: 512GB SSD · Pantalla: 14 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 760,
@@ -352,7 +341,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd22",
+    "id": "pd21",
     "source": "planeta-digital",
     "name": "Asus Vivobook Core 5-14va (>i7-13va) 12GB, 512GB, 15.6Pulg",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: 12GB · Almacenamiento: 512GB · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
@@ -360,6 +349,17 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71e1rCdYBpL._SX679.jpg?v=1727902201",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71e1rCdYBpL._SX679.jpg?v=1727902201",
     "url": "https://planetadigitalec.com/products/asus-vivobook-2024-core-5-14va-16gb-512gb-15-6pulg",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd22",
+    "source": "planeta-digital",
+    "name": "ASUS XBOX ALLY RYZEN Z2 A 16GB RAM 512GB SSD 7\"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: AMD Radeon · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: 40 Wh",
+    "price": 780,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/615hR4p5yEL._AC_SX466.jpg?v=1780777554",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/615hR4p5yEL._AC_SX466.jpg?v=1780777554",
+    "url": "https://planetadigitalec.com/products/asus-xbox-ally-ryzen-z2-a-16gb-ram-512gb-ssd-7",
     "badge": "Precio bajo"
   },
   {
@@ -530,23 +530,23 @@ window.catalogProducts = [
   {
     "id": "pd38",
     "source": "planeta-gamer",
+    "name": "LENOVO LOQ GAMING, RYZEN 5-7235HS, NVIDIA 4050 , 16GB RAM, 512GB SSD 15,6 \"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
+    "price": 1150,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
+    "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-ryzen-5-7235hs-nvidia-4050-16gb-ram-512gb-ssd-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd39",
+    "source": "planeta-gamer",
     "name": "Msi Thin I5-13VA 16GB RAM 512GB SSD RTX 4050 WINDOWS 11 - 15.6",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 1160,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/51ke4OvhldL._AC_SX466.jpg?v=1745079090",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/51ke4OvhldL._AC_SX466.jpg?v=1745079090",
     "url": "https://planetadigitalec.com/products/msi-thin-i5-13va-16gb-ram-512gb-ssd-rtx-4050-windows-11-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd39",
-    "source": "planeta-gamer",
-    "name": "LENOVO LOQ GAMING, RYZEN 5-7235HS, NVIDIA 4050 , 12GB RAM, 512GB SSD 15,6 \"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 12GB RAM · Almacenamiento: 512GB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
-    "price": 1180,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/loq.png?v=1764777831",
-    "url": "https://planetadigitalec.com/products/lenovo-loq-gaming-ryzen-5-7235hs-nvidia-4050-16gb-ram-512gb-ssd-15-6",
     "badge": "Precio bajo"
   },
   {
@@ -794,6 +794,17 @@ window.catalogProducts = [
   {
     "id": "pd62",
     "source": "planeta-gamer",
+    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
+    "price": 1880,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
+    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd63",
+    "source": "planeta-gamer",
     "name": "ASUS PRO ART RYZEN AI 9 - 1 TB SSD 32 GB GB RAM 14''",
     "specs": "Procesador: Estándar de fábrica · Gráficos: NVIDIA GeForce RTX 4050 · RAM: 32 GB · Almacenamiento: 1 TB SSD · Pantalla: 14 Pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 1980,
@@ -803,7 +814,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd63",
+    "id": "pd64",
     "source": "planeta-gamer",
     "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4070 · RAM: 32GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -814,7 +825,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd64",
+    "id": "pd65",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7-14VA(>Ultra 7 155h) 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 Pulgadas · Peso / Batería: Estándar de fábrica",
@@ -825,7 +836,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd65",
+    "id": "pd66",
     "source": "planeta-gamer",
     "name": "ASUS ROG ZEPHYRUS G16 ULTRA 9-18H 16GB RAM 1TB SSD RTX 4070 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -836,7 +847,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd66",
+    "id": "pd67",
     "source": "planeta-gamer",
     "name": "ASUS TUF F16 I7-14VA 32 GB RAM 1 TB SSD VIDEO 8GB RTX 5060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 32 GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -847,7 +858,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd67",
+    "id": "pd68",
     "source": "planeta-gamer",
     "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
     "specs": "Procesador: Intel Core Ultra 7 255HX · Gráficos: RTX 5070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -855,17 +866,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/a316ebd2-6362-4a4a-aeca-8f36079a73b3.ee0101dfdb81480a3c94408ffaa84490_1.avif?v=1791575779",
     "url": "https://planetadigitalec.com/products/msi-crosshair-ultra-7-16gb-ram-1tb-ssd-rtx-5070-15-6",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd68",
-    "source": "planeta-gamer",
-    "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 2080,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/716-OE5k8LL._AC_SX466.jpg?v=1772816266",
-    "url": "https://planetadigitalec.com/products/lenovo-legion-5-ultra-7-16gb-ram-1tb-ssd-rtx-5060-15-6",
     "badge": "Precio bajo"
   },
   {
