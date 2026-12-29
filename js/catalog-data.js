@@ -1245,17 +1245,6 @@ window.catalogProducts = [
   {
     "id": "m22",
     "source": "mundotek",
-    "name": "OPPO A5 5G Ram 8GB/ 256GB",
-    "specs": "Pantalla: Relación de Pantalla · Almacenamiento: 256 GB · RAM: 8 GB · Batería: 5860 mAh · Cámara: 50 MP · Dimensiones: Estándar de fábrica",
-    "price": 320,
-    "image": "https://mundotek.com.ec/wp-content/uploads/2025/11/oppoa5.png",
-    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2025/11/oppoa5.png",
-    "url": "https://mundotek.com.ec/producto/oppo-a5-ram-8gb-256gb/",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "m23",
-    "source": "mundotek",
     "name": "XIAOMI REDMI NOTE 17 6GB RAM 256GB 7700mAh",
     "specs": "Pantalla: 7.0 pulgadas · Almacenamiento: 128 GB · RAM: 6 GB · Batería: 7700 mAh · Cámara: Estándar de fábrica · Dimensiones: Estándar de fábrica",
     "price": 330,
@@ -1265,7 +1254,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "m24",
+    "id": "m23",
     "source": "mundotek",
     "name": "Oukitel WP53 Pro 4G 8+16GB 256GB 6.52″ Negro",
     "specs": "Pantalla: Estándar de fábrica · Almacenamiento: 256 GB · RAM: 8 GB · Batería: 11000 mAh · Cámara: 13 MP · Dimensiones: Estándar de fábrica",
@@ -1273,6 +1262,17 @@ window.catalogProducts = [
     "image": "https://mundotek.com.ec/wp-content/uploads/2026/05/112-oukitel-wp53-4g-8gb-128gb.jpg",
     "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/05/112-oukitel-wp53-4g-8gb-128gb.jpg",
     "url": "https://mundotek.com.ec/producto/oukitel-wp53-4g-8gb-128gb-6-52-negro/",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "m24",
+    "source": "mundotek",
+    "name": "Samsung Galaxy A37 5G Ram 6GB- 8GB/128GB-256GB",
+    "specs": "Pantalla: 6.7″, 1080 x 2340 pixels | Super AMOLED con Gorilla Glass Victus · Almacenamiento: 128 GB · RAM: 6 GB · Batería: 5000 mAh · Cámara: 50MP + 8MP + 5MP · Dimensiones: Estándar de fábrica",
+    "price": 360,
+    "image": "https://mundotek.com.ec/wp-content/uploads/2026/08/a37.webp",
+    "image_remote": "https://mundotek.com.ec/wp-content/uploads/2026/08/a37.webp",
+    "url": "https://mundotek.com.ec/producto/samsung-galaxy-a37-5g-ram-8gb-256gb/",
     "badge": "Precio bajo"
   },
   {
