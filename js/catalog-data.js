@@ -167,6 +167,17 @@ window.catalogProducts = [
   {
     "id": "pd5",
     "source": "planeta-digital",
+    "name": "Estación de energía ECOFLOW RIVER PRO 700WH",
+    "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: Estándar de fábrica · Almacenamiento: Estándar de fábrica · Pantalla: Estándar de fábrica · Peso / Batería: 700WH",
+    "price": 490,
+    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ecoflow-us-ecoflow-river-pro-portable-power-station-refurbished-standalone-30382792671305_2000x_41d2a058-4384-455a-a89a-016f63afded8.png?v=1795472493",
+    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ecoflow-us-ecoflow-river-pro-portable-power-station-refurbished-standalone-30382792671305_2000x_41d2a058-4384-455a-a89a-016f63afded8.png?v=1795472493",
+    "url": "https://planetadigitalec.com/products/estacion-de-energia-ecoflow-river-pro-700wh",
+    "badge": "Precio bajo"
+  },
+  {
+    "id": "pd6",
+    "source": "planeta-digital",
     "name": "ACER SPIN I3-12VA 8GB RAM 256GB SSD TOUCH WINDOWS 11 - 14",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Intel UHD Graphics · RAM: 8GB RAM · Almacenamiento: 256GB SSD · Pantalla: 14 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 500,
@@ -176,7 +187,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd6",
+    "id": "pd7",
     "source": "planeta-digital",
     "name": "HP 15 I3-N305 8GB RAM 256 GB SSD 15\"",
     "specs": "Procesador: Intel Core I3-N305 Ram 12Gb F · Gráficos: Estándar de fábrica · RAM: 8GB RAM · Almacenamiento: 256 GB SSD · Pantalla: 15\" · Peso / Batería: Estándar de fábrica",
@@ -184,17 +195,6 @@ window.catalogProducts = [
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/d_nq_np_2x_896627-mlu75842775050_042024-f-52c6dd934d8e53dcad17260675985400-480-0.webp?v=1727213717",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/d_nq_np_2x_896627-mlu75842775050_042024-f-52c6dd934d8e53dcad17260675985400-480-0.webp?v=1727213717",
     "url": "https://planetadigitalec.com/products/hp-14-i3-n305-8gb-ram-256gb-ssd",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd7",
-    "source": "planeta-digital",
-    "name": "Estación de energía ECOFLOW RIVER PRO 700WH",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: Estándar de fábrica · RAM: Estándar de fábrica · Almacenamiento: Estándar de fábrica · Pantalla: Estándar de fábrica · Peso / Batería: 700WH",
-    "price": 550,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/ecoflow-us-ecoflow-river-pro-portable-power-station-refurbished-standalone-30382792671305_2000x_41d2a058-4384-455a-a89a-016f63afded8.png?v=1795472493",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/ecoflow-us-ecoflow-river-pro-portable-power-station-refurbished-standalone-30382792671305_2000x_41d2a058-4384-455a-a89a-016f63afded8.png?v=1795472493",
-    "url": "https://planetadigitalec.com/products/estacion-de-energia-ecoflow-river-pro-700wh",
     "badge": "Precio bajo"
   },
   {
@@ -563,17 +563,6 @@ window.catalogProducts = [
   {
     "id": "pd41",
     "source": "planeta-gamer",
-    "name": "Acer Nitro V15, I7-13th, Nvidia 4050 6GB, 16GB, 512GB SSD, 15.6Pulg",
-    "specs": "Procesador: Intel Core i7-13620H · Gráficos: NVIDIA GeForce RTX 4050 8 GB · RAM: 6GB · Almacenamiento: 512GB SSD · Pantalla: 15.6\" IPS · Peso / Batería: Estándar de fábrica",
-    "price": 1240,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_2_960x_4a19f5a0-70d7-449a-a34f-e02f7eb4fa05.webp?v=1740593882",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/download_2_960x_4a19f5a0-70d7-449a-a34f-e02f7eb4fa05.webp?v=1740593882",
-    "url": "https://planetadigitalec.com/products/acer-nitro-v15-i7-13th-nvidia-4050-8gb-16gb-512gb-ssd-15-6pulg",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd42",
-    "source": "planeta-gamer",
     "name": "ACER NITRO VI5 I5-13VA 16GB RAM 512GB SSD RXT 5050 15.6''",
     "specs": "Procesador: Estándar de fábrica · Gráficos: NVIDIA GeForce RTX 5050 · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 94 pulgadas · Peso / Batería: Estándar de fábrica",
     "price": 1360,
@@ -583,7 +572,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd43",
+    "id": "pd42",
     "source": "planeta-gamer",
     "name": "ASUS VIVOBOOK PRO ULTRA 9 16GB RAM 512Gb SSD RTX 6GB OLED 15.6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: Rtx 3050 · RAM: 16GB RAM · Almacenamiento: 512Gb SSD · Pantalla: 15.6\" · Peso / Batería: Estándar de fábrica",
@@ -594,7 +583,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd44",
+    "id": "pd43",
     "source": "planeta-gamer",
     "name": "DELL ALIENWARE 15 RYZEN 5 220 16GB RAM 512GB SSD RTX 4050 15,3\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.3\" WUXGA · Peso / Batería: 54 Wh",
@@ -605,7 +594,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd45",
+    "id": "pd44",
     "source": "planeta-gamer",
     "name": "DELL INSPIRON 16 7640 ULTRA 7 24 GB RAM 1 TB SSD RTX 4060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 24 GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -616,7 +605,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd46",
+    "id": "pd45",
     "source": "planeta-gamer",
     "name": "LENOVO LOQ RYZEN 7-8000HS 16GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 15.6",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
@@ -627,18 +616,18 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd47",
+    "id": "pd46",
     "source": "planeta-gamer",
     "name": "LENOVO LOQ RYZEN 7-7000HS 16GB RAM 512Gb SSD RTX 4060 - 15.6",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 16GB RAM · Almacenamiento: 512Gb SSD · Pantalla: 94 pulgadas · Peso / Batería: Estándar de fábrica",
-    "price": 1510,
+    "price": 1520,
     "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/61gt5ZQA93L._AC_SY355.jpg?v=1750100869",
     "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/61gt5ZQA93L._AC_SY355.jpg?v=1750100869",
     "url": "https://planetadigitalec.com/products/lenovo-loq-ryzen-7-7000hs-16gb-ram-2tb-ssd-rtx-4060-15-6",
     "badge": "Precio bajo"
   },
   {
-    "id": "pd48",
+    "id": "pd47",
     "source": "planeta-gamer",
     "name": "ASUS TUF F15 I7-13VA, 16 GB RAM, 512Gb SSD, NVIDIA RTX 4060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: NVIDIA RTX 4060 · RAM: 16 GB RAM · Almacenamiento: 512Gb SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -649,7 +638,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd49",
+    "id": "pd48",
     "source": "planeta-gamer",
     "name": "ASUS TUF F15 I7 13VA 16GB RAM 512GB SSD RTX 4060 15,6\"",
     "specs": "Procesador: Intel Core i7-13620H · Gráficos: RTX 4060 · RAM: 16GB RAM · Almacenamiento: 512GB SSD · Pantalla: 15.6 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -660,7 +649,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd50",
+    "id": "pd49",
     "source": "planeta-gamer",
     "name": "MSI KATANA A17 RYZEN 9 - 8945HS 32 GB RAM 1TB SSD RTX 4050 - 17",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 32 GB RAM · Almacenamiento: 1TB SSD · Pantalla: 11 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -671,7 +660,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd51",
+    "id": "pd50",
     "source": "planeta-gamer",
     "name": "HP VICTUS I7-13VA 32GB RAM 1TB SSD RTX 4060 WINDOWS 11 - 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 32GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -682,7 +671,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd52",
+    "id": "pd51",
     "source": "planeta-gamer",
     "name": "HP OMEN I7 14VA 32GB RAM 512GB SSD RTX 4060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 32GB RAM · Almacenamiento: 512GB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -693,7 +682,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd53",
+    "id": "pd52",
     "source": "planeta-gamer",
     "name": "ACER NITRO RYZEN 7 260W 16GB RAM 1TB SSD RXT 5060 16''",
     "specs": "Procesador: Estándar de fábrica · Gráficos: NVIDIA GeForce RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -704,7 +693,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd54",
+    "id": "pd53",
     "source": "planeta-gamer",
     "name": "ASUS ROG FLOW Z13 I9-13VA 16GB RAM 1TB SSD RTX 4050 - 13.3\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 13.3\" · Peso / Batería: Estándar de fábrica",
@@ -715,18 +704,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd55",
-    "source": "planeta-gamer",
-    "name": "ASUS VIVOBOOK 16X I9-13VA 32GB RAM 1TB SSD RTX 4050 - 16\"",
-    "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4050 · RAM: 32GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
-    "price": 1630,
-    "image": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tCc_B4KeL._AC_SX466.jpg?v=1746814676",
-    "image_remote": "https://cdn.shopify.com/s/files/1/2308/0861/files/71tCc_B4KeL._AC_SX466.jpg?v=1746814676",
-    "url": "https://planetadigitalec.com/products/asus-vivobook-16x-i9-13va-32gb-ram-1tb-ssd-rtx-4050-16",
-    "badge": "Precio bajo"
-  },
-  {
-    "id": "pd56",
+    "id": "pd54",
     "source": "planeta-gamer",
     "name": "ACER NITRO VI6 RYZEN 7 AI 350W 16GB RAM 1 TB SSD RXT 5060 16''",
     "specs": "Procesador: Estándar de fábrica · Gráficos: NVIDIA GeForce RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -737,7 +715,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd57",
+    "id": "pd55",
     "source": "planeta-gamer",
     "name": "MSI KATANA A17 RYZEN 9 - 8000HS 32 GB RAM 1TB SSD RTX 4070 - 17",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4070 · RAM: 32 GB RAM · Almacenamiento: 1TB SSD · Pantalla: 75 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -748,7 +726,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd58",
+    "id": "pd56",
     "source": "planeta-gamer",
     "name": "DELL ALIENWARE 16 AURORA , CORE 7 240H , 16 GB RAM , 1TB SSD RTX 5060 16 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16 GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 \" · Peso / Batería: Estándar de fábrica",
@@ -759,7 +737,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd59",
+    "id": "pd57",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 RYZEN 7- 260W 16GB RAM 512Gb SSD RTX 5060 15,6 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 512Gb SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -770,7 +748,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd60",
+    "id": "pd58",
     "source": "planeta-gamer",
     "name": "ASUS TUF A17 RYZEN 9 7940 HS 32GB 1TB SSD RTX 4060 17\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 32GB · Almacenamiento: 1TB SSD · Pantalla: 17\" · Peso / Batería: Estándar de fábrica",
@@ -781,7 +759,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd61",
+    "id": "pd59",
     "source": "planeta-gamer",
     "name": "ASUS ROG FLOW Z13 I9 13VA 16GB RAM 1TB SSD RTX 4060 13,3\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 13.3 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -792,7 +770,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd62",
+    "id": "pd60",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5060 15,6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -803,7 +781,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd63",
+    "id": "pd61",
     "source": "planeta-gamer",
     "name": "ASUS PRO ART RYZEN AI 9 - 1 TB SSD 32 GB GB RAM 14''",
     "specs": "Procesador: Estándar de fábrica · Gráficos: NVIDIA GeForce RTX 4050 · RAM: 32 GB · Almacenamiento: 1 TB SSD · Pantalla: 14 Pulgadas · Peso / Batería: Estándar de fábrica",
@@ -814,7 +792,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd64",
+    "id": "pd62",
     "source": "planeta-gamer",
     "name": "ALIENWARE M16 ULTRA 7 32GB RAM 1TB SSD RTX 4070 WINDOWS 11 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4070 · RAM: 32GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -825,7 +803,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd65",
+    "id": "pd63",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7-14VA(>Ultra 7 155h) 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 Pulgadas · Peso / Batería: Estándar de fábrica",
@@ -836,7 +814,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd66",
+    "id": "pd64",
     "source": "planeta-gamer",
     "name": "ASUS ROG ZEPHYRUS G16 ULTRA 9-18H 16GB RAM 1TB SSD RTX 4070 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -847,7 +825,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd67",
+    "id": "pd65",
     "source": "planeta-gamer",
     "name": "ASUS TUF F16 I7-14VA 32 GB RAM 1 TB SSD VIDEO 8GB RTX 5060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 32 GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -858,7 +836,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd68",
+    "id": "pd66",
     "source": "planeta-gamer",
     "name": "MSI CROSSHAIR ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
     "specs": "Procesador: Intel Core Ultra 7 255HX · Gráficos: RTX 5070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -869,7 +847,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd69",
+    "id": "pd67",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I7-14VA 16GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
@@ -880,7 +858,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd70",
+    "id": "pd68",
     "source": "planeta-gamer",
     "name": "ACER PREDATOR HELIOS NEO ULTRA 9 16GB RAM 1TB SSD RTX 5060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -891,7 +869,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd71",
+    "id": "pd69",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G18 I9-14VA 16GB RAM 1TB SSD RTX 4060 - 18",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 18 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -902,7 +880,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd72",
+    "id": "pd70",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 I7-14VA 32GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 32GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 Pulgadas · Peso / Batería: Estándar de fábrica",
@@ -913,7 +891,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd73",
+    "id": "pd71",
     "source": "planeta-gamer",
     "name": "ASUS ROG ZEPHYRUS G14 RYZEN 9 270 AI - 16GB RAM 1TB SSD RTX 5060 OLED 14''",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -924,7 +902,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd74",
+    "id": "pd72",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I7-14VA 32GB RAM 1TB SSD RTX 5060 - 16",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 32GB RAM · Almacenamiento: 1TB SSD · Pantalla: Estándar de fábrica · Peso / Batería: Estándar de fábrica",
@@ -935,7 +913,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd75",
+    "id": "pd73",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 I9-14VA 32GB RAM 512GB SSD RTX 5060 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5060 · RAM: 32GB RAM · Almacenamiento: 512GB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -946,7 +924,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd76",
+    "id": "pd74",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G18 I9-13VA 16GB RAM 1TB SSD RTX 4070 - 18",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 4070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 18 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -957,7 +935,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd77",
+    "id": "pd75",
     "source": "planeta-gamer",
     "name": "MSI VECTOR RYZEN 9 8940 HX , 16 GB RAM, 1 TB SSD, NVIDIA 5070 TI 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5070 Ti 12GB · RAM: 16 GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
@@ -968,7 +946,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd78",
+    "id": "pd76",
     "source": "planeta-gamer",
     "name": "MSI VECTOR ULTRA 7, 16 GB RAM, 1 TB SSD, NVIDIA 5070 TI 12GB, 15,6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5070 Ti · RAM: 16 GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -979,7 +957,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd79",
+    "id": "pd77",
     "source": "planeta-gamer",
     "name": "LENOVO LEGION 5 ULTRA 7 16GB RAM 1TB SSD RTX 5070 15,6\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5070 · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 85 pulgadas · Peso / Batería: Estándar de fábrica",
@@ -990,7 +968,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd80",
+    "id": "pd78",
     "source": "planeta-gamer",
     "name": "ASUS ROG STRIX G16 RYZEN 9 8940HX 16GB RAM 1TB SSD RTX 5070TI 16 \"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5070TI · RAM: 16GB RAM · Almacenamiento: 1TB SSD · Pantalla: 16 \" · Peso / Batería: Estándar de fábrica",
@@ -1001,7 +979,7 @@ window.catalogProducts = [
     "badge": "Precio bajo"
   },
   {
-    "id": "pd81",
+    "id": "pd79",
     "source": "planeta-gamer",
     "name": "MSI VECTOR RYZEN 9 8940 HX , 32GB RAM, 1 TB SSD, NVIDIA 5070 TI 16\"",
     "specs": "Procesador: Estándar de fábrica · Gráficos: RTX 5070 Ti 12GB · RAM: 32GB RAM · Almacenamiento: 1 TB SSD · Pantalla: 16\" · Peso / Batería: Estándar de fábrica",
